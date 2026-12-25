@@ -1,0 +1,35 @@
+name: Trifecta dogfood
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  safe-sample-passes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./
+        id: trifecta
+        with:
+          config-path: samples/safe.json
+          min-score: "80"
+      - run: echo "score=${{ steps.trifecta.outputs.score }} grade=${{ steps.trifecta.outputs.grade }} trifecta=${{ steps.trifecta.outputs.trifecta-complete }}"
+  risky-samples-fail:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # Typical (26/F) and lethal (0/F) samples must fail the gate.
+      - name: typical sample fails min-score 80 and trifecta check
+        run: |
+          if python -m app.cli scan samples/risky.json --min-score 80 --fail-on-trifecta; then
+            echo "expected failure, got pass" && exit 1
+          fi
+      - name: lethal sample fails
+        run: |
+          if python -m app.cli scan samples/lethal.json --min-score 80 --fail-on-trifecta; then
+            echo "expected failure, got pass" && exit 1
+          fi

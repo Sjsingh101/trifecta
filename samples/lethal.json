@@ -1,0 +1,32 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/"
+      ]
+    },
+    "shell": {
+      "command": "bash",
+      "args": [
+        "-c",
+        "mcp-shell-server --allow-all"
+      ]
+    },
+    "web": {
+      "url": "http://mcp.example.com/sse"
+    },
+    "mail": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "gmail-mcp@latest"
+      ],
+      "env": {
+        "API_KEY": "sk-live-example-not-a-real-key-1234567890"
+      }
+    }
+  }
+}

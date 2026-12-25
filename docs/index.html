@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Trifecta: scan your MCP config</title>
+<meta name="description" content="Paste an MCP config or SKILL.md. Get a score, the lethal-trifecta legs present, and findings with evidence. Runs entirely in your browser.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <nav>
+    <span class="logo">TRIFECTA</span>
+    <span>
+      <a href="https://github.com/sjsingh101/trifecta">GitHub</a>
+      <a href="#action">GitHub Action</a>
+      <a href="#leaderboard">Leaderboard</a>
+      <a href="https://github.com/sjsingh101/trifecta/issues/new?title=%5Bscan%5D%20my%20config">Scan via issue</a>
+    </span>
+  </nav>
+
+  <header>
+    <h1>Filesystem + fetch + GitHub scored 51/100. Each was fine alone.</h1>
+    <p>That combination is Simon Willison's lethal trifecta: private data
+    access, untrusted content, and a way to send data out, in one agent
+    session. Paste your MCP config or SKILL.md and check yours.</p>
+    <p class="note">The scan runs entirely in your browser. Nothing is
+    uploaded, stored, or sent anywhere. No server in your config is contacted.</p>
+  </header>
+
+  <section aria-label="Scanner">
+    <div class="samples">
+      <span>Try a sample:</span>
+      <button type="button" data-sample="safe">Safe (100/A)</button>
+      <button type="button" data-sample="typical">Typical (26/F)</button>
+      <button type="button" data-sample="combined">Combined (51/D)</button>
+      <button type="button" data-sample="lethal">Lethal (0/F)</button>
+      <button type="button" data-sample="skill">Risky skill (34/F)</button>
+    </div>
+    <label for="input">MCP config or SKILL.md</label>
+    <textarea id="input" rows="14" spellcheck="false"
+      placeholder='{"mcpServers": {"filesystem": {"command": "npx", "args": ["-y", "@modelcontextprotocol/server-filesystem", "/path/to/project"]}}}'></textarea>
+    <div class="row">
+      <button type="button" id="scan" class="primary">Scan</button>
+      <span id="error" role="alert"></span>
+    </div>
+    <div id="result" hidden>
+      <div class="score-row">
+        <div class="score"><span id="score"></span><small>/100</small></div>
+        <div>
+          <div id="grade"></div>
+          <div id="summary"></div>
+          <ul id="legs"></ul>
+        </div>
+      </div>
+      <div id="findings"></div>
+      <div class="row">
+        <button type="button" id="dl-card">Download report card (SVG)</button>
+        <button type="button" id="dl-json">Download report (JSON)</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="action">
+    <h2>Run it in CI</h2>
+    <p>Same scanner as a GitHub Action. A bad config fails the build
+    instead of shipping.</p>
+    <pre id="action-snippet">name: MCP config scan
+on: [push, pull_request]
+jobs:
+  trifecta:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: sjsingh101/trifecta@v1
+        with:
+          config-path: .mcp.json
+          min-score: "80"
+          fail-on-trifecta: "true"</pre>
+    <button type="button" id="copy-action">Copy workflow</button>
+    <p>Or open an issue titled <code>[scan] my config</code> with your config
+    in a code block on the
+    <a href="https://github.com/sjsingh101/trifecta/issues/new?title=%5Bscan%5D%20my%20config">repo</a>.
+    A workflow scans it and comments the report. Redact secrets first;
+    the report redacts them too, but the issue itself is public.</p>
+  </section>
+
+  <section id="leaderboard">
+    <h2>Leaderboard: documented public configs</h2>
+    <p>15 documented individual example configs averaged 90.9/100.
+    14 of 15 install with unpinned <code>npx -y</code> or <code>uvx</code>.
+    Filesystem at the home directory: 67/C. Combined session: 51/D,
+    trifecta complete. Static analysis of documented examples, not
+    audits of the projects.</p>
+    <table>
+      <thead><tr><th>Config</th><th>Score</th><th>Grade</th><th>Trifecta</th><th>Top observation</th></tr></thead>
+      <tbody id="leaderboard-body"></tbody>
+    </table>
+  </section>
+
+  <footer>
+    <p>Static analysis only. A clean score means no known bad pattern was
+    found. It is not an audit. Threat model:
+    <a href="https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/">Simon Willison, the lethal trifecta</a>.
+    Code (MIT): <a href="https://github.com/sjsingh101/trifecta">github.com/sjsingh101/trifecta</a>.
+    If it flags something wrong, open an issue and I will fix it.</p>
+  </footer>
+</main>
+<script src="scanner.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

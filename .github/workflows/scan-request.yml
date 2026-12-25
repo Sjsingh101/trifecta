@@ -1,0 +1,74 @@
+name: Scan request
+
+# Someone opens an issue titled "[scan] ..." with a config in a code
+# block, or comments "/trifecta" with one. We scan it (static analysis
+# only) and comment the report.
+#
+# Security notes:
+# - Issue/comment text reaches the scanner via env vars, never shell
+#   interpolation, so shell metacharacters in a config are inert.
+# - Checkout is this repo's default branch (issue events have no PR
+#   head). No pull_request_target, no untrusted code checkout, nothing
+#   from the config is executed or contacted.
+# - Minimal permissions: read code, write issue comments/labels.
+#   No secrets beyond the default GITHUB_TOKEN.
+# - Bot comments cannot retrigger: the comment trigger requires a
+#   "/trifecta" prefix and a non-bot sender.
+# - Abuse: one run per issue at a time (concurrency), 5-minute
+#   timeout, 32 KB config cap in scripts/scan_issue.py. GitHub's own
+#   rate limits apply on top.
+
+on:
+  issues:
+    types: [opened, edited]
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: scan-request-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  scan:
+    if: >-
+      (github.event_name == 'issues' &&
+       startsWith(github.event.issue.title, '[scan]')) ||
+      (github.event_name == 'issue_comment' &&
+       startsWith(github.event.comment.body, '/trifecta') &&
+       github.event.comment.user.type != 'Bot' &&
+       github.event.issue.pull_request == null)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: scan
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          COMMENT_BODY: ${{ github.event_name == 'issue_comment' && github.event.comment.body || '' }}
+          COMMENT_FILE: scan-comment.md
+        run: python3 scripts/scan_issue.py
+      - name: Comment report and label
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          LABELS: ${{ steps.scan.outputs.labels }}
+        run: |
+          gh issue comment "$ISSUE_NUMBER" --body-file scan-comment.md
+          IFS=',' read -ra label_list <<< "$LABELS"
+          for label in "${label_list[@]}"; do
+            case "$label" in
+              trifecta-pass|trifecta-fail|trifecta-complete)
+                gh label create "$label" --color "5319e7" --force >/dev/null 2>&1 || true
+                gh issue edit "$ISSUE_NUMBER" --add-label "$label" || true
+                ;;
+              "") ;;
+              *) echo "ignoring unexpected label: $label" ;;
+            esac
+          done

@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trifecta — Can your agent leak, mutate, or be steered?</title>
+<meta name="description" content="Paste your MCP config or SKILL.md. Get your agent's lethal-trifecta score, findings with evidence, and fixes in 30 seconds. Configs are never stored.">
+<style>
+:root{--bg:#0a0e14;--panel:#111722;--panel2:#161e2d;--line:#232f45;--text:#e8edf5;--muted:#93a1b8;--accent:#5eead4;--red:#f87171;--amber:#fbbf24;--green:#34d399;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1000px 500px at 50% -10%,#14324a 0,var(--bg) 55%);color:var(--text);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px 80px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font-weight:800;letter-spacing:.04em;font-size:20px}.logo span{color:var(--accent)}
+nav a{color:var(--muted);text-decoration:none;margin-left:20px;font-size:14px}nav a:hover{color:var(--text)}
+.hero{text-align:center;padding:44px 0 10px}
+.badge{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:4px 12px;color:var(--accent);font-size:13px;background:rgba(94,234,212,.06)}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.05;margin:18px 0 14px;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--accent)}
+.sub{color:var(--muted);font-size:19px;max-width:720px;margin:0 auto}
+.legs{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:30px 0 6px}
+.leg{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:14px 18px;max-width:300px;text-align:left}
+.leg b{display:block;margin-bottom:4px}.leg p{margin:0;color:var(--muted);font-size:14px}
+.leg .dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--muted);margin-right:8px}
+.leg.on{border-color:var(--red)}.leg.on .dot{background:var(--red);box-shadow:0 0 12px var(--red)}
+.plus{align-self:center;color:var(--muted);font-size:22px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;margin-top:26px}
+.samples{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button{cursor:pointer;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:9px 16px;font-size:14px}
+button:hover{border-color:var(--accent)}
+button.primary{background:var(--accent);color:#06251f;font-weight:700;border:none;padding:13px 28px;font-size:16px}
+textarea{width:100%;min-height:210px;background:#0b101b;color:#c9e7ff;border:1px solid var(--line);border-radius:12px;padding:16px;font-family:var(--mono);font-size:13.5px;resize:vertical}
+textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:14px}
+.privacy{color:var(--muted);font-size:13.5px}
+#result{display:none}
+.scorewrap{display:flex;gap:26px;flex-wrap:wrap;align-items:center}
+.score{font-size:76px;font-weight:800;line-height:1}.grade{font-size:22px;font-weight:700}
+.risk{color:var(--muted)}
+.bar{height:10px;background:#0b101b;border-radius:999px;overflow:hidden;margin:16px 0;border:1px solid var(--line)}
+.bar i{display:block;height:100%;transition:width .6s ease}
+.finding{border:1px solid var(--line);border-left:4px solid var(--muted);border-radius:12px;padding:16px 18px;margin:12px 0;background:var(--panel2)}
+.finding.critical{border-left-color:var(--red)}.finding.high{border-left-color:#fb923c}.finding.medium{border-left-color:var(--amber)}.finding.low{border-left-color:var(--green)}
+.finding h3{margin:0 0 6px;font-size:16px}
+.sev{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted);margin-left:8px;vertical-align:2px}
+.evidence{font-family:var(--mono);font-size:12.5px;background:#0b101b;border:1px solid var(--line);border-radius:8px;padding:10px 12px;color:#fca5a5;word-break:break-word}
+.fix{color:var(--muted);font-size:14.5px}.fix b{color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:18px}
+.card{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:18px}
+.card h3{margin-top:0}.card p{color:var(--muted);font-size:14.5px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:600}
+footer{color:var(--muted);font-size:14px;text-align:center;padding:40px 0 0}
+code{font-family:var(--mono);background:#0b101b;padding:2px 6px;border-radius:6px}
+@media(max-width:640px){.score{font-size:56px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><div class="logo">TRI<span>▲</span>FECTA</div>
+<div><a href="#scan">Scanner</a><a href="#leaderboard">Public scan</a><a href="#how">How it works</a><a href="https://github.com/sjsingh101" target="_blank" rel="noopener">GitHub</a></div></nav>
+
+<header class="hero">
+<span class="badge">MCP &amp; agent-skill security · static analysis · nothing stored</span>
+<h1>Can your agent <em>leak</em>, <em>mutate</em>,<br>or be <em>steered</em>?</h1>
+<p class="sub">Paste your MCP config or <code>SKILL.md</code>. Trifecta checks whether one session combines private data, untrusted content, and a way out — the lethal trifecta behind real agent breaches — and shows every finding with evidence and a fix.</p>
+<div class="legs" id="legs">
+  <div class="leg" id="leg-private_data"><b><span class="dot"></span>Private data</b><p>Files, databases, email, memory, secrets your agent can read.</p></div>
+  <div class="plus">+</div>
+  <div class="leg" id="leg-untrusted_content"><b><span class="dot"></span>Untrusted content</b><p>Web pages, issues, tickets, tool output an attacker can influence.</p></div>
+  <div class="plus">+</div>
+  <div class="leg" id="leg-exfiltration"><b><span class="dot"></span>Way out</b><p>HTTP, email, webhooks, posts — any path data can leave.</p></div>
+</div>
+<p class="privacy">Any two are manageable. All three in one session is an exfiltration channel.</p>
+</header>
+
+<section class="panel" id="scan">
+<div class="samples">
+<span class="privacy" style="align-self:center">Try a sample:</span>
+<button data-sample="safe.json">Safe config</button>
+<button data-sample="risky.json">Typical dev setup</button>
+<button data-sample="lethal.json">Lethal config</button>
+<button data-sample="risky-skill.md">Risky SKILL.md</button>
+</div>
+<textarea id="input" spellcheck="false" placeholder='Paste MCP config JSON, a SKILL.md, or a tool list…&#10;&#10;{"mcpServers": {"filesystem": {"command": "npx", "args": ["-y", "@modelcontextprotocol/server-filesystem", "/home/you"]}, "fetch": {"command": "uvx", "args": ["mcp-server-fetch"]}}}'></textarea>
+<div class="row">
+<button class="primary" id="scanBtn">Scan my config</button>
+<span class="privacy">🔒 Analysed in memory. Never stored, never logged, no server is contacted or probed. Redact real secrets before pasting — Trifecta flags them, but good hygiene wins.</span>
+</div>
+</section>
+
+<section class="panel" id="result" aria-live="polite">
+<div class="scorewrap">
+  <div><div class="score" id="score">–</div><div class="risk">/ 100 · <span id="checks"></span> checks</div></div>
+  <div><div class="grade" id="grade"></div><p id="summary" style="max-width:640px;color:var(--muted)"></p>
+  <div class="row">
+    <button id="dlJson">Download JSON report</button>
+    <button id="dlSvg">Download report card (SVG)</button>
+    <button id="dlPng">Download report card (PNG)</button>
+    <button id="copySummary">Copy share summary</button>
+  </div></div>
+</div>
+<div class="bar"><i id="barFill"></i></div>
+<div id="findings"></div>
+</section>
+
+<section class="panel" id="leaderboard">
+<h2 style="margin-top:0">We scanned 17 documented public MCP configs</h2>
+<p class="privacy">Individual servers mostly score A/B. The danger appears when you combine them in one session. Config observations from published README examples — methodology and sources in the repo; not vulnerability claims about these projects.</p>
+<div id="lbTable"><p class="privacy">Loading…</p></div>
+</section>
+
+<section id="how">
+<div class="grid">
+<div class="card"><h3>What it checks</h3><p>Lethal-trifecta legs, shell/code execution, filesystem scope, write/delete tools, remote endpoints without auth, plaintext secrets, unpinned <code>npx -y</code>/<code>uvx</code> installs, wildcard/admin scope, read-only modes that mutate, and instruction-like text hiding in tool descriptions and skills.</p></div>
+<div class="card"><h3>What it doesn't do</h3><p>No active probing, no connecting to your servers, no storing pasted configs. Static analysis finds config risk; it cannot prove a server is safe. A clean score means “no known bad pattern”, not “audited”.</p></div>
+<div class="card"><h3>Responsible use</h3><p>Scan configs you own or that are public. Found something critical in someone else's public server? Tell the maintainer privately first. Trifecta reports config observations with fixes — not exploits.</p></div>
+</div>
+</section>
+
+<footer>
+Built by <b>Simranjeet Singh</b> — AI developer; security founding team (Sudoviz), production LLM evaluation &amp; e-commerce search (Adeptmind).<br>
+<a href="https://github.com/sjsingh101" style="color:var(--accent)">github.com/sjsingh101</a> · Threat model: Simon Willison's lethal trifecta.
+</footer>
+</div>
+<script>
+const $=id=>document.getElementById(id); let last=null;
+document.querySelectorAll("[data-sample]").forEach(b=>b.onclick=async()=>{
+  const r=await fetch("/api/samples/"+b.dataset.sample); $("input").value=await r.text(); scan();});
+$("scanBtn").onclick=scan;
+async function scan(){
+  const text=$("input").value.trim(); if(!text){$("input").focus();return;}
+  $("scanBtn").textContent="Scanning…";
+  try{
+    const r=await fetch("/api/scan",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text})});
+    const data=await r.json(); if(!r.ok) throw new Error(data.detail||"Scan failed");
+    last=data; render(data);
+  }catch(e){alert(e.message)} finally{$("scanBtn").textContent="Scan my config";}
+}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function render(d){
+  $("result").style.display="block";
+  $("score").textContent=d.score; $("checks").textContent=d.checks_run;
+  $("grade").textContent="Grade "+d.grade+" · "+d.risk+" risk"+(d.trifecta_complete?" · ⚠ LETHAL TRIFECTA":"");
+  $("grade").style.color=d.score>=80?"var(--green)":d.score>=65?"var(--amber)":"var(--red)";
+  $("summary").textContent=d.summary;
+  const bar=$("barFill"); bar.style.width=d.score+"%";
+  bar.style.background=d.score>=80?"var(--green)":d.score>=65?"var(--amber)":"var(--red)";
+  for(const leg of ["private_data","untrusted_content","exfiltration"])
+    $("leg-"+leg).classList.toggle("on",!!d.legs[leg].present);
+  $("findings").innerHTML=d.findings.length?d.findings.map(f=>`
+    <article class="finding ${f.severity}">
+      <h3>${esc(f.title)}<span class="sev">${esc(f.severity)}</span><span class="sev">${esc(f.server)}</span></h3>
+      <div class="evidence">${esc(f.evidence)}</div>
+      <p class="fix"><b>Fix:</b> ${esc(f.remediation)}</p>
+    </article>`).join("")
+    :'<p style="color:var(--green)"><b>No findings.</b> Keep scopes narrow and re-scan whenever the tool list changes.</p>';
+  $("result").scrollIntoView({behavior:"smooth",block:"start"});
+  try{const h=JSON.parse(localStorage.getItem("trifecta-history")||"[]");
+    h.unshift({score:d.score,grade:d.grade,at:new Date().toISOString(),fp:d.fingerprint});
+    localStorage.setItem("trifecta-history",JSON.stringify(h.slice(0,20)));}catch(e){}
+}
+function download(name,blob){const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;a.click();URL.revokeObjectURL(a.href)}
+$("dlJson").onclick=()=>last&&download("trifecta-report.json",new Blob([JSON.stringify(last,null,2)],{type:"application/json"}));
+function cardSvg(d){
+  const color=d.score>=80?"#34d399":d.score>=65?"#fbbf24":"#f87171";
+  const legs=["private_data","untrusted_content","exfiltration"].map((l,i)=>{
+    const on=d.legs[l].present, label=["Private data","Untrusted content","Way out"][i];
+    return `<g transform="translate(${60+i*250},300)"><circle r="9" fill="${on?"#f87171":"#475569"}"/><text x="18" y="5" fill="#e8edf5" font-size="19" font-family="sans-serif">${label}${on?" ✓":""}</text></g>`}).join("");
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><rect width="1200" height="630" fill="#0a0e14"/>
+  <text x="60" y="90" fill="#5eead4" font-size="30" font-weight="bold" font-family="sans-serif">TRIFECTA — MCP security scan</text>
+  <text x="60" y="240" fill="${color}" font-size="150" font-weight="bold" font-family="sans-serif">${d.score}</text>
+  <text x="330" y="240" fill="#93a1b8" font-size="34" font-family="sans-serif">/100 · Grade ${d.grade} · ${d.risk} risk${d.trifecta_complete?" · LETHAL TRIFECTA":""}</text>
+  ${legs}
+  <text x="60" y="420" fill="#93a1b8" font-size="21" font-family="sans-serif">${d.findings.length} findings · ${d.checks_run} checks · configs never stored</text>
+  <text x="60" y="560" fill="#e8edf5" font-size="22" font-family="sans-serif">Can your agent leak, mutate, or be steered? Scan yours.</text></svg>`;
+}
+$("dlSvg").onclick=()=>last&&download("trifecta-card.svg",new Blob([cardSvg(last)],{type:"image/svg+xml"}));
+$("dlPng").onclick=()=>{if(!last)return;const img=new Image();
+  img.onload=()=>{const c=document.createElement("canvas");c.width=1200;c.height=630;
+    c.getContext("2d").drawImage(img,0,0);c.toBlob(b=>download("trifecta-card.png",b))};
+  img.src="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(cardSvg(last));};
+$("copySummary").onclick=async()=>{if(!last)return;
+  const t=`My agent config scored ${last.score}/100 (Grade ${last.grade}) on Trifecta — ${last.trifecta_complete?"lethal trifecta complete ⚠":"no complete trifecta"}. ${last.findings.length} findings. Can your agent leak, mutate, or be steered?`;
+  await navigator.clipboard.writeText(t); $("copySummary").textContent="Copied ✓";};
+fetch("/api/leaderboard").then(r=>r.json()).then(rows=>{
+  $("lbTable").innerHTML="<table><tr><th>Documented config</th><th>Score</th><th>Grade</th><th>Trifecta</th><th>Top observation</th></tr>"+
+   rows.map(r=>`<tr><td><a href="${esc(/^https:\/\//.test(r.source_url)?r.source_url:"#")}" target="_blank" rel="noopener" style="color:var(--text)">${esc(r.name)}</a></td><td><b>${r.score}</b></td><td>${r.grade}</td><td>${r.trifecta_complete?"⚠ complete":"—"}</td><td style="color:var(--muted)">${esc(r.top_finding||"none")}</td></tr>`).join("")+"</table>";
+}).catch(()=>{$("lbTable").innerHTML='<p class="privacy">Leaderboard data ships in the repo (data/leaderboard.json).</p>'});
+</script>
+</body>
+</html>

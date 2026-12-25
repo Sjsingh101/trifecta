@@ -1,0 +1,75 @@
+name: Trifecta MCP config scan
+description: >-
+  Static scan of MCP configs and SKILL.md files for the lethal
+  trifecta (private data + untrusted content + external
+  communication), shell tools, broad filesystem scope, unpinned
+  installs, and plaintext secrets. Fails the job below your
+  threshold. No server in the config is contacted.
+author: Simranjeet Singh
+branding:
+  icon: shield
+  color: red
+inputs:
+  config-path:
+    description: >-
+      Path to the MCP config or SKILL.md to scan, relative to the
+      workspace. Empty auto-discovers common locations (.mcp.json,
+      mcp.json, .cursor/mcp.json, .vscode/mcp.json,
+      claude_desktop_config.json, SKILL.md).
+    required: false
+    default: ""
+  min-score:
+    description: Fail if the score (0-100) is below this.
+    required: false
+    default: "80"
+  fail-on-grade:
+    description: Fail if the grade is worse than this letter (A/B/C/D/F). Empty disables.
+    required: false
+    default: ""
+  fail-on-trifecta:
+    description: Fail if all three lethal-trifecta legs are present in one session.
+    required: false
+    default: "true"
+  format:
+    description: Report format printed to the log (text, json, markdown, sarif).
+    required: false
+    default: text
+outputs:
+  score:
+    description: Lowest score across scanned files (0-100).
+    value: ${{ steps.scan.outputs.score }}
+  grade:
+    description: Grade of the lowest-scoring file (A-F).
+    value: ${{ steps.scan.outputs.grade }}
+  trifecta-complete:
+    description: "true if any scanned session completes the lethal trifecta."
+    value: ${{ steps.scan.outputs.trifecta-complete }}
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+    - id: scan
+      shell: bash
+      env:
+        TRIFECTA_CONFIG_PATH: ${{ inputs.config-path }}
+        TRIFECTA_MIN_SCORE: ${{ inputs.min-score }}
+        TRIFECTA_FAIL_ON_GRADE: ${{ inputs.fail-on-grade }}
+        TRIFECTA_FAIL_ON_TRIFECTA: ${{ inputs.fail-on-trifecta }}
+        TRIFECTA_FORMAT: ${{ inputs.format }}
+      run: |
+        args=(scan --min-score "$TRIFECTA_MIN_SCORE" --format "$TRIFECTA_FORMAT" --github)
+        if [ -n "$TRIFECTA_FAIL_ON_GRADE" ]; then
+          args+=(--fail-on-grade "$TRIFECTA_FAIL_ON_GRADE")
+        fi
+        if [ "$TRIFECTA_FAIL_ON_TRIFECTA" = "true" ]; then
+          args+=(--fail-on-trifecta)
+        fi
+        if [ -n "$TRIFECTA_CONFIG_PATH" ]; then
+          args+=("$TRIFECTA_CONFIG_PATH")
+        fi
+        if [ -n "${GITHUB_STEP_SUMMARY:-}" ]; then
+          args+=(--summary-file "$GITHUB_STEP_SUMMARY")
+        fi
+        PYTHONPATH="$GITHUB_ACTION_PATH" python3 -m app.cli "${args[@]}"

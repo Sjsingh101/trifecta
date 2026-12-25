@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><rect width="1200" height="630" fill="#0a0e14"/>
+<text x="60" y="90" fill="#5eead4" font-size="30" font-weight="bold" font-family="sans-serif">TRIFECTA — MCP security scan</text>
+<text x="60" y="240" fill="#f87171" font-size="150" font-weight="bold" font-family="sans-serif">51</text>
+<text x="330" y="240" fill="#93a1b8" font-size="34" font-family="sans-serif">/100 · Grade D · High risk · LETHAL TRIFECTA</text>
+<text x="60" y="330" fill="#e8edf5" font-size="21" font-family="sans-serif">Typical dev setup: filesystem + fetch + GitHub in one session.</text>
+<text x="60" y="370" fill="#93a1b8" font-size="21" font-family="sans-serif">Each server alone scores A/B. Together: private data + untrusted content + a way out.</text>
+<text x="60" y="560" fill="#e8edf5" font-size="22" font-family="sans-serif">Can your agent leak, mutate, or be steered? Scan yours — configs never stored.</text></svg>

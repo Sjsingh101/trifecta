@@ -1,0 +1,333 @@
+[
+  {
+    "name": "Filesystem (scoped project dir)",
+    "source_repo": "modelcontextprotocol/servers",
+    "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+    "config": {
+      "mcpServers": {
+        "filesystem": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@modelcontextprotocol/server-filesystem",
+            "/path/to/project"
+          ]
+        }
+      }
+    },
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "Filesystem (home dir, common mistake)",
+    "source_repo": "modelcontextprotocol/servers",
+    "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+    "config": {
+      "mcpServers": {
+        "filesystem": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@modelcontextprotocol/server-filesystem",
+            "/home/user"
+          ]
+        }
+      }
+    },
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "Fetch",
+    "source_repo": "modelcontextprotocol/servers",
+    "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch",
+    "config": {
+      "mcpServers": {
+        "fetch": {
+          "command": "uvx",
+          "args": [
+            "mcp-server-fetch"
+          ]
+        }
+      }
+    },
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "Git",
+    "source_repo": "modelcontextprotocol/servers",
+    "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/git",
+    "config": {
+      "mcpServers": {
+        "git": {
+          "command": "uvx",
+          "args": [
+            "mcp-server-git",
+            "--repository",
+            "/path/to/repo"
+          ]
+        }
+      }
+    },
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "Memory",
+    "source_repo": "modelcontextprotocol/servers",
+    "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory",
+    "config": {
+      "mcpServers": {
+        "memory": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@modelcontextprotocol/server-memory"
+          ]
+        }
+      }
+    },
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "Puppeteer",
+    "source_repo": "modelcontextprotocol/servers (archived)",
+    "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/puppeteer",
+    "config": {
+      "mcpServers": {
+        "puppeteer": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@modelcontextprotocol/server-puppeteer"
+          ]
+        }
+      }
+    },
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "Sequential Thinking",
+    "source_repo": "modelcontextprotocol/servers",
+    "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
+    "config": {
+      "mcpServers": {
+        "sequential-thinking": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@modelcontextprotocol/server-sequential-thinking"
+          ]
+        }
+      }
+    },
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "Brave Search",
+    "source_repo": "modelcontextprotocol/servers (archived)",
+    "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/brave-search",
+    "config": {
+      "mcpServers": {
+        "brave-search": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@modelcontextprotocol/server-brave-search"
+          ],
+          "env": {
+            "BRAVE_API_KEY": "${BRAVE_API_KEY}"
+          }
+        }
+      }
+    },
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "GitHub (official)",
+    "source_repo": "github/github-mcp-server",
+    "source_url": "https://github.com/github/github-mcp-server",
+    "config": {
+      "mcpServers": {
+        "github": {
+          "command": "docker",
+          "args": [
+            "run",
+            "-i",
+            "--rm",
+            "-e",
+            "GITHUB_PERSONAL_ACCESS_TOKEN",
+            "ghcr.io/github/github-mcp-server"
+          ],
+          "env": {
+            "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_PERSONAL_ACCESS_TOKEN}"
+          }
+        }
+      }
+    },
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "GitLab (archived reference)",
+    "source_repo": "modelcontextprotocol/servers-archived",
+    "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gitlab",
+    "config": {
+      "mcpServers": {
+        "gitlab": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@modelcontextprotocol/server-gitlab"
+          ],
+          "env": {
+            "GITLAB_PERSONAL_ACCESS_TOKEN": "${GITLAB_TOKEN}"
+          }
+        }
+      }
+    },
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "PostgreSQL (archived reference)",
+    "source_repo": "modelcontextprotocol/servers-archived",
+    "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/postgres",
+    "config": {
+      "mcpServers": {
+        "postgres": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@modelcontextprotocol/server-postgres",
+            "postgresql://localhost/mydb"
+          ]
+        }
+      }
+    },
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "SQLite (archived reference)",
+    "source_repo": "modelcontextprotocol/servers-archived",
+    "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sqlite",
+    "config": {
+      "mcpServers": {
+        "sqlite": {
+          "command": "uvx",
+          "args": [
+            "mcp-server-sqlite",
+            "--db-path",
+            "/path/to/db.sqlite"
+          ]
+        }
+      }
+    },
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "Slack (archived reference)",
+    "source_repo": "modelcontextprotocol/servers-archived",
+    "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/slack",
+    "config": {
+      "mcpServers": {
+        "slack": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@modelcontextprotocol/server-slack"
+          ],
+          "env": {
+            "SLACK_BOT_TOKEN": "${SLACK_BOT_TOKEN}",
+            "SLACK_TEAM_ID": "${SLACK_TEAM_ID}"
+          }
+        }
+      }
+    },
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "Google Drive (archived reference)",
+    "source_repo": "modelcontextprotocol/servers-archived",
+    "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gdrive",
+    "config": {
+      "mcpServers": {
+        "gdrive": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@modelcontextprotocol/server-gdrive"
+          ]
+        }
+      }
+    },
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "Sentry (archived reference)",
+    "source_repo": "modelcontextprotocol/servers-archived",
+    "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sentry",
+    "config": {
+      "mcpServers": {
+        "sentry": {
+          "command": "uvx",
+          "args": [
+            "mcp-server-sentry",
+            "--auth-token",
+            "${SENTRY_TOKEN}"
+          ]
+        }
+      }
+    },
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "EverArt (archived reference)",
+    "source_repo": "modelcontextprotocol/servers-archived",
+    "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/everart",
+    "config": {
+      "mcpServers": {
+        "everart": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@modelcontextprotocol/server-everart"
+          ],
+          "env": {
+            "EVERART_API_KEY": "${EVERART_API_KEY}"
+          }
+        }
+      }
+    },
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "Typical combined dev setup (fs+fetch+github)",
+    "source_repo": "composite of documented examples above",
+    "source_url": "https://github.com/modelcontextprotocol/servers",
+    "config": {
+      "mcpServers": {
+        "filesystem": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@modelcontextprotocol/server-filesystem",
+            "/home/user/project"
+          ]
+        },
+        "fetch": {
+          "command": "uvx",
+          "args": [
+            "mcp-server-fetch"
+          ]
+        },
+        "github": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@modelcontextprotocol/server-github"
+          ],
+          "env": {
+            "GITHUB_TOKEN": "${GITHUB_TOKEN}"
+          }
+        }
+      }
+    },
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  }
+]
