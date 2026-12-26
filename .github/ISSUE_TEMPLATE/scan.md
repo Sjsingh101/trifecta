@@ -5,9 +5,7 @@ title: "[scan] my config"
 labels: []
 ---
 
-Replace the example below with your MCP config or SKILL.md, inside the
-code block. Redact secrets first: this issue is public. The report
-redacts secret-shaped values too, but do not rely on that.
+Replace the example below with your MCP config or SKILL.md, inside the code block. Redact secrets first: this issue is public. The report redacts secret-shaped values too, but do not rely on that.
 
 Static analysis only. Nothing in your config is executed or contacted.
 

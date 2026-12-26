@@ -65,6 +65,55 @@ class ScannerTests(unittest.TestCase):
             self.assertTrue(0 <= r.score <= 100, entry["name"])
 
 
+    def test_npm_typo_does_not_score_better_than_npx(self):
+        def cfg(cmd):
+            return json.dumps({"mcpServers": {
+                "filesystem": {"command": cmd, "args": ["-y", "@modelcontextprotocol/server-filesystem", "/home/user/project"]},
+                "fetch": {"command": "uvx", "args": ["mcp-server-fetch"]},
+                "github": {"command": "npx", "args": ["-y", "@modelcontextprotocol/server-github"],
+                           "env": {"GITHUB_TOKEN": "${GITHUB_TOKEN}"}}}})
+        npx, npm = scan(cfg("npx")), scan(cfg("npm"))
+        self.assertEqual(npx.score, 51)
+        self.assertLessEqual(npm.score, 51)
+        self.assertTrue(any(f.id == "invalid-runner" and f.server == "filesystem"
+                            for f in npm.findings))
+
+    def test_unpinned_runner_variants_flagged(self):
+        cases = [
+            ("npm", ["exec", "--yes", "--", "@scope/pkg"], "unpinned-npm-exec"),
+            ("npm", ["x", "pkg@latest"], "unpinned-npm-exec"),
+            ("pnpm", ["dlx", "pkg"], "unpinned-pnpm-dlx"),
+            ("yarn", ["dlx", "pkg"], "unpinned-yarn-dlx"),
+            ("bunx", ["pkg"], "unpinned-bunx"),
+            ("pipx", ["run", "pkg"], "unpinned-pipx-run"),
+        ]
+        for cmd, args, fid in cases:
+            with self.subTest(cmd=cmd, args=args):
+                r = scan(json.dumps({"mcpServers": {"x": {"command": cmd, "args": args}}}))
+                self.assertIn(fid, {f.id for f in r.findings})
+
+    def test_pinned_runners_not_flagged(self):
+        cases = [
+            ("npx", ["-y", "pkg@1.2.3"]),
+            ("npx", ["-y", "@scope/pkg@1.2.3"]),
+            ("npm", ["exec", "--", "pkg@1.2.3"]),
+            ("pnpm", ["dlx", "pkg@1.2.3"]),
+            ("uvx", ["pkg==1.2.3"]),
+            ("pipx", ["run", "pkg==1.2.3"]),
+            ("npx", ["--no-install", "pkg"]),
+        ]
+        for cmd, args in cases:
+            with self.subTest(cmd=cmd, args=args):
+                r = scan(json.dumps({"mcpServers": {"x": {"command": cmd, "args": args}}}))
+                self.assertFalse(any(f.id.startswith(("unpinned", "invalid-runner"))
+                                     for f in r.findings))
+
+    def test_server_url_key_recognised_as_remote(self):
+        cfg = '{"mcpServers":{"x":{"serverUrl":"https://example.com/mcp"}}}'
+        r = scan(cfg)
+        self.assertTrue(any(f.id == "no-auth" for f in r.findings))
+
+
 if __name__ == "__main__":
     unittest.main()
 

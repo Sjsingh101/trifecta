@@ -1,0 +1,266 @@
+[
+  {
+    "name": "Ozri Calls MCP",
+    "detail_url": "https://mcpservers.org/servers/ozri-calls-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No JSON mcpServers block, command line, or remote MCP URL documented on detail page."
+  },
+  {
+    "name": "Packy Tracking MCP",
+    "detail_url": "https://mcpservers.org/servers/packy-tracking/packy-tracking-mcp",
+    "config": {
+      "mcpServers": {
+        "packy-tracking-mcp": {
+          "url": "https://mcp.parceltracking.app/mcp",
+          "headers": {
+            "Authorization": "Bearer <YOUR_API_KEY>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First JSON mcpServers block (API-key fallback); OAuth also documented."
+  },
+  {
+    "name": "Padel Expert Lab",
+    "detail_url": "https://mcpservers.org/servers/padel-expert-lab-mcp",
+    "config": {
+      "mcpServers": {
+        "padel-expert-lab": {
+          "url": "https://padelexpertlab.com/api/mcp/"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote connector URL documented; trailing slash required. Also: claude mcp add --transport http padel-expert-lab https://padelexpertlab.com/api/mcp/"
+  },
+  {
+    "name": "Paged Website Upload",
+    "detail_url": "https://mcpservers.org/servers/paged-website-upload-mcp",
+    "config": {
+      "mcpServers": {
+        "paged-website-upload-mcp": {
+          "url": "https://paged.net/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Hosted MCP Server via npx add-mcp 'https://paged.net/api/mcp'."
+  },
+  {
+    "name": "PageProofer",
+    "detail_url": "https://mcpservers.org/servers/pageproofer-mcp",
+    "config": {
+      "mcpServers": {
+        "pageproofer": {
+          "url": "https://app.pageproofer.com/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote URL with Authorization Bearer token header documented (placeholder as shown)."
+  },
+  {
+    "name": "PagerDuty",
+    "detail_url": "https://mcpservers.org/servers/pagerduty-mcp",
+    "config": {
+      "mcpServers": {
+        "pagerduty-mcp": {
+          "url": "https://mcp.pagerduty.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Hosted MCP Server via npx add-mcp 'https://mcp.pagerduty.com/mcp'."
+  },
+  {
+    "name": "Paidnice",
+    "detail_url": "https://mcpservers.org/servers/paidnice-mcp",
+    "config": {
+      "mcpServers": {
+        "paidnice-mcp": {
+          "url": "https://mcp.paidnice.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote connector URL documented; sign-in/OAuth."
+  },
+  {
+    "name": "Parallel Search",
+    "detail_url": "https://mcpservers.org/servers/parallel-mcp",
+    "config": {
+      "mcpServers": {
+        "parallel-mcp": {
+          "url": "https://search.parallel.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Hosted MCP Server via npx add-mcp 'https://search.parallel.ai/mcp'."
+  },
+  {
+    "name": "Parallel Task MCP",
+    "detail_url": "https://mcpservers.org/servers/docs-parallel-ai-integrations-mcp-installation",
+    "config": {
+      "mcpServers": {
+        "parallel-task": {
+          "url": "https://task-mcp.parallel.ai/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First JSON mcpServers block."
+  },
+  {
+    "name": "Patent Connector",
+    "detail_url": "https://mcpservers.org/servers/patent-connector-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No JSON mcpServers block, command line, or remote MCP URL documented; setup via signup/connectors UI."
+  },
+  {
+    "name": "PatentRef",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Unfetched: HTTP 429 rate-limit hard stop on mcpservers.org; detail page not retrieved."
+  },
+  {
+    "name": "Patricia",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Unfetched: HTTP 429 rate-limit hard stop on mcpservers.org; detail page not retrieved."
+  },
+  {
+    "name": "PayPal",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Unfetched: HTTP 429 rate-limit hard stop on mcpservers.org; detail page not retrieved."
+  },
+  {
+    "name": "PayRam Crypto Card Payment Gateway",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Unfetched: HTTP 429 rate-limit hard stop on mcpservers.org; detail page not retrieved."
+  },
+  {
+    "name": "PDF Content Search MCP",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Unfetched: HTTP 429 rate-limit hard stop on mcpservers.org; detail page not retrieved."
+  },
+  {
+    "name": "PDFCraft",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Unfetched: HTTP 429 rate-limit hard stop on mcpservers.org; detail page not retrieved."
+  },
+  {
+    "name": "pdf.net MCP",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Unfetched: HTTP 429 rate-limit hard stop on mcpservers.org; detail page not retrieved."
+  },
+  {
+    "name": "Pearch",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Unfetched: HTTP 429 rate-limit hard stop on mcpservers.org; detail page not retrieved."
+  },
+  {
+    "name": "Pearl",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Unfetched: HTTP 429 rate-limit hard stop on mcpservers.org; detail page not retrieved."
+  },
+  {
+    "name": "Peek.com Remote MCP Server",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Unfetched: HTTP 429 rate-limit hard stop on mcpservers.org; detail page not retrieved."
+  },
+  {
+    "name": "PendingDelete.net",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Unfetched: HTTP 429 rate-limit hard stop on mcpservers.org; detail page not retrieved."
+  },
+  {
+    "name": "Pendo",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Unfetched: HTTP 429 rate-limit hard stop on mcpservers.org; detail page not retrieved."
+  },
+  {
+    "name": "Perfect Wiki",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Unfetched: HTTP 429 rate-limit hard stop on mcpservers.org; detail page not retrieved."
+  },
+  {
+    "name": "Perisclaw",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Unfetched: HTTP 429 rate-limit hard stop on mcpservers.org; detail page not retrieved."
+  },
+  {
+    "name": "Perplexity Ask MCP Server",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Unfetched: HTTP 429 rate-limit hard stop on mcpservers.org; detail page not retrieved."
+  },
+  {
+    "name": "Persuasion Taxonomy MCP",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Unfetched: HTTP 429 rate-limit hard stop on mcpservers.org; detail page not retrieved."
+  },
+  {
+    "name": "Pethost",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Unfetched: HTTP 429 rate-limit hard stop on mcpservers.org; detail page not retrieved."
+  },
+  {
+    "name": "Pexafy",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Unfetched: HTTP 429 rate-limit hard stop on mcpservers.org; detail page not retrieved."
+  },
+  {
+    "name": "pg-aiguide",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Unfetched: HTTP 429 rate-limit hard stop on mcpservers.org; detail page not retrieved."
+  },
+  {
+    "name": "PGYER",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Unfetched: HTTP 429 rate-limit hard stop on mcpservers.org; detail page not retrieved."
+  }
+]

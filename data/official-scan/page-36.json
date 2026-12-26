@@ -1,0 +1,247 @@
+[
+  {
+    "name": "Signal Lab",
+    "detail_url": "https://mcpservers.org/servers/signal-lab-mcp",
+    "config": {
+      "mcpServers": {
+        "signal-lab": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "mcp-remote",
+            "https://signal-lab.qdt.ai/api/mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON block (Claude Desktop local bridge)."
+  },
+  {
+    "name": "SignNow",
+    "detail_url": "https://mcpservers.org/servers/signnow-mcp",
+    "config": {
+      "mcpServers": {
+        "signnow-mcp": {
+          "url": "https://mcp-server.signnow.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Hosted URL from documented `npx add-mcp 'https://mcp-server.signnow.com/mcp'`."
+  },
+  {
+    "name": "SigParser",
+    "detail_url": "https://mcpservers.org/servers/sigparser-mcp",
+    "config": {
+      "mcpServers": {
+        "sigparser-mcp": {
+          "url": "https://ipaas.sigparser.com/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Documented Server URL, HTTP streamable; OAuth recommended or x-api-key: your-api-key-here."
+  },
+  {
+    "name": "SikkerKey",
+    "detail_url": "https://mcpservers.org/servers/sikkerkey-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No documentation available on detail page; no mcpServers JSON, install command, or remote MCP URL documented."
+  },
+  {
+    "name": "Similarweb",
+    "detail_url": "https://mcpservers.org/servers/similarweb-mcp",
+    "config": {
+      "mcpServers": {
+        "similarweb-mcp": {
+          "url": "https://mcp.similarweb.com"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Hosted URL from documented `npx add-mcp 'https://mcp.similarweb.com'`."
+  },
+  {
+    "name": "SimpleBackups",
+    "detail_url": "https://mcpservers.org/servers/simplebackups-mcp",
+    "config": {
+      "mcpServers": {
+        "simplebackups": {
+          "url": "https://mcp.simplebackups.ai/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON block (Cursor)."
+  },
+  {
+    "name": "SimplyBoost MCP",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Simtheory",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Simudyne Pulse",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Simvito eSIM Search",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Sinch Engage / MessageMedia MCP server",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "SingleStore",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "SiteGuru",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Sitelas",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "SkaldMaps MCP",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Skene",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Skipmatch",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Skycloak",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Skyvern",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Skyvia MCP",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Skywalk API for AppFolio",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Slack",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "SlateVM",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Sleuth Insights",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Slingshot Aerospace",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Slop or Not",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Smarter Loans",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "SMS8 - SMS GATEWAY using your phone",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "SnapDeploy MCP",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "SnapEX Pay",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  }
+]

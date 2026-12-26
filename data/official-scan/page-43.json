@@ -1,0 +1,239 @@
+[
+  {
+    "name": "urlDNA",
+    "detail_url": "https://mcpservers.org/servers/urldna/mcp",
+    "config": {
+      "mcpServers": {
+        "urlDNA": {
+          "command": "uv",
+          "args": [
+            "--directory",
+            "<YOUR_PATH>\\urldna_mcp",
+            "run",
+            "urldna_mcp\\run.py"
+          ],
+          "env": {
+            "x-api-key": "<urlDNA_API_KEY>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON block (Claude Desktop config); placeholders verbatim."
+  },
+  {
+    "name": "URLMatcher",
+    "detail_url": "https://mcpservers.org/servers/urlmatcher-mcp",
+    "config": {
+      "mcpServers": {
+        "urlmatcher-mcp": {
+          "url": "https://api.urlmatcher.com/functions/v1/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Documented remote Streamable HTTP server URL; OAuth sign-in, no API key."
+  },
+  {
+    "name": "URnetwork",
+    "detail_url": "https://mcpservers.org/servers/mcp-bringyour-com",
+    "config": null,
+    "method": "none",
+    "note": "Detail page states: No documentation available."
+  },
+  {
+    "name": "USA Carpet & Couch Cleaning",
+    "detail_url": "https://mcpservers.org/servers/usa-carpet-couch-cleaning-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON, install command, or remote MCP URL documented on detail page."
+  },
+  {
+    "name": "UseMo",
+    "detail_url": "https://mcpservers.org/servers/gaufire/usemo-mcp",
+    "config": {
+      "mcpServers": {
+        "usemo": {
+          "url": "https://api.usemo.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON block (Cursor config)."
+  },
+  {
+    "name": "UserJot",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "UTEC Industry Resource Center",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "uxgen",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Vacation Tracker MCP Server",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Valuecase",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Vape Laws & Tax Tools",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "vCISO-Fractional CISO MCP",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Vectorize",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Velocity",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Vercel",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "VerifyAPI",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Verisk Underwriting Intelligence",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Verisk XactRestore",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Verodat",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Verse",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Vertice AI",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "VeyraX",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Viator",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "VideoDB",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Vilix",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "ViralSystem",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "VISO TRUST",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Visual Sandbox",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Vital Care Finder",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  },
+  {
+    "name": "Vizbl",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: browser.open returned HTTP 429 (rate limited); hard stop, needs re-run."
+  }
+]

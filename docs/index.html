@@ -39,8 +39,13 @@
       <button type="button" data-sample="skill">Risky skill (34/F)</button>
     </div>
     <label for="input">MCP config or SKILL.md</label>
-    <textarea id="input" rows="14" spellcheck="false"
-      placeholder='{"mcpServers": {"filesystem": {"command": "npx", "args": ["-y", "@modelcontextprotocol/server-filesystem", "/path/to/project"]}}}'></textarea>
+    <textarea id="input" rows="14" spellcheck="false">{
+  "mcpServers": {
+    "filesystem": {"command": "npx", "args": ["-y", "@modelcontextprotocol/server-filesystem", "/home/user/project"]},
+    "fetch": {"command": "uvx", "args": ["mcp-server-fetch"]},
+    "github": {"command": "npx", "args": ["-y", "@modelcontextprotocol/server-github"], "env": {"GITHUB_TOKEN": "${GITHUB_TOKEN}"}}
+  }
+}</textarea>
     <div class="row">
       <button type="button" id="scan" class="primary">Scan</button>
       <span id="error" role="alert"></span>
@@ -73,7 +78,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: sjsingh101/trifecta@v1
+      - uses: sjsingh101/trifecta@v1.0.0
         with:
           config-path: .mcp.json
           min-score: "80"
@@ -93,6 +98,12 @@ jobs:
     Filesystem at the home directory: 67/C. Combined session: 51/D,
     trifecta complete. Static analysis of documented examples, not
     audits of the projects.</p>
+    <p>Official servers sample: 34 documented configs from
+    mcpservers.org/official scanned (1,359 listed; partial sample),
+    average 80.0/100. 26 of 34 show no visible authentication in the
+    config text. Many use OAuth on first connect, so the config alone
+    does not show the auth model. Details and limits in
+    <a href="https://github.com/sjsingh101/trifecta/blob/main/LEADERBOARD.md">LEADERBOARD.md</a>.</p>
     <table>
       <thead><tr><th>Config</th><th>Score</th><th>Grade</th><th>Trifecta</th><th>Top observation</th></tr></thead>
       <tbody id="leaderboard-body"></tbody>
@@ -107,7 +118,7 @@ jobs:
     If it flags something wrong, open an issue and I will fix it.</p>
   </footer>
 </main>
-<script src="scanner.js"></script>
-<script src="app.js"></script>
+<script src="scanner.js?v=2"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>

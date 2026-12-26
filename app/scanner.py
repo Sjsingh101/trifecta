@@ -170,6 +170,129 @@ def _parse_input(raw: str) -> tuple[str, list[dict]]:
     return "tool_list", [{"name": "tools", "text": raw, "config": {}}]
 
 
+_RUNNER_VALUE_FLAGS = {
+    "--package", "-p", "--from", "--with", "--spec", "--python",
+    "--registry", "--cache", "--prefix", "--cwd", "--dir", "-C",
+}
+_RUNNER_PACKAGE_FLAGS = {"--package", "-p", "--from", "--spec"}
+_NPM_SUBCOMMANDS = {
+    "exec", "x", "run", "run-script", "start", "test", "install", "i",
+    "ci", "init", "create", "add", "remove", "update", "list", "ls",
+    "view", "info", "pack", "publish", "version", "help", "config",
+    "cache", "audit", "outdated", "why", "link", "unlink", "root",
+    "bin", "prefix", "get", "set", "pkg", "doctor", "fund", "explore",
+}
+
+
+def _runner_tokens(cmd: str, args: list[str]) -> list[str]:
+    tokens: list[str] = []
+    for part in [cmd, *args]:
+        for tok in re.split(r"\s+", str(part).strip()):
+            tok = tok.strip("\"'`,;")
+            if tok:
+                tokens.append(tok)
+    return tokens
+
+
+def _base_command(tok: str) -> str:
+    base = re.split(r"[/\\]", tok)[-1].lower()
+    return re.sub(r"\.(exe|cmd|bat|ps1)$", "", base)
+
+
+def _package_after(tokens: list[str], start: int) -> tuple[str | None, bool]:
+    """First package token after a runner; (package, no_install)."""
+    i = start
+    no_install = False
+    while i < len(tokens):
+        tok = tokens[i]
+        low = tok.lower()
+        if low == "--":
+            i += 1
+            continue
+        if low in ("--no-install", "--no_install"):
+            no_install = True
+            i += 1
+            continue
+        if low in _RUNNER_PACKAGE_FLAGS:
+            return (tokens[i + 1] if i + 1 < len(tokens) else None), no_install
+        if any(low.startswith(f + "=") for f in _RUNNER_PACKAGE_FLAGS):
+            return tok.split("=", 1)[1], no_install
+        if low in _RUNNER_VALUE_FLAGS:
+            i += 2
+            continue
+        if any(low.startswith(f + "=") for f in _RUNNER_VALUE_FLAGS):
+            i += 1
+            continue
+        if tok.startswith("-"):
+            i += 1
+            continue
+        return tok, no_install
+    return None, no_install
+
+
+def _is_pinned_package(pkg: str | None) -> bool:
+    if not pkg:
+        return True  # nothing to install (e.g. npx --version)
+    low = pkg.lower()
+    if low.startswith(("./", "../", "/", "~", "file:", "link:", "workspace:")):
+        return True  # local path, no registry auto-install
+    if "==" in pkg:  # Python exact pin: pkg==1.2.3
+        return bool(re.search(r"==\d", pkg))
+    # JS exact pin: name@1.2.3 / @scope/name@1.2.3 (ranges like @^1, @latest are not pins)
+    return bool(re.search(r"@\d+\.\d+\.\d+(?:[-+][0-9A-Za-z.-]+)?$", pkg))
+
+
+def _runner_findings(cmd: str, args: list[str]) -> list[tuple[str, str]]:
+    """(finding_id, runner_label) for unpinned auto-install / invalid runner use."""
+    tokens = _runner_tokens(cmd, args)
+    out: list[tuple[str, str]] = []
+    i = 0
+    while i < len(tokens):
+        base = _base_command(tokens[i])
+        nxt = tokens[i + 1].lower() if i + 1 < len(tokens) else ""
+        runner: tuple[str, str, int] | None = None  # id, label, package-search start
+        if base == "npx":
+            runner = ("unpinned-npx", "npx", i + 1)
+        elif base == "npm" and nxt in ("exec", "x"):
+            runner = ("unpinned-npm-exec", "npm exec", i + 2)
+        elif base in ("pnpm", "yarn") and nxt == "dlx":
+            runner = (f"unpinned-{base}-dlx", f"{base} dlx", i + 2)
+        elif base == "bunx" or (base == "bun" and nxt == "x"):
+            runner = ("unpinned-bunx", "bunx", i + 1 if base == "bunx" else i + 2)
+        elif base == "uvx":
+            runner = ("unpinned-uvx", "uvx", i + 1)
+        elif base == "pipx" and nxt == "run":
+            runner = ("unpinned-pipx-run", "pipx run", i + 2)
+        elif base == "npm" and nxt in ("-y", "--yes"):
+            # npm is not a package runner: `npm -y <pkg>` does not run <pkg>
+            # (that is npx / npm exec). Flag it so a typo cannot score better
+            # than the correct, unpinned command.
+            pkg, _ = _package_after(tokens, i + 1)
+            if pkg:
+                out.append(("invalid-runner", "npm -y"))
+            i += 1
+            continue
+        elif base == "npm" and nxt and not nxt.startswith("-") \
+                and nxt not in _NPM_SUBCOMMANDS and ("/" in nxt or nxt.startswith("@")):
+            out.append(("invalid-runner", "npm"))
+            i += 1
+            continue
+        if runner:
+            fid, label, start = runner
+            pkg, no_install = _package_after(tokens, start)
+            if pkg and not no_install and not _is_pinned_package(pkg):
+                out.append((fid, label))
+        i += 1
+    # one finding per runner type per server
+    seen: set[str] = set()
+    unique = []
+    for fid, label in out:
+        if fid not in seen:
+            seen.add(fid)
+            unique.append((fid, label))
+    return unique
+
+
 def scan(raw: str) -> Report:
     input_type, servers = _parse_input(raw)
     findings: list[Finding] = []
@@ -193,7 +316,8 @@ def scan(raw: str) -> Report:
 
         cmd = str(cfg.get("command", ""))
         args = [str(a) for a in cfg.get("args", [])] if isinstance(cfg.get("args"), list) else []
-        url = str(cfg.get("url", "") or cfg.get("endpoint", ""))
+        url = str(cfg.get("url", "") or cfg.get("serverUrl", "")
+                  or cfg.get("httpUrl", "") or cfg.get("endpoint", ""))
         env = cfg.get("env", {}) if isinstance(cfg.get("env"), dict) else {}
         headers = cfg.get("headers", {}) if isinstance(cfg.get("headers"), dict) else {}
 
@@ -222,14 +346,15 @@ def scan(raw: str) -> Report:
 
         # --- supply chain: unpinned runners ---
         joined = " ".join([cmd] + args)
-        if re.search(r"\bnpx\b.*\s-y\b", joined) and not re.search(r"@\d+\.\d+", joined):
-            add("unpinned-npx", "Unpinned package auto-install (npx -y, no version)", "medium", "supply_chain", name,
-                joined[:180],
-                "Pin exact versions (package@x.y.z) and review changelogs before upgrading; tool lists can drift between approvals.")
-        if re.search(r"\buvx\b", joined) and not re.search(r"==|@\d", joined):
-            add("unpinned-uvx", "Unpinned package auto-install (uvx, no version)", "medium", "supply_chain", name,
-                joined[:180],
-                "Pin exact versions and verify the package source before first run.")
+        for fid, label in _runner_findings(cmd, args):
+            if fid == "invalid-runner":
+                add(fid, f"Invalid package runner ({label} does not run a package; use npx or npm exec)",
+                    "medium", "supply_chain", name, joined[:180],
+                    "Use a real runner (npx / npm exec / pnpm dlx / bunx / uvx) with an exact pinned version (package@x.y.z). A mistyped runner must not look safer than the correct command.")
+            else:
+                add(fid, f"Unpinned package auto-install ({label}, no version)", "medium", "supply_chain", name,
+                    joined[:180],
+                    "Pin exact versions (package@x.y.z) and review changelogs before upgrading; tool lists can drift between approvals.")
         if re.search(r"curl[^\n|]*\|\s*(bash|sh)\b", text):
             add("curl-pipe-shell", "curl | shell install pattern", "critical", "supply_chain", name,
                 text[:180],

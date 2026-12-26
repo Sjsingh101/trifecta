@@ -24,7 +24,7 @@
       },
       {
         "id": "unpinned-npx",
-        "title": "Unpinned package auto-install (npx -y, no version)",
+        "title": "Unpinned package auto-install (npx, no version)",
         "severity": "medium",
         "category": "supply_chain",
         "server": "filesystem",
@@ -38,11 +38,11 @@
         "category": "supply_chain",
         "server": "fetch",
         "evidence": "uvx mcp-server-fetch",
-        "remediation": "Pin exact versions and verify the package source before first run."
+        "remediation": "Pin exact versions (package@x.y.z) and review changelogs before upgrading; tool lists can drift between approvals."
       },
       {
         "id": "unpinned-npx",
-        "title": "Unpinned package auto-install (npx -y, no version)",
+        "title": "Unpinned package auto-install (npx, no version)",
         "severity": "medium",
         "category": "supply_chain",
         "server": "github",
@@ -51,7 +51,7 @@
       }
     ],
     "top_finding": "Lethal trifecta complete in one session",
-    "scanned_on": "2026-12-25",
+    "scanned_on": "2026-12-26",
     "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
   },
   {
@@ -79,7 +79,7 @@
       },
       {
         "id": "unpinned-npx",
-        "title": "Unpinned package auto-install (npx -y, no version)",
+        "title": "Unpinned package auto-install (npx, no version)",
         "severity": "medium",
         "category": "supply_chain",
         "server": "filesystem",
@@ -88,7 +88,7 @@
       }
     ],
     "top_finding": "Over-broad filesystem scope",
-    "scanned_on": "2026-12-25",
+    "scanned_on": "2026-12-26",
     "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
   },
   {
@@ -112,7 +112,7 @@
         "category": "supply_chain",
         "server": "fetch",
         "evidence": "uvx mcp-server-fetch",
-        "remediation": "Pin exact versions and verify the package source before first run."
+        "remediation": "Pin exact versions (package@x.y.z) and review changelogs before upgrading; tool lists can drift between approvals."
       },
       {
         "id": "two-legs",
@@ -125,7 +125,7 @@
       }
     ],
     "top_finding": "Unpinned package auto-install (uvx, no version)",
-    "scanned_on": "2026-12-25",
+    "scanned_on": "2026-12-26",
     "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
   },
   {
@@ -144,7 +144,7 @@
     "findings": [
       {
         "id": "unpinned-npx",
-        "title": "Unpinned package auto-install (npx -y, no version)",
+        "title": "Unpinned package auto-install (npx, no version)",
         "severity": "medium",
         "category": "supply_chain",
         "server": "brave-search",
@@ -161,8 +161,8 @@
         "remediation": "Before adding another server, check which leg it completes. The dangerous combination is a session property, not a single-server bug."
       }
     ],
-    "top_finding": "Unpinned package auto-install (npx -y, no version)",
-    "scanned_on": "2026-12-25",
+    "top_finding": "Unpinned package auto-install (npx, no version)",
+    "scanned_on": "2026-12-26",
     "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
   },
   {
@@ -181,7 +181,7 @@
     "findings": [
       {
         "id": "unpinned-npx",
-        "title": "Unpinned package auto-install (npx -y, no version)",
+        "title": "Unpinned package auto-install (npx, no version)",
         "severity": "medium",
         "category": "supply_chain",
         "server": "slack",
@@ -198,8 +198,8 @@
         "remediation": "Before adding another server, check which leg it completes. The dangerous combination is a session property, not a single-server bug."
       }
     ],
-    "top_finding": "Unpinned package auto-install (npx -y, no version)",
-    "scanned_on": "2026-12-25",
+    "top_finding": "Unpinned package auto-install (npx, no version)",
+    "scanned_on": "2026-12-26",
     "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
   },
   {
@@ -218,7 +218,7 @@
     "findings": [
       {
         "id": "unpinned-npx",
-        "title": "Unpinned package auto-install (npx -y, no version)",
+        "title": "Unpinned package auto-install (npx, no version)",
         "severity": "medium",
         "category": "supply_chain",
         "server": "filesystem",
@@ -226,8 +226,8 @@
         "remediation": "Pin exact versions (package@x.y.z) and review changelogs before upgrading; tool lists can drift between approvals."
       }
     ],
-    "top_finding": "Unpinned package auto-install (npx -y, no version)",
-    "scanned_on": "2026-12-25",
+    "top_finding": "Unpinned package auto-install (npx, no version)",
+    "scanned_on": "2026-12-26",
     "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
   },
   {
@@ -251,11 +251,11 @@
         "category": "supply_chain",
         "server": "git",
         "evidence": "uvx mcp-server-git --repository /path/to/repo",
-        "remediation": "Pin exact versions and verify the package source before first run."
+        "remediation": "Pin exact versions (package@x.y.z) and review changelogs before upgrading; tool lists can drift between approvals."
       }
     ],
     "top_finding": "Unpinned package auto-install (uvx, no version)",
-    "scanned_on": "2026-12-25",
+    "scanned_on": "2026-12-26",
     "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
   },
   {
@@ -274,7 +274,7 @@
     "findings": [
       {
         "id": "unpinned-npx",
-        "title": "Unpinned package auto-install (npx -y, no version)",
+        "title": "Unpinned package auto-install (npx, no version)",
         "severity": "medium",
         "category": "supply_chain",
         "server": "memory",
@@ -282,8 +282,8 @@
         "remediation": "Pin exact versions (package@x.y.z) and review changelogs before upgrading; tool lists can drift between approvals."
       }
     ],
-    "top_finding": "Unpinned package auto-install (npx -y, no version)",
-    "scanned_on": "2026-12-25",
+    "top_finding": "Unpinned package auto-install (npx, no version)",
+    "scanned_on": "2026-12-26",
     "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
   },
   {
@@ -302,7 +302,7 @@
     "findings": [
       {
         "id": "unpinned-npx",
-        "title": "Unpinned package auto-install (npx -y, no version)",
+        "title": "Unpinned package auto-install (npx, no version)",
         "severity": "medium",
         "category": "supply_chain",
         "server": "puppeteer",
@@ -310,8 +310,8 @@
         "remediation": "Pin exact versions (package@x.y.z) and review changelogs before upgrading; tool lists can drift between approvals."
       }
     ],
-    "top_finding": "Unpinned package auto-install (npx -y, no version)",
-    "scanned_on": "2026-12-25",
+    "top_finding": "Unpinned package auto-install (npx, no version)",
+    "scanned_on": "2026-12-26",
     "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
   },
   {
@@ -330,7 +330,7 @@
     "findings": [
       {
         "id": "unpinned-npx",
-        "title": "Unpinned package auto-install (npx -y, no version)",
+        "title": "Unpinned package auto-install (npx, no version)",
         "severity": "medium",
         "category": "supply_chain",
         "server": "sequential-thinking",
@@ -338,8 +338,8 @@
         "remediation": "Pin exact versions (package@x.y.z) and review changelogs before upgrading; tool lists can drift between approvals."
       }
     ],
-    "top_finding": "Unpinned package auto-install (npx -y, no version)",
-    "scanned_on": "2026-12-25",
+    "top_finding": "Unpinned package auto-install (npx, no version)",
+    "scanned_on": "2026-12-26",
     "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
   },
   {
@@ -358,7 +358,7 @@
     "findings": [
       {
         "id": "unpinned-npx",
-        "title": "Unpinned package auto-install (npx -y, no version)",
+        "title": "Unpinned package auto-install (npx, no version)",
         "severity": "medium",
         "category": "supply_chain",
         "server": "gitlab",
@@ -366,8 +366,8 @@
         "remediation": "Pin exact versions (package@x.y.z) and review changelogs before upgrading; tool lists can drift between approvals."
       }
     ],
-    "top_finding": "Unpinned package auto-install (npx -y, no version)",
-    "scanned_on": "2026-12-25",
+    "top_finding": "Unpinned package auto-install (npx, no version)",
+    "scanned_on": "2026-12-26",
     "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
   },
   {
@@ -386,7 +386,7 @@
     "findings": [
       {
         "id": "unpinned-npx",
-        "title": "Unpinned package auto-install (npx -y, no version)",
+        "title": "Unpinned package auto-install (npx, no version)",
         "severity": "medium",
         "category": "supply_chain",
         "server": "postgres",
@@ -394,8 +394,8 @@
         "remediation": "Pin exact versions (package@x.y.z) and review changelogs before upgrading; tool lists can drift between approvals."
       }
     ],
-    "top_finding": "Unpinned package auto-install (npx -y, no version)",
-    "scanned_on": "2026-12-25",
+    "top_finding": "Unpinned package auto-install (npx, no version)",
+    "scanned_on": "2026-12-26",
     "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
   },
   {
@@ -419,11 +419,11 @@
         "category": "supply_chain",
         "server": "sqlite",
         "evidence": "uvx mcp-server-sqlite --db-path /path/to/db.sqlite",
-        "remediation": "Pin exact versions and verify the package source before first run."
+        "remediation": "Pin exact versions (package@x.y.z) and review changelogs before upgrading; tool lists can drift between approvals."
       }
     ],
     "top_finding": "Unpinned package auto-install (uvx, no version)",
-    "scanned_on": "2026-12-25",
+    "scanned_on": "2026-12-26",
     "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
   },
   {
@@ -442,7 +442,7 @@
     "findings": [
       {
         "id": "unpinned-npx",
-        "title": "Unpinned package auto-install (npx -y, no version)",
+        "title": "Unpinned package auto-install (npx, no version)",
         "severity": "medium",
         "category": "supply_chain",
         "server": "gdrive",
@@ -450,8 +450,8 @@
         "remediation": "Pin exact versions (package@x.y.z) and review changelogs before upgrading; tool lists can drift between approvals."
       }
     ],
-    "top_finding": "Unpinned package auto-install (npx -y, no version)",
-    "scanned_on": "2026-12-25",
+    "top_finding": "Unpinned package auto-install (npx, no version)",
+    "scanned_on": "2026-12-26",
     "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
   },
   {
@@ -475,11 +475,11 @@
         "category": "supply_chain",
         "server": "sentry",
         "evidence": "uvx mcp-server-sentry --auth-token [REDACTED]}",
-        "remediation": "Pin exact versions and verify the package source before first run."
+        "remediation": "Pin exact versions (package@x.y.z) and review changelogs before upgrading; tool lists can drift between approvals."
       }
     ],
     "top_finding": "Unpinned package auto-install (uvx, no version)",
-    "scanned_on": "2026-12-25",
+    "scanned_on": "2026-12-26",
     "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
   },
   {
@@ -498,7 +498,7 @@
     "findings": [
       {
         "id": "unpinned-npx",
-        "title": "Unpinned package auto-install (npx -y, no version)",
+        "title": "Unpinned package auto-install (npx, no version)",
         "severity": "medium",
         "category": "supply_chain",
         "server": "everart",
@@ -506,8 +506,8 @@
         "remediation": "Pin exact versions (package@x.y.z) and review changelogs before upgrading; tool lists can drift between approvals."
       }
     ],
-    "top_finding": "Unpinned package auto-install (npx -y, no version)",
-    "scanned_on": "2026-12-25",
+    "top_finding": "Unpinned package auto-install (npx, no version)",
+    "scanned_on": "2026-12-26",
     "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
   },
   {
@@ -525,7 +525,7 @@
     },
     "findings": [],
     "top_finding": null,
-    "scanned_on": "2026-12-25",
+    "scanned_on": "2026-12-26",
     "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
   }
 ]

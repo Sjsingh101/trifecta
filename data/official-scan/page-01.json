@@ -1,0 +1,243 @@
+[
+  {
+    "name": "10ML Perfume Finder",
+    "detail_url": "https://mcpservers.org/servers/mcp-10ml-com-mcp",
+    "config": {
+      "mcpServers": {
+        "perfume-finder": {
+          "serverUrl": "https://mcp.10ml.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON on page (Windsurf); also documented Cline url/type and npx/uvx commands."
+  },
+  {
+    "name": "1Password MCP",
+    "detail_url": "https://mcpservers.org/servers/1password-mcp",
+    "config": {
+      "mcpServers": {
+        "1password": {
+          "command": "1password-mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "Manual JSON config for stdio clients; requires 1Password desktop app."
+  },
+  {
+    "name": "1Stay Hotel Booking",
+    "detail_url": "https://mcpservers.org/servers/stayker-com/1stay-mcp",
+    "config": {
+      "mcpServers": {
+        "1stay": {
+          "url": "https://mcp.stayker.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "Documented JSON config; also npx 1stay-mcp."
+  },
+  {
+    "name": "21st.dev Magic",
+    "detail_url": "https://mcpservers.org/servers/21st-dev/magic-mcp",
+    "config": {
+      "mcpServers": {
+        "21st": {
+          "url": "https://21st.dev/api/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON; OAuth on first use, or headers x-api-key YOUR_21ST_API_KEY if no OAuth."
+  },
+  {
+    "name": "2Chat MCP",
+    "detail_url": "https://mcpservers.org/servers/2chat-mcp",
+    "config": {
+      "mcpServers": {
+        "2chat": {
+          "url": "https://mcp.2chat.io/mcp",
+          "type": "http"
+        }
+      }
+    },
+    "method": "json",
+    "note": "Documented claude_desktop_config.json block."
+  },
+  {
+    "name": "2slides",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: stopped due to HTTP 429 rate limit on mcpservers.org (hard stop instructed)."
+  },
+  {
+    "name": "42min",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: stopped due to HTTP 429 rate limit on mcpservers.org (hard stop instructed)."
+  },
+  {
+    "name": "Aakaar AI",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: stopped due to HTTP 429 rate limit on mcpservers.org (hard stop instructed)."
+  },
+  {
+    "name": "ACE",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: stopped due to HTTP 429 rate limit on mcpservers.org (hard stop instructed)."
+  },
+  {
+    "name": "Achriom",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: stopped due to HTTP 429 rate limit on mcpservers.org (hard stop instructed)."
+  },
+  {
+    "name": "Acquisity",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: stopped due to HTTP 429 rate limit on mcpservers.org (hard stop instructed)."
+  },
+  {
+    "name": "Actionbook",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: stopped due to HTTP 429 rate limit on mcpservers.org (hard stop instructed)."
+  },
+  {
+    "name": "ActivitySmith MCP",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: stopped due to HTTP 429 rate limit on mcpservers.org (hard stop instructed)."
+  },
+  {
+    "name": "Adfin",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: stopped due to HTTP 429 rate limit on mcpservers.org (hard stop instructed)."
+  },
+  {
+    "name": "AdisInsight",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: stopped due to HTTP 429 rate limit on mcpservers.org (hard stop instructed)."
+  },
+  {
+    "name": "AdMake AI",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: stopped due to HTTP 429 rate limit on mcpservers.org (hard stop instructed)."
+  },
+  {
+    "name": "Adobe Experience Manager",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: stopped due to HTTP 429 rate limit on mcpservers.org (hard stop instructed)."
+  },
+  {
+    "name": "Adobe for creativity",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: stopped due to HTTP 429 rate limit on mcpservers.org (hard stop instructed)."
+  },
+  {
+    "name": "Adobe Journey Optimizer",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: stopped due to HTTP 429 rate limit on mcpservers.org (hard stop instructed)."
+  },
+  {
+    "name": "Adobe Marketing Agent",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: stopped due to HTTP 429 rate limit on mcpservers.org (hard stop instructed)."
+  },
+  {
+    "name": "Ads MCP Server by AdKit",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: stopped due to HTTP 429 rate limit on mcpservers.org (hard stop instructed)."
+  },
+  {
+    "name": "adsOS MCP",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: stopped due to HTTP 429 rate limit on mcpservers.org (hard stop instructed)."
+  },
+  {
+    "name": "Agent Billy",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: stopped due to HTTP 429 rate limit on mcpservers.org (hard stop instructed)."
+  },
+  {
+    "name": "agentcairn",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: stopped due to HTTP 429 rate limit on mcpservers.org (hard stop instructed)."
+  },
+  {
+    "name": "Agent Evals by Galileo",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: stopped due to HTTP 429 rate limit on mcpservers.org (hard stop instructed)."
+  },
+  {
+    "name": "AgentGrade",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: stopped due to HTTP 429 rate limit on mcpservers.org (hard stop instructed)."
+  },
+  {
+    "name": "Agent Haggle",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: stopped due to HTTP 429 rate limit on mcpservers.org (hard stop instructed)."
+  },
+  {
+    "name": "agentlane",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: stopped due to HTTP 429 rate limit on mcpservers.org (hard stop instructed)."
+  },
+  {
+    "name": "agent-media",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: stopped due to HTTP 429 rate limit on mcpservers.org (hard stop instructed)."
+  },
+  {
+    "name": "AgentMsgr",
+    "detail_url": null,
+    "config": null,
+    "method": "none",
+    "note": "Not fetched: stopped due to HTTP 429 rate limit on mcpservers.org (hard stop instructed)."
+  }
+]

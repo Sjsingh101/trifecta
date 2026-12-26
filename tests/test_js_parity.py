@@ -47,6 +47,19 @@ def cases():
     out["readonly-mutates"] = json.dumps({"mcpServers": {"db": {
         "command": "uvx", "args": ["db-mcp@1.0", "--read-only",
                                    "tools: read_table, delete_row, update_row"]}}})
+    out["npm-typo-runner"] = json.dumps({"mcpServers": {
+        "filesystem": {"command": "npm", "args": ["-y", "@modelcontextprotocol/server-filesystem", "/home/user/project"]},
+        "fetch": {"command": "uvx", "args": ["mcp-server-fetch"]},
+        "github": {"command": "npx", "args": ["-y", "@modelcontextprotocol/server-github"],
+                   "env": {"GITHUB_TOKEN": "${GITHUB_TOKEN}"}}}})
+    out["npm-exec-unpinned"] = json.dumps({"mcpServers": {"x": {
+        "command": "npm", "args": ["exec", "--yes", "--", "@scope/pkg"]}}})
+    out["pinned-npx"] = json.dumps({"mcpServers": {"x": {
+        "command": "npx", "args": ["-y", "pkg@1.2.3"]}}})
+    out["dlx-bunx-pipx"] = json.dumps({"mcpServers": {
+        "a": {"command": "pnpm", "args": ["dlx", "pkg"]},
+        "b": {"command": "bunx", "args": ["pkg"]},
+        "c": {"command": "pipx", "args": ["run", "pkg"]}}})
     return out
 
 

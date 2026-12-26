@@ -57,8 +57,19 @@
 
   function runScan() {
     $("error").textContent = "";
+    if (!window.TrifectaScanner || typeof window.TrifectaScanner.scan !== "function") {
+      $("error").textContent = "Scanner failed to load. Hard-refresh the page (Ctrl/Cmd+Shift+R) and try again.";
+      return;
+    }
+    if (!$("input").value.trim()) {
+      $("error").textContent = "Paste a config first, or click a sample above.";
+      $("input").focus();
+      return;
+    }
     try {
       render(window.TrifectaScanner.scan($("input").value));
+      const result = $("result");
+      if (result.scrollIntoView) result.scrollIntoView({ behavior: "smooth", block: "start" });
     } catch (e) {
       $("result").hidden = true;
       $("error").textContent = String(e.message || e);

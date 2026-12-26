@@ -1,0 +1,884 @@
+{
+  "stats": {
+    "scanned_on": "2026-12-26",
+    "listed_total": 1359,
+    "sampled_listings": 210,
+    "detail_pages_attempted": 44,
+    "detail_pages_complete": 43,
+    "detail_pages_partial": 1,
+    "config_scanned": 34,
+    "no_extractable_config": 9,
+    "not_fetched": 166,
+    "avg_score": 80.0,
+    "median_score": 77.0,
+    "grade_counts": {
+      "A": 6,
+      "B": 1,
+      "C": 27
+    },
+    "trifecta_complete": 1,
+    "leg_counts": {
+      "private_data": 3,
+      "untrusted_content": 29,
+      "exfiltration": 29
+    },
+    "unpinned": 3,
+    "finding_counts": {
+      "two-legs": 28,
+      "no-auth": 26,
+      "env-secret-inline": 2,
+      "unpinned-npx": 2,
+      "lethal-trifecta": 1,
+      "unpinned-uvx": 1
+    },
+    "method_counts": {
+      "json": 17,
+      "remote-url": 17
+    }
+  },
+  "rows": [
+    {
+      "name": "Packy Tracking MCP",
+      "detail_url": "https://mcpservers.org/servers/packy-tracking/packy-tracking-mcp",
+      "method": "json",
+      "score": 75,
+      "grade": "C",
+      "trifecta_complete": true,
+      "legs": {
+        "private_data": true,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "lethal-trifecta",
+          "title": "Lethal trifecta complete in one session",
+          "severity": "critical"
+        }
+      ],
+      "top_finding": "Lethal trifecta complete in one session"
+    },
+    {
+      "name": "10ML Perfume Finder",
+      "detail_url": "https://mcpservers.org/servers/mcp-10ml-com-mcp",
+      "method": "json",
+      "score": 77,
+      "grade": "C",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "no-auth",
+          "title": "Remote MCP endpoint with no visible authentication",
+          "severity": "high"
+        },
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Remote MCP endpoint with no visible authentication"
+    },
+    {
+      "name": "1Stay Hotel Booking",
+      "detail_url": "https://mcpservers.org/servers/stayker-com/1stay-mcp",
+      "method": "json",
+      "score": 77,
+      "grade": "C",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "no-auth",
+          "title": "Remote MCP endpoint with no visible authentication",
+          "severity": "high"
+        },
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Remote MCP endpoint with no visible authentication"
+    },
+    {
+      "name": "21st.dev Magic",
+      "detail_url": "https://mcpservers.org/servers/21st-dev/magic-mcp",
+      "method": "json",
+      "score": 77,
+      "grade": "C",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "no-auth",
+          "title": "Remote MCP endpoint with no visible authentication",
+          "severity": "high"
+        },
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Remote MCP endpoint with no visible authentication"
+    },
+    {
+      "name": "2Chat MCP",
+      "detail_url": "https://mcpservers.org/servers/2chat-mcp",
+      "method": "json",
+      "score": 77,
+      "grade": "C",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "no-auth",
+          "title": "Remote MCP endpoint with no visible authentication",
+          "severity": "high"
+        },
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Remote MCP endpoint with no visible authentication"
+    },
+    {
+      "name": "Carta",
+      "detail_url": "https://mcpservers.org/servers/carta-mcp",
+      "method": "remote-url",
+      "score": 77,
+      "grade": "C",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "no-auth",
+          "title": "Remote MCP endpoint with no visible authentication",
+          "severity": "high"
+        },
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Remote MCP endpoint with no visible authentication"
+    },
+    {
+      "name": "Cash App",
+      "detail_url": "https://mcpservers.org/servers/cash-app-mcp",
+      "method": "remote-url",
+      "score": 77,
+      "grade": "C",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "no-auth",
+          "title": "Remote MCP endpoint with no visible authentication",
+          "severity": "high"
+        },
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Remote MCP endpoint with no visible authentication"
+    },
+    {
+      "name": "Casus MCP",
+      "detail_url": "https://mcpservers.org/servers/casus-mcp",
+      "method": "remote-url",
+      "score": 77,
+      "grade": "C",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "no-auth",
+          "title": "Remote MCP endpoint with no visible authentication",
+          "severity": "high"
+        },
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Remote MCP endpoint with no visible authentication"
+    },
+    {
+      "name": "Fibery",
+      "detail_url": "https://mcpservers.org/servers/Fibery-inc/fibery-mcp-server",
+      "method": "json",
+      "score": 77,
+      "grade": "C",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "no-auth",
+          "title": "Remote MCP endpoint with no visible authentication",
+          "severity": "high"
+        },
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Remote MCP endpoint with no visible authentication"
+    },
+    {
+      "name": "Figma",
+      "detail_url": "https://mcpservers.org/servers/figma-mcp",
+      "method": "json",
+      "score": 77,
+      "grade": "C",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "no-auth",
+          "title": "Remote MCP endpoint with no visible authentication",
+          "severity": "high"
+        },
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Remote MCP endpoint with no visible authentication"
+    },
+    {
+      "name": "FileClerk",
+      "detail_url": "https://mcpservers.org/servers/fileclerk-co-uk",
+      "method": "remote-url",
+      "score": 77,
+      "grade": "C",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "no-auth",
+          "title": "Remote MCP endpoint with no visible authentication",
+          "severity": "high"
+        },
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Remote MCP endpoint with no visible authentication"
+    },
+    {
+      "name": "Last9",
+      "detail_url": "https://mcpservers.org/servers/last9/last9-mcp-server",
+      "method": "json",
+      "score": 77,
+      "grade": "C",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "no-auth",
+          "title": "Remote MCP endpoint with no visible authentication",
+          "severity": "high"
+        },
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Remote MCP endpoint with no visible authentication"
+    },
+    {
+      "name": "lastminute.com",
+      "detail_url": "https://mcpservers.org/servers/lastminute-mcp",
+      "method": "remote-url",
+      "score": 77,
+      "grade": "C",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "no-auth",
+          "title": "Remote MCP endpoint with no visible authentication",
+          "severity": "high"
+        },
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Remote MCP endpoint with no visible authentication"
+    },
+    {
+      "name": "Launchdog.dev",
+      "detail_url": "https://mcpservers.org/servers/launchdogdev-mcp",
+      "method": "remote-url",
+      "score": 77,
+      "grade": "C",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "no-auth",
+          "title": "Remote MCP endpoint with no visible authentication",
+          "severity": "high"
+        },
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Remote MCP endpoint with no visible authentication"
+    },
+    {
+      "name": "Lawve AI",
+      "detail_url": "https://mcpservers.org/servers/lawve-ai-mcp",
+      "method": "remote-url",
+      "score": 77,
+      "grade": "C",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "no-auth",
+          "title": "Remote MCP endpoint with no visible authentication",
+          "severity": "high"
+        },
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Remote MCP endpoint with no visible authentication"
+    },
+    {
+      "name": "Padel Expert Lab",
+      "detail_url": "https://mcpservers.org/servers/padel-expert-lab-mcp",
+      "method": "remote-url",
+      "score": 77,
+      "grade": "C",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "no-auth",
+          "title": "Remote MCP endpoint with no visible authentication",
+          "severity": "high"
+        },
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Remote MCP endpoint with no visible authentication"
+    },
+    {
+      "name": "Paged Website Upload",
+      "detail_url": "https://mcpservers.org/servers/paged-website-upload-mcp",
+      "method": "remote-url",
+      "score": 77,
+      "grade": "C",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "no-auth",
+          "title": "Remote MCP endpoint with no visible authentication",
+          "severity": "high"
+        },
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Remote MCP endpoint with no visible authentication"
+    },
+    {
+      "name": "PagerDuty",
+      "detail_url": "https://mcpservers.org/servers/pagerduty-mcp",
+      "method": "remote-url",
+      "score": 77,
+      "grade": "C",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "no-auth",
+          "title": "Remote MCP endpoint with no visible authentication",
+          "severity": "high"
+        },
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Remote MCP endpoint with no visible authentication"
+    },
+    {
+      "name": "Paidnice",
+      "detail_url": "https://mcpservers.org/servers/paidnice-mcp",
+      "method": "remote-url",
+      "score": 77,
+      "grade": "C",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "no-auth",
+          "title": "Remote MCP endpoint with no visible authentication",
+          "severity": "high"
+        },
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Remote MCP endpoint with no visible authentication"
+    },
+    {
+      "name": "Parallel Search",
+      "detail_url": "https://mcpservers.org/servers/parallel-mcp",
+      "method": "remote-url",
+      "score": 77,
+      "grade": "C",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "no-auth",
+          "title": "Remote MCP endpoint with no visible authentication",
+          "severity": "high"
+        },
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Remote MCP endpoint with no visible authentication"
+    },
+    {
+      "name": "Parallel Task MCP",
+      "detail_url": "https://mcpservers.org/servers/docs-parallel-ai-integrations-mcp-installation",
+      "method": "json",
+      "score": 77,
+      "grade": "C",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "no-auth",
+          "title": "Remote MCP endpoint with no visible authentication",
+          "severity": "high"
+        },
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Remote MCP endpoint with no visible authentication"
+    },
+    {
+      "name": "SignNow",
+      "detail_url": "https://mcpservers.org/servers/signnow-mcp",
+      "method": "remote-url",
+      "score": 77,
+      "grade": "C",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "no-auth",
+          "title": "Remote MCP endpoint with no visible authentication",
+          "severity": "high"
+        },
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Remote MCP endpoint with no visible authentication"
+    },
+    {
+      "name": "SigParser",
+      "detail_url": "https://mcpservers.org/servers/sigparser-mcp",
+      "method": "remote-url",
+      "score": 77,
+      "grade": "C",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "no-auth",
+          "title": "Remote MCP endpoint with no visible authentication",
+          "severity": "high"
+        },
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Remote MCP endpoint with no visible authentication"
+    },
+    {
+      "name": "Similarweb",
+      "detail_url": "https://mcpservers.org/servers/similarweb-mcp",
+      "method": "remote-url",
+      "score": 77,
+      "grade": "C",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "no-auth",
+          "title": "Remote MCP endpoint with no visible authentication",
+          "severity": "high"
+        },
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Remote MCP endpoint with no visible authentication"
+    },
+    {
+      "name": "SimpleBackups",
+      "detail_url": "https://mcpservers.org/servers/simplebackups-mcp",
+      "method": "json",
+      "score": 77,
+      "grade": "C",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "no-auth",
+          "title": "Remote MCP endpoint with no visible authentication",
+          "severity": "high"
+        },
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Remote MCP endpoint with no visible authentication"
+    },
+    {
+      "name": "URLMatcher",
+      "detail_url": "https://mcpservers.org/servers/urlmatcher-mcp",
+      "method": "remote-url",
+      "score": 77,
+      "grade": "C",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "no-auth",
+          "title": "Remote MCP endpoint with no visible authentication",
+          "severity": "high"
+        },
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Remote MCP endpoint with no visible authentication"
+    },
+    {
+      "name": "UseMo",
+      "detail_url": "https://mcpservers.org/servers/gaufire/usemo-mcp",
+      "method": "json",
+      "score": 77,
+      "grade": "C",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "no-auth",
+          "title": "Remote MCP endpoint with no visible authentication",
+          "severity": "high"
+        },
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Remote MCP endpoint with no visible authentication"
+    },
+    {
+      "name": "Fewsats",
+      "detail_url": "https://mcpservers.org/servers/Fewsats/fewsats-mcp",
+      "method": "json",
+      "score": 84,
+      "grade": "B",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": true,
+        "untrusted_content": false,
+        "exfiltration": false
+      },
+      "findings": [
+        {
+          "id": "unpinned-uvx",
+          "title": "Unpinned package auto-install (uvx, no version)",
+          "severity": "medium"
+        },
+        {
+          "id": "env-secret-inline",
+          "title": "Inline secret in env var FEWSATS_API_KEY",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Unpinned package auto-install (uvx, no version)"
+    },
+    {
+      "name": "CarWhere VIN",
+      "detail_url": "https://mcpservers.org/servers/carwhere-vin-mcp",
+      "method": "json",
+      "score": 92,
+      "grade": "A",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": false,
+        "exfiltration": false
+      },
+      "findings": [
+        {
+          "id": "unpinned-npx",
+          "title": "Unpinned package auto-install (npx, no version)",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Unpinned package auto-install (npx, no version)"
+    },
+    {
+      "name": "LeadFuze MCP Server",
+      "detail_url": "https://mcpservers.org/servers/leadfuze/mcp-server",
+      "method": "json",
+      "score": 92,
+      "grade": "A",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Two trifecta legs present \u2014 one tool away from exfiltration risk"
+    },
+    {
+      "name": "PageProofer",
+      "detail_url": "https://mcpservers.org/servers/pageproofer-mcp",
+      "method": "remote-url",
+      "score": 92,
+      "grade": "A",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": true,
+        "exfiltration": true
+      },
+      "findings": [
+        {
+          "id": "two-legs",
+          "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Two trifecta legs present \u2014 one tool away from exfiltration risk"
+    },
+    {
+      "name": "Signal Lab",
+      "detail_url": "https://mcpservers.org/servers/signal-lab-mcp",
+      "method": "json",
+      "score": 92,
+      "grade": "A",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": false,
+        "exfiltration": false
+      },
+      "findings": [
+        {
+          "id": "unpinned-npx",
+          "title": "Unpinned package auto-install (npx, no version)",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Unpinned package auto-install (npx, no version)"
+    },
+    {
+      "name": "urlDNA",
+      "detail_url": "https://mcpservers.org/servers/urldna/mcp",
+      "method": "json",
+      "score": 92,
+      "grade": "A",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": true,
+        "untrusted_content": false,
+        "exfiltration": false
+      },
+      "findings": [
+        {
+          "id": "env-secret-inline",
+          "title": "Inline secret in env var x-api-key",
+          "severity": "medium"
+        }
+      ],
+      "top_finding": "Inline secret in env var x-api-key"
+    },
+    {
+      "name": "1Password MCP",
+      "detail_url": "https://mcpservers.org/servers/1password-mcp",
+      "method": "json",
+      "score": 100,
+      "grade": "A",
+      "trifecta_complete": false,
+      "legs": {
+        "private_data": false,
+        "untrusted_content": false,
+        "exfiltration": false
+      },
+      "findings": [],
+      "top_finding": null
+    }
+  ]
+}

@@ -30,6 +30,11 @@ def main():
         })
     rows.sort(key=lambda x: x["score"])
     (ROOT / "data/leaderboard.json").write_text(json.dumps(rows, indent=2) + "\n")
+    docs_rows = [{key: row[key] for key in
+                  ("name", "score", "grade", "trifecta_complete", "source_url", "top_finding")}
+                 for row in rows]
+    (ROOT / "docs/leaderboard.json").write_text(
+        json.dumps(docs_rows, indent=2) + "\n")
 
     n = len(rows)
     indiv = [r for r in rows if "combined" not in r["name"] and "home dir" not in r["name"]]
@@ -66,7 +71,21 @@ def main():
         "- Maintainers: if a row misrepresents your documented example, open an issue and it will be corrected.",
         "- Reproduce: `python3 scripts/scan_public.py` (deterministic, stdlib only).",
     ]
-    (ROOT / "LEADERBOARD.md").write_text("\n".join(lines) + "\n")
+    # Preserve the official-servers sample section (generated from
+    # data/official-scan/ by scripts/scan_official.py) across regenerations.
+    leaderboard = ROOT / "LEADERBOARD.md"
+    official = ""
+    if leaderboard.exists():
+        old = leaderboard.read_text()
+        start = old.find("<!-- official-sample:start -->")
+        end = old.find("<!-- official-sample:end -->")
+        if start != -1 and end != -1:
+            official = old[start:end + len("<!-- official-sample:end -->")]
+    text = "\n".join(lines) + "\n"
+    if official:
+        text = text.replace("\n## Methodology & ethics",
+                            "\n" + official + "\n\n## Methodology & ethics")
+    leaderboard.write_text(text)
     print(f"{n} rows ({len(indiv)} individual) · avg all {avg} · avg individual {avg_indiv} · trifecta {trifecta} · unpinned individual {unpinned_indiv}/{len(indiv)}")
     for r in rows:
         print(f"{r['score']:>3} {r['grade']}  {r['name']}")

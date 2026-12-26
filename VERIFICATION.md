@@ -1,14 +1,11 @@
 # Verification record — Trifecta
 
-Independent pre-publish verification, 2026-12-25 (UTC) / 2026-12-26 IST.
-Purpose: ground truth for every public claim. If a claim below is not
-marked Verified, do not post it. Re-run before launch day:
-`python3 -m unittest discover -s tests -v && python3 scripts/scan_public.py`
+Independent pre-publish verification, 2026-12-25 (UTC) / 2026-12-26 IST. Purpose: ground truth for every public claim. If a claim below is not marked Verified, do not post it. Re-run before launch day: `python3 -m unittest discover -s tests -v && python3 scripts/scan_public.py`
 
 ## Commands run and results
 
 | Command | Result |
-|---|---|
+| --- | --- |
 | `python3 -m unittest discover -s tests -v` | 12 tests, all pass (10 original + 2 redaction tests added in verification) |
 | `python3 -m app.server` + POST each `samples/*` to `/api/scan` | See sample table below; `/api/health` ok, `/api/leaderboard` 17 rows |
 | `python3 scripts/scan_public.py` | `17 rows (15 individual) · avg all 87.2 · avg individual 90.9 · trifecta 1 · unpinned individual 14/15` |
@@ -20,21 +17,19 @@ marked Verified, do not post it. Re-run before launch day:
 ## Sample scores (API, verified)
 
 | Sample | UI label | Score/Grade | Trifecta |
-|---|---|---:|---|
+| --- | --- | ---: | --- |
 | `samples/safe.json` | Safe config | 100/A | No |
 | `samples/risky.json` | Typical dev setup | 26/F | Yes |
 | `samples/lethal.json` | Lethal config | 0/F | Yes |
 | `samples/risky-skill.md` | Risky SKILL.md | 34/F | Yes |
 | `samples/safe-skill.md` | (not in UI) | 100/A | No |
 
-Note the two different "typical" numbers, both correct, do not conflate:
-UI sample `risky.json` (filesystem at **home** + fetch + GitHub) = **26/F**.
-Leaderboard composite (filesystem **scoped to project** + fetch + GitHub) = **51/D**.
+Note the two different "typical" numbers, both correct, do not conflate: UI sample `risky.json` (filesystem at **home** + fetch + GitHub) = **26/F**. Leaderboard composite (filesystem **scoped to project** + fetch + GitHub) = **51/D**.
 
 ## Claim-by-claim evidence
 
 | Claim (README/LAUNCH/DEMO) | Verdict | Evidence |
-|---|---|---|
+| --- | --- | --- |
 | 15 documented individual configs, avg 90.9 | Verified after correction | Recomputed from `data/public_configs.json`; was misstated as "17 documented, avg 87" — 87.2 is the average across all 17 rows including home-dir variant + composite |
 | 14 of 15 individual configs unpinned | Verified after correction | Was "16 of 17 documented"; 16/17 counts variant+composite rows |
 | Filesystem home dir = 67/C | Verified | Scanner output, leaderboard row |
@@ -79,18 +74,14 @@ Leaderboard composite (filesystem **scoped to project** + fetch + GitHub) = **51
 
 ## Verdict
 
-**GO for publish** after filling `[LIVE-URL]`/`[REPO-URL]`/`[HANDLE]`
-and re-running the two commands at the top on launch day.
+**GO for publish** after filling `[LIVE-URL]`/`[REPO-URL]`/`[HANDLE]` and re-running the two commands at the top on launch day.
 
 ## GitHub Action verification (2026-12-26 IST)
 
-Added `action.yml` (composite), `app/cli.py`, `.github/workflows/ci.yml`,
-`.github/workflows/trifecta.yml` (dogfood), `tests/test_cli.py` (9 tests).
-CLI reuses `app.scanner.scan`; no duplicated logic. Inputs are passed to
-the shell via env vars, not string interpolation, to avoid script injection.
+Added `action.yml` (composite), `app/cli.py`, `.github/workflows/ci.yml`, `.github/workflows/trifecta.yml` (dogfood), `tests/test_cli.py` (9 tests). CLI reuses `app.scanner.scan`; no duplicated logic. Inputs are passed to the shell via env vars, not string interpolation, to avoid script injection.
 
 | Check | Result |
-|---|---|
+| --- | --- |
 | `python3 -m unittest discover -s tests -v` | 21 tests, all pass (12 prior + 9 CLI) |
 | CLI safe sample, `--min-score 80 --fail-on-trifecta` | 100/A, exit 0 |
 | CLI typical sample (`risky.json`), same flags | 26/F, trifecta complete, exit 1 |
@@ -103,76 +94,55 @@ the shell via env vars, not string interpolation, to avoid script injection.
 | Auto-discovery | Finds `.cursor/mcp.json` in a temp workspace (test) |
 | Annotations | `::error file=...,line=...` emitted; line is best-effort evidence match |
 
-Limitations: the action has not run on GitHub itself yet; that happens
-after publish (dogfood workflow uses `uses: ./` on the safe sample and
-asserts typical/lethal samples fail). `sjsingh101/trifecta@v1` in the
-README is a placeholder until the repo and a `v1` tag exist. Annotation
-line numbers are best-effort (evidence token match), not parser-exact.
-Test-count claims in LINKEDIN.md updated 12/12 to 21/21.
+Limitations: the action has not run on GitHub itself yet; that happens after publish (dogfood workflow uses `uses: ./` on the safe sample and asserts typical/lethal samples fail). The README example now points to `sjsingh101/trifecta@v1.0.0`. Annotation line numbers are best-effort (evidence token match), not parser-exact. Test-count claims in LINKEDIN.md updated 12/12 to 21/21.
 
 ## Pages site + issue scan verification (2026-12-26 IST)
 
-Added: `docs/` GitHub Pages site (client-side scanner), `docs/scanner.js`
-(full JS port of `app/scanner.py`), `docs/app.js`, `docs/style.css`,
-`docs/leaderboard.json` (trimmed from `data/leaderboard.json`),
-`.github/workflows/pages.yml`, `.github/workflows/scan-request.yml`,
-`.github/ISSUE_TEMPLATE/scan.md`, `scripts/scan_issue.py`,
-`tests/test_js_parity.py`, `tests/test_scan_issue.py`. CI now installs
-Node so parity tests run there; CI/dogfood workflows gained
-`permissions: contents: read`.
+Added: `docs/` GitHub Pages site (client-side scanner), `docs/scanner.js` (full JS port of `app/scanner.py`), `docs/app.js`, `docs/style.css`, `docs/leaderboard.json` (trimmed from `data/leaderboard.json`), `.github/workflows/pages.yml`, `.github/workflows/scan-request.yml`, `.github/ISSUE_TEMPLATE/scan.md`, `scripts/scan_issue.py`, `tests/test_js_parity.py`, `tests/test_scan_issue.py`. CI now installs Node so parity tests run there; CI/dogfood workflows gained `permissions: contents: read`.
 
-Architecture: repo is both angles. Pages serves `docs/` at
-https://sjsingh101.github.io/trifecta/ (planned URL; needs repo +
-Settings > Pages > Source: GitHub Actions, then first deploy).
-Scanner runs entirely in the browser; no backend, no upload.
-Issue flow: issue titled `[scan] ...` or `/trifecta` comment with a
-config in a code block triggers `scan-request.yml`, which comments
-the report and labels `trifecta-pass`/`trifecta-fail` (+
-`trifecta-complete` when applicable). Pass = score >= 80 and no
-complete trifecta.
+Architecture: repo is both angles. Pages serves `docs/` at https://sjsingh101.github.io/trifecta/ (planned URL; needs repo + Settings > Pages > Source: GitHub Actions, then first deploy). Scanner runs entirely in the browser; no backend, no upload. Issue flow: issue titled `[scan] ...` or `/trifecta` comment with a config in a code block triggers `scan-request.yml`, which comments the report and labels `trifecta-pass`/`trifecta-fail` (+ `trifecta-complete` when applicable). Pass = score >= 80 and no complete trifecta.
 
 Security decisions:
-- Pages: CSP meta (`default-src 'none'`, script/style/connect
-  `'self'` only), no external scripts/fonts/trackers, rendering via
-  `textContent`/`createElement` only (grep: no `innerHTML`/`eval`),
-  leaderboard links allowlisted to `https://github.com/`, report-card
-  SVG values XML-escaped. Pasted configs never leave the browser and
-  are not stored.
-- Issue scan: issue/comment text via env vars, never shell
-  interpolation; first fenced code block only, 64 KB body / 32 KB
-  config caps; static analysis only, config commands never executed
-  or contacted; permissions `contents: read` + `issues: write`;
-  concurrency one run per issue; 5-minute timeout; bot comments
-  cannot retrigger (requires `/trifecta` prefix + non-bot sender);
-  labels validated against an allowlist in shell before `gh` calls.
-  No `pull_request_target`, no untrusted checkout; fork PRs use the
-  Action in their own CI (documented in README).
-- Comment injection: scanner redacts secrets in evidence;
-  `scan_issue.py` additionally escapes markdown/HTML, pipes,
-  backticks, and splits `@mentions` with a zero-width space in every
-  user-controlled string.
-- Actions pinned to major tags (`checkout@v4`, `setup-python@v5`,
-  `setup-node@v4`, `configure-pages@v5`, `upload-pages-artifact@v3`,
-  `deploy-pages@v4`), consistent with existing workflows. Full SHA
-  pinning recommended at publish (e.g. via Dependabot); SHAs were not
-  invented here because they could not be verified offline.
+
+- Pages: CSP meta (`default-src 'none'`, script/style/connect `'self'` only), no external scripts/fonts/trackers, rendering via `textContent`/`createElement` only (grep: no `innerHTML`/`eval`), leaderboard links allowlisted to `https://github.com/`, report-card SVG values XML-escaped. Pasted configs never leave the browser and are not stored.
+- Issue scan: issue/comment text via env vars, never shell interpolation; first fenced code block only, 64 KB body / 32 KB config caps; static analysis only, config commands never executed or contacted; permissions `contents: read` + `issues: write`; concurrency one run per issue; 5-minute timeout; bot comments cannot retrigger (requires `/trifecta` prefix + non-bot sender); labels validated against an allowlist in shell before `gh` calls. No `pull_request_target`, no untrusted checkout; fork PRs use the Action in their own CI (documented in README).
+- Comment injection: scanner redacts secrets in evidence; `scan_issue.py` additionally escapes markdown/HTML, pipes, backticks, and splits `@mentions` with a zero-width space in every user-controlled string.
+- Actions pinned to major tags (`checkout@v4`, `setup-python@v5`, `setup-node@v4`, `configure-pages@v5`, `upload-pages-artifact@v3`, `deploy-pages@v4`), consistent with existing workflows. Full SHA pinning recommended at publish (e.g. via Dependabot); SHAs were not invented here because they could not be verified offline.
 
 | Check | Result |
-|---|---|
-| `python3 -m unittest discover -s tests` | 33 tests, all pass (21 prior + 2 JS parity + 10 issue-scan) |
+| --- | --- |
+| `python3 -m unittest discover -s tests` | 35 tests, all pass (34 prior + 1 docs UI scan-button regression) |
 | JS/Python parity | Score, grade, trifecta, legs, finding (id, severity, server) multiset identical on 5 samples + all 17 leaderboard configs + 3 adversarial configs (secret, http token URL, read-only-mutates). Headline: safe 100, typical 26, lethal 0, risky skill 34, combined 51 |
 | Issue extraction, malicious inputs | Shell metachars inert (simulated workflow step: `/tmp/pwned` not created); secret + password absent from comment, `[REDACTED]` present; markdown/@mention/HTML injection neutralised, table rows intact; oversized config and huge body rejected without crash; no-fence gets instructions comment |
 | Workflow/action YAML | All parse (PyYAML); permissions minimal as above |
 | `node --check docs/scanner.js docs/app.js` | OK |
 | Pages files served locally | `/`, scanner.js, app.js, style.css, leaderboard.json all HTTP 200 |
 | Leaderboard reproduction | `scripts/scan_public.py` unchanged output |
-| Launch copy | Post ~173 words, article ~531, no background line; test-count claims updated to 33/33; planned repo/Pages URLs filled in |
+| Launch copy | Post ~173 words, article ~531, no background line; test-count claims updated to 35/35; planned repo/Pages URLs filled in |
 
-Limitations: Pages deploy and issue-scan workflow have not run on
-GitHub yet; that happens after publish (repo creation, Pages source
-setting, `v1` tag for the Action). JS parity covers score/grade/
-legs/findings; evidence strings may differ in JSON spacing from
-Python. The browser report has no SHA fingerprint (Python-only).
-Issue-scan abuse control relies on GitHub rate limits plus the caps
-above; a determined spammer can still open many issues, each costing
-one short workflow run.
+Limitations: Pages deploy and issue-scan workflow have not run on GitHub yet; that happens after publish (repo creation, Pages source setting, `v1` tag for the Action). JS parity covers score/grade/ legs/findings; evidence strings may differ in JSON spacing from Python. The browser report has no SHA fingerprint (Python-only). Issue-scan abuse control relies on GitHub rate limits plus the caps above; a determined spammer can still open many issues, each costing one short workflow run.
+
+## Official servers sample verification (2026-12-26 IST)
+
+Source: https://mcpservers.org/official, 1,359 listed. Robots.txt allows `/` (disallows `/admin`, `/api/`). Direct scripted fetch was Cloudflare-challenged (403); extraction used browser page reads. Sampled listing pages 1, 8, 15, 22, 29, 36, 43 (210 listings). Detail pages attempted: 44; 43 returned in full and one (Field Ascend) was truncated partway. Nine complete detail pages had no extractable config. The remaining 166 sampled listings were never fetched after the site rate-limited the crawl (HTTP 429). Configs extracted and scanned: 34 (17 documented `mcpServers` JSON, 17 documented remote URL). Do not claim all 1,359 were scanned.
+
+Results (`python3 scripts/scan_official.py`, data in `data/official-scan/`, output `data/official_leaderboard.json`): average 80.0/100, median 77, grades 6 A / 1 B / 27 C, trifecta complete 1/34, two legs 28/34, no visible auth in config text 26/34, unpinned 3/34.
+
+Caveats: biased partial sample (first entries per sampled page); remote OAuth auth is invisible in config text, so no-auth means not visible, not absent; keyword leg detection.
+
+Bug found and fixed in this pass: scanner did not recognise `serverUrl`/`httpUrl` config keys, so a remote config using `serverUrl` scored 100/A with no findings. Fixed in `app/scanner.py` and `docs/scanner.js`, regression test added, 35/35 tests pass including JS parity. Manual sample check: extracted configs inspected against detail-page notes; placeholders only, no real secrets in `data/official-scan/`.
+
+## Runner detection fix (2026-12-26 IST)
+
+User-found bug: combined filesystem+fetch+GitHub config scored 51/D with `npx -y @modelcontextprotocol/server-filesystem`, but 59 with `npm -y ...` because the unpinned-npx finding (-8, medium) disappeared. `npm -y <package>` is not a valid package runner (npx / npm exec is), so the scanner was rewarding a typo.
+
+Fix in `app/scanner.py` and `docs/scanner.js` (parity): tokenised runner parsing detects unpinned auto-install via `npx`, `npm exec`/`npm x`, `pnpm dlx`, `yarn dlx`, `bunx`/`bun x`, `uvx`, and `pipx run`; exact pins (`pkg@1.2.3`, `@scope/pkg@1.2.3`, `pkg==1.2.3`) and `npx --no-install` are not flagged, ranges/`@latest` are. Invalid runner use (`npm -y <package>`, `npm <scope/package>`) gets an `invalid-runner` medium finding (-8) with evidence and remediation to use a real runner with a pinned version.
+
+| Check | Result |
+| --- | --- |
+| Combined config, filesystem via `npx` | 51/D before and after |
+| Combined config, filesystem via `npm` typo | 59 before, 51/D after (`invalid-runner` on filesystem) |
+| `npm exec --yes -- @scope/pkg`, `pnpm dlx`, `yarn dlx`, `bunx`, `pipx run` unpinned | Each flagged, 92/A single-server |
+| Pinned `npx -y pkg@1.2.3` and other pinned runners | Not flagged |
+| `python3 -m unittest discover -s tests` | 38 tests, all pass (35 prior + 3 runner regressions; JS parity cases added for npm typo, npm exec, pinned npx, dlx/bunx/pipx) |
+| Leaderboard reproduction | Unchanged: 17 rows (15 individual), avg individual 90.9, combined 51/D, unpinned individual 14/15 |

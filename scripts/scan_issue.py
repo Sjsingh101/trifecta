@@ -33,7 +33,7 @@ FOOTER = (
     "\n---\nStatic analysis of config text only. No server in the config "
     "was contacted or executed. A clean score is not an audit. "
     "Scan locally at https://sjsingh101.github.io/trifecta/ or add the "
-    "GitHub Action (`sjsingh101/trifecta@v1`) to CI. "
+    "GitHub Action (`sjsingh101/trifecta@v1.0.0`) to CI. "
     "Comment `/trifecta` with an updated config in a code block to re-scan.\n"
 )
 

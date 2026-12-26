@@ -102,6 +102,76 @@
     return ["tool_list", [{ name: "tools", text: raw, config: {} }]];
   }
 
+  const RUNNER_VALUE_FLAGS = new Set(["--package", "-p", "--from", "--with", "--spec", "--python", "--registry", "--cache", "--prefix", "--cwd", "--dir", "-C"]);
+  const RUNNER_PACKAGE_FLAGS = new Set(["--package", "-p", "--from", "--spec"]);
+  const NPM_SUBCOMMANDS = new Set(["exec", "x", "run", "run-script", "start", "test", "install", "i", "ci", "init", "create", "add", "remove", "update", "list", "ls", "view", "info", "pack", "publish", "version", "help", "config", "cache", "audit", "outdated", "why", "link", "unlink", "root", "bin", "prefix", "get", "set", "pkg", "doctor", "fund", "explore"]);
+  function runnerTokens(cmd, args) {
+    const tokens = [];
+    for (const part of [cmd].concat(args)) {
+      for (let tok of String(part).trim().split(/\s+/)) {
+        tok = tok.replace(/^["'`,;]+|["'`,;]+$/g, "");
+        if (tok) tokens.push(tok);
+      }
+    }
+    return tokens;
+  }
+  function baseCommand(tok) {
+    return tok.split(/[/\\]/).pop().toLowerCase().replace(/\.(exe|cmd|bat|ps1)$/, "");
+  }
+  function packageAfter(tokens, start) {
+    let i = start, noInstall = false;
+    while (i < tokens.length) {
+      const tok = tokens[i], low = tok.toLowerCase();
+      if (low === "--") { i += 1; continue; }
+      if (low === "--no-install" || low === "--no_install") { noInstall = true; i += 1; continue; }
+      if (RUNNER_PACKAGE_FLAGS.has(low)) return [i + 1 < tokens.length ? tokens[i + 1] : null, noInstall];
+      if ([...RUNNER_PACKAGE_FLAGS].some((f) => low.startsWith(f + "="))) return [tok.split("=").slice(1).join("="), noInstall];
+      if (RUNNER_VALUE_FLAGS.has(low)) { i += 2; continue; }
+      if ([...RUNNER_VALUE_FLAGS].some((f) => low.startsWith(f + "="))) { i += 1; continue; }
+      if (tok.startsWith("-")) { i += 1; continue; }
+      return [tok, noInstall];
+    }
+    return [null, noInstall];
+  }
+  function isPinnedPackage(pkg) {
+    if (!pkg) return true;
+    const low = pkg.toLowerCase();
+    if (["./", "../", "/", "~", "file:", "link:", "workspace:"].some((p) => low.startsWith(p))) return true;
+    if (pkg.includes("==")) return /==\d/.test(pkg);
+    return /@\d+\.\d+\.\d+(?:[-+][0-9A-Za-z.-]+)?$/.test(pkg);
+  }
+  function runnerFindings(cmd, args) {
+    const tokens = runnerTokens(cmd, args);
+    const out = [];
+    for (let i = 0; i < tokens.length; i += 1) {
+      const base = baseCommand(tokens[i]);
+      const nxt = i + 1 < tokens.length ? tokens[i + 1].toLowerCase() : "";
+      let runner = null;
+      if (base === "npx") runner = ["unpinned-npx", "npx", i + 1];
+      else if (base === "npm" && (nxt === "exec" || nxt === "x")) runner = ["unpinned-npm-exec", "npm exec", i + 2];
+      else if ((base === "pnpm" || base === "yarn") && nxt === "dlx") runner = ["unpinned-" + base + "-dlx", base + " dlx", i + 2];
+      else if (base === "bunx" || (base === "bun" && nxt === "x")) runner = ["unpinned-bunx", "bunx", base === "bunx" ? i + 1 : i + 2];
+      else if (base === "uvx") runner = ["unpinned-uvx", "uvx", i + 1];
+      else if (base === "pipx" && nxt === "run") runner = ["unpinned-pipx-run", "pipx run", i + 2];
+      else if (base === "npm" && (nxt === "-y" || nxt === "--yes")) {
+        const [pkg] = packageAfter(tokens, i + 1);
+        if (pkg) out.push(["invalid-runner", "npm -y"]);
+        continue;
+      } else if (base === "npm" && nxt && !nxt.startsWith("-") && !NPM_SUBCOMMANDS.has(nxt) && (nxt.includes("/") || nxt.startsWith("@"))) {
+        out.push(["invalid-runner", "npm"]);
+        continue;
+      }
+      if (runner) {
+        const [fid, label, start] = runner;
+        const [pkg, noInstall] = packageAfter(tokens, start);
+        if (pkg && !noInstall && !isPinnedPackage(pkg)) out.push([fid, label]);
+      }
+    }
+    const seen = new Set(), unique = [];
+    for (const [fid, label] of out) if (!seen.has(fid)) { seen.add(fid); unique.push([fid, label]); }
+    return unique;
+  }
+
   function scan(rawIn) {
     const [inputType, servers] = parseInput(rawIn);
     const findings = [];
@@ -127,7 +197,7 @@
       }
       const cmd = String(cfg.command ?? "");
       const args = Array.isArray(cfg.args) ? cfg.args.map(String) : [];
-      const url = String(cfg.url || cfg.endpoint || "");
+      const url = String(cfg.url || cfg.serverUrl || cfg.httpUrl || cfg.endpoint || "");
       const env = isObj(cfg.env) ? cfg.env : {};
       const headers = isObj(cfg.headers) ? cfg.headers : {};
 
@@ -151,13 +221,14 @@
         }
       }
       const joined = [cmd].concat(args).join(" ");
-      if (/\bnpx\b.*\s-y\b/.test(joined) && !/@\d+\.\d+/.test(joined)) {
-        add("unpinned-npx", "Unpinned package auto-install (npx -y, no version)", "medium", "supply_chain", name, joined.slice(0, 180),
-          "Pin exact versions (package@x.y.z) and review changelogs before upgrading; tool lists can drift between approvals.");
-      }
-      if (/\buvx\b/.test(joined) && !/==|@\d/.test(joined)) {
-        add("unpinned-uvx", "Unpinned package auto-install (uvx, no version)", "medium", "supply_chain", name, joined.slice(0, 180),
-          "Pin exact versions and verify the package source before first run.");
+      for (const [fid, label] of runnerFindings(cmd, args)) {
+        if (fid === "invalid-runner") {
+          add(fid, "Invalid package runner (" + label + " does not run a package; use npx or npm exec)", "medium", "supply_chain", name, joined.slice(0, 180),
+            "Use a real runner (npx / npm exec / pnpm dlx / bunx / uvx) with an exact pinned version (package@x.y.z). A mistyped runner must not look safer than the correct command.");
+        } else {
+          add(fid, "Unpinned package auto-install (" + label + ", no version)", "medium", "supply_chain", name, joined.slice(0, 180),
+            "Pin exact versions (package@x.y.z) and review changelogs before upgrading; tool lists can drift between approvals.");
+        }
       }
       if (/curl[^\n|]*\|\s*(bash|sh)\b/.test(text)) {
         add("curl-pipe-shell", "curl | shell install pattern", "critical", "supply_chain", name, text.slice(0, 180),
