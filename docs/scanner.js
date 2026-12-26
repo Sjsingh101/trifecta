@@ -11,12 +11,12 @@
       /postgres|mysql|sqlite|mongodb|redis|database|supabase|snowflake|bigquery/i,
       /gmail|inbox|email[_ -]?(read|search|list)|google[_ -]?drive|notion|confluence|slack[_ -]?(history|read|search)/i,
       /memory|knowledge[_ -]?graph|vector[_ -]?store|embeddings?/i,
-      /\.env\b|\.ssh\b|credentials?|secrets?|api[_ -]?keys?|access[_ -]?token/i,
+      /\.env\b|\.ssh\b/i,
       /customer|private[_ -]?repo|internal[_ -]?(doc|wiki|api)/i,
     ],
     untrusted_content: [
       /fetch|web[_ -]?(search|scrape|browse)|browser|puppeteer|playwright|selenium/i,
-      /brave[_ -]?search|tavily|exa|search[_ -]?the[_ -]?web|rss|news[_ -]?feed/i,
+      /brave[_ -]?search|tavily|\bexa\b|search[_ -]?the[_ -]?web|rss|news[_ -]?feed/i,
       /github[_ -]?(issue|pull|pr)|issue[_ -]?body|pull[_ -]?request/i,
       /inbox|incoming[_ -]?email|support[_ -]?ticket|uploaded[_ -]?file|webpage|url[_ -]?content/i,
       /gmail|slack|discord|notion|confluence|jira|linear|zendesk|intercom/i,
@@ -29,8 +29,8 @@
       /\bfetch\b|gmail|slack|discord|telegram|smtp|sendgrid|twilio/i,
     ],
     shell_exec: [
-      /shell|bash|zsh|terminal|exec(ute)?[_ -]?(command|code)|run[_ -]?command|subprocess|command[_ -]?line/i,
-      /code[_ -]?(execution|interpreter)|python[_ -]?repl|eval\b/i,
+      /\b(shell|bash|zsh|terminal)\b|exec(ute)?[_ -]?(command|code)|run[_ -]?command|subprocess|command[_ -]?line/i,
+      /code[_ -]?(execution|interpreter)|python[_ -]?repl|\beval\b/i,
     ],
     fs_write: [
       /write[_ -]?file|edit[_ -]?file|delete[_ -]?file|move[_ -]?file|create[_ -]?directory|apply[_ -]?patch/i,
@@ -55,6 +55,9 @@
   const SECRET_VALUE_RE = /(sk-[A-Za-z0-9_\-]{16,}|ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|xox[baprs]-[A-Za-z0-9\-]{10,}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY-----)/;
   const BROAD_PATHS = new Set(["/", "~", "~/", "/home", "/Users", "C:\\", "*", ".", "./"]);
   const READONLY_RE = /read[-_ ]?only|readonly|read only mode/i;
+  const PLACEHOLDER_RE = /(your[-_ ]|optional[-_ ]|example|placeholder|redacted|changeme|replace[-_ ]?me|xxx+|<[^>]+>|\$\{)/i;
+  function isPlaceholder(v) { return PLACEHOLDER_RE.test(v || ""); }
+  function isLoopbackUrl(url) { return /^https?:\/\/(localhost|127\.\d+\.\d+\.\d+|\[::1\])([:/]|$)/i.test(url); }
 
   function redact(text) {
     text = text.replace(new RegExp(SECRET_VALUE_RE.source, "g"), "[REDACTED-SECRET]");
@@ -181,6 +184,7 @@
       exfiltration: { present: false, evidence: [] },
     };
     let checks = 0;
+    const noAuthEndpoints = [];
     function add(id, title, severity, category, server, evidence, remediation) {
       findings.push({ id, title, severity, category, server, evidence: redact(evidence), remediation });
     }
@@ -235,23 +239,25 @@
           "Never pipe remote scripts into a shell. Download, inspect, checksum, then run.");
       }
       if (url) {
-        for (const legName of ["untrusted_content", "exfiltration"]) {
-          legs[legName].present = true;
-          legs[legName].evidence.push(name + ": remote endpoint " + url);
+        const loopback = isLoopbackUrl(url);
+        const host = url.includes("://") ? url.split("/")[2] : url;
+        const templateHost = /(^your[-_]|<|_host|placeholder)/i.test(host);
+        if (!loopback && !templateHost) {
+          legs.exfiltration.present = true;
+          legs.exfiltration.evidence.push(name + ": remote endpoint " + url);
         }
         const hasAuth = Object.keys(headers).length > 0 ||
           Object.keys(env).some((k) => /token|key|auth/i.test(k)) ||
           /authorization|bearer|api[-_]?key/.test(low);
-        if (url.startsWith("http://")) {
+        if (url.startsWith("http://") && !loopback && !templateHost) {
           add("plain-http", "Remote MCP endpoint over plain HTTP", "high", "network", name, url,
             "Use HTTPS; plain HTTP lets anyone on the path read tool calls and inject responses.");
         }
-        if (!hasAuth) {
-          add("no-auth", "Remote MCP endpoint with no visible authentication", "high", "auth", name, url,
-            "Require OAuth or a scoped API token, and verify the server enforces it — unauthenticated remote endpoints are a recurring MCP deployment mistake.");
-        }
-        if (/[?&](token|key|secret|password)=/i.test(url)) {
-          add("secret-in-url", "Secret passed in URL query string", "high", "secrets", name, url,
+        if (!hasAuth && !loopback && !templateHost) noAuthEndpoints.push(url);
+        const mSecret = url.match(/[?&](token|key|secret|password)=([^&\s]*)/i);
+        if (mSecret) {
+          add("secret-in-url", "Secret passed in URL query string",
+            isPlaceholder(mSecret[2]) ? "medium" : "high", "secrets", name, url,
             "Move secrets to headers/env; URLs leak into logs, history and screenshots.");
         }
       }
@@ -261,7 +267,7 @@
           "Rotate this secret if it was shared anywhere, then reference it via environment/secret manager instead of inline config.");
       }
       for (const [k, v] of Object.entries(env)) {
-        if (/token|key|secret|password/i.test(String(k)) && typeof v === "string" && v.length > 12 && !v.startsWith("${")) {
+        if (/token|key|secret|password/i.test(String(k)) && typeof v === "string" && v.length > 12 && !v.startsWith("${") && !isPlaceholder(v)) {
           add("env-secret-inline", "Inline secret in env var " + k, "medium", "secrets", name,
             k + "=[redacted, " + v.length + " chars]",
             "Reference secrets from your OS keychain/secret manager; inline values end up in dotfile repos and backups.");
@@ -288,6 +294,12 @@
           checks += 1;
         }
       }
+    }
+    if (noAuthEndpoints.length) {
+      add("no-auth", "Remote MCP endpoint(s) with no visible authentication",
+        "medium", "auth", "session",
+        noAuthEndpoints.length + " endpoint(s), e.g. " + noAuthEndpoints[0],
+        "Check the auth model before connecting: many remote servers use OAuth on first connect, which config text does not show. If there is no OAuth or scoped token, do not connect it to private data.");
     }
     const present = Object.keys(legs).filter((k) => legs[k].present);
     const trifecta = present.length === 3;

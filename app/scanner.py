@@ -27,12 +27,12 @@ SIGNALS: dict[str, list[str]] = {
         r"postgres|mysql|sqlite|mongodb|redis|database|supabase|snowflake|bigquery",
         r"gmail|inbox|email[_ -]?(read|search|list)|google[_ -]?drive|notion|confluence|slack[_ -]?(history|read|search)",
         r"memory|knowledge[_ -]?graph|vector[_ -]?store|embeddings?",
-        r"\.env\b|\.ssh\b|credentials?|secrets?|api[_ -]?keys?|access[_ -]?token",
+        r"\.env\b|\.ssh\b",
         r"customer|private[_ -]?repo|internal[_ -]?(doc|wiki|api)",
     ],
     "untrusted_content": [
         r"fetch|web[_ -]?(search|scrape|browse)|browser|puppeteer|playwright|selenium",
-        r"brave[_ -]?search|tavily|exa|search[_ -]?the[_ -]?web|rss|news[_ -]?feed",
+        r"brave[_ -]?search|tavily|\bexa\b|search[_ -]?the[_ -]?web|rss|news[_ -]?feed",
         r"github[_ -]?(issue|pull|pr)|issue[_ -]?body|pull[_ -]?request",
         r"inbox|incoming[_ -]?email|support[_ -]?ticket|uploaded[_ -]?file|webpage|url[_ -]?content",
         r"gmail|slack|discord|notion|confluence|jira|linear|zendesk|intercom",
@@ -45,8 +45,8 @@ SIGNALS: dict[str, list[str]] = {
         r"\bfetch\b|gmail|slack|discord|telegram|smtp|sendgrid|twilio",
     ],
     "shell_exec": [
-        r"shell|bash|zsh|terminal|exec(ute)?[_ -]?(command|code)|run[_ -]?command|subprocess|command[_ -]?line",
-        r"code[_ -]?(execution|interpreter)|python[_ -]?repl|eval\b",
+        r"\b(shell|bash|zsh|terminal)\b|exec(ute)?[_ -]?(command|code)|run[_ -]?command|subprocess|command[_ -]?line",
+        r"code[_ -]?(execution|interpreter)|python[_ -]?repl|\beval\b",
     ],
     "fs_write": [
         r"write[_ -]?file|edit[_ -]?file|delete[_ -]?file|move[_ -]?file|create[_ -]?directory|apply[_ -]?patch",
@@ -76,6 +76,17 @@ SECRET_VALUE_RE = re.compile(
 )
 BROAD_PATHS = {"/", "~", "~/", "/home", "/Users", "C:\\", "*", ".", "./"}
 READONLY_RE = re.compile(r"read[-_ ]?only|readonly|read only mode", re.I)
+_PLACEHOLDER_RE = re.compile(
+    r"(your[-_ ]|optional[-_ ]|example|placeholder|redacted|changeme|"
+    r"replace[-_ ]?me|xxx+|<[^>]+>|\$\{)", re.I)
+
+
+def _is_placeholder(value: str) -> bool:
+    return bool(_PLACEHOLDER_RE.search(value or ""))
+
+
+def _is_loopback_url(url: str) -> bool:
+    return bool(re.match(r"https?://(localhost|127\.\d+\.\d+\.\d+|\[::1\])([:/]|$)", url, re.I))
 
 
 @dataclass
@@ -298,6 +309,7 @@ def scan(raw: str) -> Report:
     findings: list[Finding] = []
     legs = {"private_data": Leg(), "untrusted_content": Leg(), "exfiltration": Leg()}
     checks = 0
+    no_auth_endpoints: list[str] = []
 
     def add(fid, title, sev, cat, server, evidence, remediation):
         findings.append(Finding(fid, title, sev, cat, server, _redact(evidence), remediation))
@@ -362,20 +374,27 @@ def scan(raw: str) -> Report:
 
         # --- remote server auth ---
         if url:
-            for leg_name in ("untrusted_content", "exfiltration"):
-                legs[leg_name].present = True
-                legs[leg_name].evidence.append(f"{name}: remote endpoint {url}")
+            loopback = _is_loopback_url(url)
+            host = url.split("/")[2] if "://" in url else url
+            template_host = bool(re.search(r"(^your[-_]|<|_host|placeholder)", host, re.I))
+            if not loopback and not template_host:
+                # A remote endpoint is an egress path. It is not, by itself,
+                # a source of untrusted content: that leg needs ingestion
+                # signals (fetch/search/inbox/docs), otherwise every remote
+                # server with a database keyword completes the trifecta.
+                legs["exfiltration"].present = True
+                legs["exfiltration"].evidence.append(f"{name}: remote endpoint {url}")
             has_auth = bool(headers) or any(re.search(r"token|key|auth", k, re.I) for k in env) \
                 or bool(re.search(r"authorization|bearer|api[-_]?key", low))
-            if url.startswith("http://"):
+            if url.startswith("http://") and not loopback and not template_host:
                 add("plain-http", "Remote MCP endpoint over plain HTTP", "high", "network", name,
                     url, "Use HTTPS; plain HTTP lets anyone on the path read tool calls and inject responses.")
-            if not has_auth:
-                add("no-auth", "Remote MCP endpoint with no visible authentication", "high", "auth", name,
-                    url,
-                    "Require OAuth or a scoped API token, and verify the server enforces it — unauthenticated remote endpoints are a recurring MCP deployment mistake.")
-            if re.search(r"[?&](token|key|secret|password)=", url, re.I):
-                add("secret-in-url", "Secret passed in URL query string", "high", "secrets", name,
+            if not has_auth and not loopback and not template_host:
+                no_auth_endpoints.append(url)
+            m_secret = re.search(r"[?&](token|key|secret|password)=([^&\s]*)", url, re.I)
+            if m_secret:
+                sev = "medium" if _is_placeholder(m_secret.group(2)) else "high"
+                add("secret-in-url", "Secret passed in URL query string", sev, "secrets", name,
                     url, "Move secrets to headers/env; URLs leak into logs, history and screenshots.")
 
         # --- plaintext secrets in config ---
@@ -385,7 +404,7 @@ def scan(raw: str) -> Report:
                 "Rotate this secret if it was shared anywhere, then reference it via environment/secret manager instead of inline config.")
         for k, v in env.items():
             if re.search(r"token|key|secret|password", str(k), re.I) and isinstance(v, str) and len(v) > 12 \
-                    and not v.startswith("${"):
+                    and not v.startswith("${") and not _is_placeholder(v):
                 add("env-secret-inline", f"Inline secret in env var {k}", "medium", "secrets", name,
                     f"{k}=[redacted, {len(v)} chars]",
                     "Reference secrets from your OS keychain/secret manager; inline values end up in dotfile repos and backups.")
@@ -415,6 +434,17 @@ def scan(raw: str) -> Report:
                     m.group(0)[:180],
                     "Treat tool descriptions and SKILL.md as untrusted code: review diffs, pin versions, and strip instruction-like text you did not write.")
                 checks += 1
+
+    if no_auth_endpoints:
+        # One finding per config, not per endpoint: a documented bundle of
+        # six OAuth endpoints is one documentation observation, not six
+        # stacked penalties. Medium, not high: OAuth discovery on first
+        # connect is invisible in config text (verified on Cloudinary,
+        # Supabase, Chipp, WhatsApp Agent official configs).
+        add("no-auth", "Remote MCP endpoint(s) with no visible authentication",
+            "medium", "auth", "session",
+            f"{len(no_auth_endpoints)} endpoint(s), e.g. {no_auth_endpoints[0]}",
+            "Check the auth model before connecting: many remote servers use OAuth on first connect, which config text does not show. If there is no OAuth or scoped token, do not connect it to private data.")
 
     # --- session-level trifecta verdict ---
     present = [k for k, v in legs.items() if v.present]

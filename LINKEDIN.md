@@ -2,7 +2,7 @@
 
 Numbers from `VERIFICATION.md`. Re-run before posting: `python3 -m unittest discover -s tests -v && python3 scripts/scan_public.py` Repo/Pages URLs below are planned; confirm both resolve after publish, before posting. Don't post until Instinct's double-check agrees with Muse's verification.
 
-Verified: full official servers scan from mcpservers.org/official — 1,364 listed (1,359 at scan start; the directory grew during the scan), all 46 listing pages and all 1,364 detail pages extracted, 1,009 documented configs scanned (511 first `mcpServers` JSON, 493 remote URL, 5 documented), 355 with no extractable config. Average 80.4/100, median 77, grades 218 A / 56 B / 714 C / 19 D / 2 F. 689/1,009 (68.3%) no visible auth in config text (OAuth caveat; 697 findings, multi-server configs), 734 (72.7%) two trifecta legs, 38 (3.8%) complete, 180 (17.8%) unpinned, 37 scored 100 including 1Password. Worst: Cloudinary 2/F (multi-server config, repeated no-auth), TechFabric 47/F. Also: 15 documented individual configs, average 90.9/100, 14 of 15 unpinned, filesystem at home 67/C, filesystem (project-scoped) + fetch + GitHub 51/D. 38/38 tests pass. Do not conflate 26/F (filesystem at home) with 51/D (filesystem project-scoped). Say all 1,364 listings were checked and 1,009 documented configs scanned — not that 1,364 configs were scanned.
+Verified: full official servers scan from mcpservers.org/official — 1,364 listed (1,359 at scan start; the directory grew during the scan), all 46 listing pages and all 1,364 detail pages extracted, 1,009 documented configs scanned (511 first `mcpServers` JSON, 493 remote URL, 5 documented), 355 with no extractable config. Re-scored 2026-12-27 after verifying worst scores against vendor docs: average 92.9/100, median 92, grades 987 A / 15 B / 7 C / 0 D / 0 F. 679/1,009 (67.3%) no visible auth in config text (most verified OAuth or intentionally public read-only; documentation finding, not open endpoints), 180 (17.8%) unpinned, 1 trifecta-complete on config text alone. Original worst Cloudinary 2/F and TechFabric 47/F were scanner false positives (stacked no-auth, OAuth invisible); see OUTREACH.md. Do not post old numbers. Also: 15 documented individual configs, average 90.9/100, 14 of 15 unpinned, filesystem at home 67/C, filesystem (project-scoped) + fetch + GitHub 51/D. 43/43 tests pass. Do not conflate 26/F (filesystem at home) with 51/D (filesystem project-scoped). Say all 1,364 listings were checked and 1,009 documented configs scanned — not that 1,364 configs were scanned.
 
 ---
 
@@ -12,13 +12,13 @@ Attach the 51/D report-card image. Links in the first comment.
 
 > I scanned all 1,364 official MCP servers listed on mcpservers.org. 1,009 documented an extractable config. The other 355 did not, so there was no config to scan.
 >
-> Average score: 80.4/100. Median: 77.
+> Average score: 92.9/100. Median: 92.
 >
-> 689 of 1,009 configs (68%) show no visible authentication in the config text. Many remote servers use OAuth on first connect, so this does not mean those endpoints are open. It means the config you are about to paste does not show the auth model.
+> 679 of 1,009 configs (67%) show no visible authentication in the config text. I checked the worst scores against vendor docs: most use OAuth on first connect, or are intentionally public and read-only. The endpoints are mostly fine. The config you are about to paste does not show that.
 >
-> 734 configs (73%) already have two legs of Simon Willison's lethal trifecta: private data, untrusted content, external communication. Add one more server and the session can complete it. 38 configs (3.8%) complete all three on their own. 180 (18%) use unpinned installs.
+> That is a documentation problem with a one-line fix: state the auth model next to the config. 180 configs (18%) also use unpinned installs, so the tool list can change after you approve it.
 >
-> 37 configs scored 100, including 1Password. Good configs exist. They are not the default.
+> My first scoring pass flagged Cloudinary at 2/100. That was my bug: six OAuth endpoints, counted six times. Fixed, with regression tests. Checking your own worst results before tagging anyone matters.
 >
 > I built Trifecta to check this before connecting anything. Paste an MCP config or SKILL.md. Score, trifecta legs, findings with the exact config line. Static analysis only, nothing stored. Browser, GitHub Action, or GitHub issue.
 >
@@ -62,9 +62,9 @@ Filesystem pointed at the home directory scored 67/C. The examples make this eas
 
 The combined session is the real problem. 51/D with filesystem project-scoped. The UI sample with filesystem at home plus fetch plus GitHub scores 26/F. A safe sample scores 100/A, a deliberately lethal one 0/F, a risky SKILL.md 34/F.
 
-I also scanned the official servers listed on mcpservers.org: all 1,364 listings checked, 1,009 documented configs scanned (355 had no extractable config), average 80.4/100, median 77. 689 of 1,009 (68.3%) show no visible authentication in the config text. Many use OAuth on first connect, so that does not mean the endpoints are open. It means the documented config does not show the auth model, and from the config alone you cannot tell. 734 configs (72.7%) already carry two trifecta legs, 38 (3.8%) complete all three on their own, and 180 (17.8%) use unpinned installs. 37 scored 100, including 1Password.
+I also scanned the official servers listed on mcpservers.org: all 1,364 listings checked, 1,009 documented configs scanned (355 had no extractable config), average 92.9/100, median 92 after re-scoring. 679 of 1,009 (67.3%) show no visible authentication in the config text. I verified the worst original scores against vendor docs: most use OAuth on first connect or are intentionally public read-only, so the finding is documentation, not open endpoints. 180 (17.8%) use unpinned installs, and 1 config completes all three trifecta legs on config text alone. The original worst scores, Cloudinary 2/F and TechFabric 47/F, were my scanner's false positives. Fixed with regression tests; verification table in OUTREACH.md.
 
-Verification caught bugs in my own scanner before release, including a case where a password in a config could appear in a finding's evidence. Fixed, with a regression test. 38/38 tests pass. The verification record is in the repo, and the leaderboard numbers reproduce with one command.
+Verification caught bugs in my own scanner before release, including a case where a password in a config could appear in a finding's evidence. Fixed, with a regression test. 43/43 tests pass. The verification record is in the repo, and the leaderboard numbers reproduce with one command.
 
 It also runs as a GitHub Action. Add it to CI with a minimum score and a config that completes the trifecta fails the build.
 
@@ -118,7 +118,7 @@ Threat model credit: Simon Willison, https://simonwillison.net/2025/Jun/16/the-l
 > variant (67/C) and a combined setup (51/D). Corrected
 > everywhere, verification record in the repo.
 >
-> 38/38 tests pass. If it flags something wrong on your config,
+> 43/43 tests pass. If it flags something wrong on your config,
 > tell me. That is more useful than praise.
 >
 > https://github.com/sjsingh101/trifecta

@@ -59,7 +59,7 @@ I approved a tool list. I did not approve next week's version.
 
 Pin your installs. Data: https://github.com/sjsingh101/trifecta/blob/main/LEADERBOARD.md
 
-**Official scan:** I scanned all 1,364 official MCP servers listed on mcpservers.org. 1,009 documented an extractable config; 355 did not. Average 80.4/100, median 77. 689 of 1,009 (68.3%) show no visible authentication in the config text. 734 (72.7%) have two trifecta legs; 38 (3.8%) complete all three.
+**Official scan:** I scanned all 1,364 official MCP servers listed on mcpservers.org. 1,009 documented an extractable config; 355 did not. Average 92.9/100, median 92 after false-positive verification. 679 of 1,009 (67.3%) show no visible authentication in the config text; most verified OAuth or intentionally public read-only. 180 (17.8%) unpinned installs.
 
 Many use OAuth on first connect, so no visible auth does not mean an endpoint is open. The point is narrower: the documented config does not show the auth model. Data: https://github.com/sjsingh101/trifecta/blob/main/LEADERBOARD.md
 

@@ -16,7 +16,7 @@ I had filesystem, fetch, and GitHub in one session. Then I checked what that com
 - **14 of 15** install with unpinned `npx -y` or `uvx`. The tool list can change after you approve it.
 - Filesystem at the **home directory**: **67/C**. Home is where `.env` and `.ssh` live.
 - Filesystem (project-scoped) + fetch + GitHub: **51/D**, trifecta complete. Each server scored A/B alone.
-- All official servers on mcpservers.org: 1,364 listings checked, 1,009 documented configs scanned (355 had no extractable config), average **80.4/100**, median 77. 689 of 1,009 (68.3%) show no visible authentication in the config text. Many use OAuth on first connect, so that number means the config does not show the auth model, not that the endpoint is open. 734 (72.7%) have two trifecta legs; 38 (3.8%) complete all three. See the [leaderboard](LEADERBOARD.md).
+- All official servers on mcpservers.org: 1,364 listings checked, 1,009 documented configs scanned (355 had no extractable config), average **92.9/100**, median 92. 679 of 1,009 (67.3%) show no visible authentication in the config text. Verification found most use OAuth on first connect or are intentionally public read-only, so that number means the config does not show the auth model, not that the endpoint is open. 180 (17.8%) use unpinned installs; 1 completes all three trifecta legs on config text alone. See the [leaderboard](LEADERBOARD.md).
 
 The risk is in the session, not the individual server. No single README warns you about the combination you built.
 
@@ -63,7 +63,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: sjsingh101/trifecta@v1.0.0
+      - uses: sjsingh101/trifecta@v1
         with:
           config-path: .mcp.json
           min-score: "80"

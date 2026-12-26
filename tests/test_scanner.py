@@ -113,6 +113,42 @@ class ScannerTests(unittest.TestCase):
         r = scan(cfg)
         self.assertTrue(any(f.id == "no-auth" for f in r.findings))
 
+    def test_retrieval_is_not_shell_exec(self):
+        cfg = json.dumps({"mcpServers": {"awslabs.bedrock-kb-retrieval-mcp-server": {
+            "command": "uvx", "args": ["awslabs.bedrock-kb-retrieval-mcp-server@latest"],
+            "env": {"KB_INCLUSION_TAG_KEY": "optional-tag-key-to-filter-kbs"}}}})
+        r = scan(cfg)
+        ids = {f.id for f in r.findings}
+        self.assertNotIn("shell-exec", ids)
+        self.assertNotIn("env-secret-inline", ids)
+
+    def test_loopback_http_not_flagged(self):
+        cfg = json.dumps({"mcpServers": {"eagle": {"url": "http://localhost:41596/mcp"}}})
+        r = scan(cfg)
+        self.assertEqual(r.findings, [])
+        self.assertFalse(any(v.present for v in r.legs.values()))
+
+    def test_multi_endpoint_no_auth_aggregated_medium(self):
+        cfg = json.dumps({"mcpServers": {f"s{i}": {"url": f"https://mcp{i}.example.com/mcp"} for i in range(6)}})
+        r = scan(cfg)
+        no_auth = [f for f in r.findings if f.id == "no-auth"]
+        self.assertEqual(len(no_auth), 1)
+        self.assertEqual(no_auth[0].severity, "medium")
+        self.assertGreaterEqual(r.score, 90)
+
+    def test_remote_endpoint_alone_not_untrusted_content(self):
+        cfg = json.dumps({"mcpServers": {"supabase": {"url": "https://mcp.supabase.com/mcp"}}})
+        r = scan(cfg)
+        self.assertFalse(r.trifecta_complete)
+        self.assertFalse(r.legs["untrusted_content"].present)
+
+    def test_placeholder_env_secret_not_flagged(self):
+        cfg = json.dumps({"mcpServers": {"thiri": {"command": "npx",
+            "args": ["-y", "@bluesprincemedia/thiri-mcp@1.0.0"],
+            "env": {"THIRI_API_KEY": "sk_live_your_key"}}}})
+        r = scan(cfg)
+        self.assertNotIn("env-secret-inline", {f.id for f in r.findings})
+
 
 if __name__ == "__main__":
     unittest.main()

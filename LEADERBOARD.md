@@ -31,40 +31,39 @@ Simon Willison's framing predicts, and it is what Trifecta checks.
 
 ## Official servers scan (mcpservers.org)
 
-Scanned 2026-12-26 IST. [mcpservers.org/official](https://mcpservers.org/official) listed 1,359 official servers when the scan started and 1,364 by the time it finished; the directory grew during the scan. All 46 listing pages were covered and all 1,364 detail pages were extracted, sequentially, backing off on HTTP 429 responses rather than retrying into the rate limit.
+Scanned 2026-12-26 IST, re-scored 2026-12-27 after false-positive
+verification (see OUTREACH.md). [mcpservers.org/official](https://mcpservers.org/official)
+listed 1,359 official servers when the scan started and 1,364 by
+the time it finished. All 46 listing pages and all 1,364 detail
+pages were extracted. **1,009 documented an extractable config**
+and were scanned; **355 had no extractable config**.
 
-Of the 1,364 listings, **1,009 documented an extractable config** and were scanned: 511 from the first documented `mcpServers` JSON block on the detail page, 493 from a documented remote URL where no such JSON block was present, and 5 from another documented config. The remaining **355 listings had no extractable config** on their detail page and were not config-scanned. So: every listing was checked, and every documented config found was scanned.
+Results: average **92.9/100**, median 92. Grades: 987 A, 15 B, 7 C,
+0 D, 0 F.
 
-Results for the 1,009 scanned configs: average **80.4/100**, median 77. Grades: 218 A, 56 B, 714 C, 19 D, 2 F.
+- **679 of 1,009 (67.3%)** show no visible authentication in the
+  config text. Verification of the worst original scores found most
+  of these use OAuth discovery on first connect or are intentionally
+  public read-only. The finding is documentation: the config does
+  not show the auth model, so a user pasting it cannot tell.
+- **180 of 1,009 (17.8%)** install with unpinned auto-install
+  runners (`npx -y`, `uvx`, equivalents).
+- **1 of 1,009** completes all three lethal-trifecta legs on config
+  text alone; 12 have two legs. A remote endpoint alone counts as
+  an egress leg, not as untrusted content.
+- Lowest scores after correction: Iris 67/C (shell capability +
+  unpinned), WhatsApp Agent 67/C (trifecta legs on config text;
+  OAuth 2.1 verified, so this is session composition, not missing
+  auth), THIRI 76/C (3x unpinned).
 
-- **689 of 1,009 (68.3%)** show no visible authentication in the config text. (697 no-auth findings in total; a few configs document several servers, so findings outnumber configs.)
-- **734 of 1,009 (72.7%)** have two lethal-trifecta legs present.
-- **38 of 1,009 (3.8%)** complete all three legs on config text alone.
-- **180 of 1,009 (17.8%)** install with unpinned `npx -y` / `uvx` or an equivalent auto-install runner.
-- **37 configs scored 100/A**, including 1Password MCP.
-
-Read the auth number carefully: most of these are remote endpoints, and many use OAuth on first connect. A bare URL in a config does not prove the endpoint is unauthenticated. It proves the documented config does not show the auth model. That is the finding: from the config alone, you cannot tell.
-
-Lowest scores:
-
-| Server | Score | Grade | Top observation | Source |
-| --- | ---: | --- | --- | --- |
-| Cloudinary | 2 | F | Remote MCP endpoint with no visible authentication (repeated across the several servers in its documented multi-server config) | [mcpservers.org](https://mcpservers.org/servers/cloudinary/mcp-servers) |
-| TechFabric | 47 | F | Remote MCP endpoint with no visible authentication (repeated across its documented config) | [mcpservers.org](https://mcpservers.org/servers/techfabric-mcp) |
-| AWS Bedrock KB Retrieval | 59 | D | Shell / code execution capability | [mcpservers.org](https://mcpservers.org/servers/awslabs/bedrock-kb-retrieval-mcp-server) |
-| BoardWise | 60 | D | Lethal trifecta complete in one session | [mcpservers.org](https://mcpservers.org/servers/boardwise-mcp) |
-| DB Wizard | 60 | D | Lethal trifecta complete in one session | [mcpservers.org](https://mcpservers.org/servers/mcp-db-wizard) |
-| DINO-X | 60 | D | Lethal trifecta complete in one session | [mcpservers.org](https://mcpservers.org/servers/IDEA-Research/DINO-X-MCP) |
-| Google Cloud BigQuery | 60 | D | Lethal trifecta complete in one session | [mcpservers.org](https://mcpservers.org/servers/bigquery-mcp) |
-| Learning Commons Knowledge Graph | 60 | D | Lethal trifecta complete in one session | [mcpservers.org](https://mcpservers.org/servers/learning-commons-knowledge-graph-mcp) |
-| MyMemoryBank | 60 | D | Lethal trifecta complete in one session | [mcpservers.org](https://mcpservers.org/servers/mymemorybank-mcp) |
-| Straddle | 60 | D | Lethal trifecta complete in one session | [mcpservers.org](https://mcpservers.org/servers/straddle-mcp) |
-
-Highest scores: 37 configs scored 100/A with no findings, including [1Password MCP](https://mcpservers.org/servers/1password-mcp), Box, Dovetail, Railway MCP, Sentry MCP, SonarQube, and Terraform MCP Server. The full list is in `data/official_leaderboard.json`.
-
-Method: documented install config extracted from each detail page — the first `mcpServers` JSON block where present, otherwise the documented remote URL, otherwise another documented config. Static analysis only; no server was contacted, probed, or executed. Extraction data in `data/official-scan/` (`full-page-01.json` to `full-page-46.json`), reproduce the scores with `python3 scripts/scan_official.py`. Full per-server results in `data/official_leaderboard.json`.
-
-Limitations: config text only, so OAuth and other server-side controls are invisible and a bare remote URL is flagged as "no visible authentication", not "unauthenticated"; keyword-based leg detection can misfire on names; a multi-server documented config is scored as one session, so repeated findings across its servers stack. Do not read this as a ranking of these vendors' security.
+Method: documented install config per detail page, static analysis
+only, no server contacted or probed. Data in `data/official-scan/`,
+reproduce with `python3 scripts/scan_official.py`, per-server
+results in `data/official_leaderboard.json`. Limitations: config
+text only; OAuth and server-side controls are invisible; keyword
+leg detection is heuristic. Do not read this as a ranking of
+vendors' security. Maintainers: if a row misrepresents your
+documented example, open an issue and it will be corrected.
 
 <!-- official-scan:end -->
 
