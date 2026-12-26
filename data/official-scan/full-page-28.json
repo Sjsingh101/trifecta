@@ -1,0 +1,409 @@
+[
+  {
+    "name": "Onboard MCP",
+    "detail_url": "https://mcpservers.org/servers/onboard-mcp",
+    "config": {
+      "mcpServers": {
+        "Onboard MCP": {
+          "url": "https://rest.onboard.io/mcp/sse"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "OneIQ",
+    "detail_url": "https://mcpservers.org/servers/oneiq-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "OnlyDNS",
+    "detail_url": "https://mcpservers.org/servers/onlydns-mcp",
+    "config": {
+      "mcpServers": {
+        "onlydns": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@onlydns/mcp"
+          ],
+          "env": {
+            "ONLYDNS_API_TOKEN": "odn_live_your_token_here"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "ONLYOFFICE DocSpace",
+    "detail_url": "https://mcpservers.org/servers/ONLYOFFICE/docspace-mcp",
+    "config": {
+      "mcpServers": {
+        "onlyoffice-apps": {
+          "command": "docker",
+          "args": [
+            "run",
+            "--interactive",
+            "--rm",
+            "--env",
+            "DOCSPACE_BASE_URL",
+            "--env",
+            "DOCSPACE_API_KEY",
+            "onlyoffice/docspace-mcp"
+          ],
+          "env": {
+            "DOCSPACE_BASE_URL": "https://your-instance.onlyoffice.com",
+            "DOCSPACE_API_KEY": "your-api-key"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "On-Page.ai SEO MCP",
+    "detail_url": "https://mcpservers.org/servers/on-pageai-seo-mcp",
+    "config": {
+      "mcpServers": {
+        "On-Page.ai SEO MCP": {
+          "url": "https://api.on-page.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "OpenCharts MCP",
+    "detail_url": "https://mcpservers.org/servers/arihealthbird/opencharts-mcp",
+    "config": {
+      "mcpServers": {
+        "opencharts": {
+          "type": "http",
+          "url": "https://www.opencharts.com/api/mcp",
+          "headers": {
+            "Authorization": "Bearer {{YOUR_API_KEY}}"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Openlane MCP",
+    "detail_url": "https://mcpservers.org/servers/openlane-mcp",
+    "config": {
+      "mcpServers": {
+        "Openlane MCP": {
+          "url": "https://mcp.theopenlane.io/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "OpenLore",
+    "detail_url": "https://mcpservers.org/servers/aakarim/openlore",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "OpenQR",
+    "detail_url": "https://mcpservers.org/servers/openqr-mcp",
+    "config": {
+      "mcpServers": {
+        "openqr": {
+          "url": "https://openqr.uk/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "OpenRouter",
+    "detail_url": "https://mcpservers.org/servers/openrouter-mcp",
+    "config": {
+      "mcpServers": {
+        "OpenRouter": {
+          "url": "https://mcp.openrouter.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "OpenSEO MCP",
+    "detail_url": "https://mcpservers.org/servers/openseo-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Open Targets",
+    "detail_url": "https://mcpservers.org/servers/open-targets-mcp",
+    "config": {
+      "mcpServers": {
+        "Open Targets": {
+          "url": "https://mcp.platform.opentargets.org/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "OpenTusk",
+    "detail_url": "https://mcpservers.org/servers/opentusk-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "OpenWeb Ninja MCP",
+    "detail_url": "https://mcpservers.org/servers/openweb-ninja/openwebninja-mcp",
+    "config": {
+      "mcpServers": {
+        "openwebninja": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@openwebninja/mcp-server"
+          ],
+          "env": {
+            "OPENWEBNINJA_API_KEY": "your-api-key"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "OpenZeppelin MCP Servers",
+    "detail_url": "https://mcpservers.org/servers/openzeppelin-mcp-servers",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "OP.GG",
+    "detail_url": "https://mcpservers.org/servers/opgginc/opgg-mcp",
+    "config": {
+      "mcpServers": {
+        "OP.GG": {
+          "url": "https://mcp-api.op.gg/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Opsis OSINT",
+    "detail_url": "https://mcpservers.org/servers/opsis-osint/opsis-mcp",
+    "config": {
+      "mcpServers": {
+        "opsis": {
+          "url": "https://api.useopsis.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Oracle MCP Server",
+    "detail_url": "https://mcpservers.org/servers/oracle-mcp-server",
+    "config": {
+      "mcpServers": {
+        "DataGrout": {
+          "url": "https://gateway.datagrout.ai/servers/YOUR_UUID/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Ordinal",
+    "detail_url": "https://mcpservers.org/servers/ordinal-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "orinyx-mcp",
+    "detail_url": "https://mcpservers.org/servers/orinyx-mcp",
+    "config": {
+      "mcpServers": {
+        "orinyx-mcp": {
+          "url": "https://orinyx-mcp.fly.dev/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Orion by Gravity",
+    "detail_url": "https://mcpservers.org/servers/orion-mcp",
+    "config": {
+      "mcpServers": {
+        "Orion by Gravity": {
+          "url": "https://g.runorion.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Orizn Visa",
+    "detail_url": "https://mcpservers.org/servers/mattjeff/orizn-mcp-server",
+    "config": {
+      "mcpServers": {
+        "orizn-visa": {
+          "url": "https://visa.orizn.app/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Orkosi",
+    "detail_url": "https://mcpservers.org/servers/orkosi-com-docs-ai-agents",
+    "config": {
+      "mcpServers": {
+        "orkosi": {
+          "command": "node",
+          "args": [
+            "backend/scripts/orkosi-mcp.js"
+          ],
+          "env": {
+            "ORKOSI_API_KEY": "ak_..."
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Orla",
+    "detail_url": "https://mcpservers.org/servers/orla-mcp",
+    "config": {
+      "mcpServers": {
+        "Orla": {
+          "url": "https://app.orla.finance/api/mcp/personal"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Ortto MCP Server",
+    "detail_url": "https://mcpservers.org/servers/ortto-mcp-server",
+    "config": {
+      "mcpServers": {
+        "Ortto MCP Server": {
+          "url": "https://mcp-api-us.ortto.app/mcp?jwt=<redacted>"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Orvain UI",
+    "detail_url": "https://mcpservers.org/servers/orvain-dev-docs-mcp",
+    "config": {
+      "mcpServers": {
+        "orvain": {
+          "url": "https://mcp.orvain.dev",
+          "headers": {
+            "Authorization": "Bearer <your-licence-key>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Oso Cloud MCP Server",
+    "detail_url": "https://mcpservers.org/servers/oso-cloud-mcp-server",
+    "config": {
+      "mcpServers": {
+        "oso": {
+          "command": "oso-cloud",
+          "args": [
+            "experimental",
+            "mcp"
+          ],
+          "env": {
+            "OSO_URL": "http://localhost:8080",
+            "OSO_AUTH": "e_0123456789_12345_osotesttoken01xiIn",
+            "OSO_MCP_ENVIRONMENT": "dev"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Otter.ai",
+    "detail_url": "https://mcpservers.org/servers/otter-ai-mcp",
+    "config": {
+      "mcpServers": {
+        "Otter.ai": {
+          "url": "https://mcp.otter.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "OutcomeCI",
+    "detail_url": "https://mcpservers.org/servers/outcomeci-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Outreach",
+    "detail_url": "https://mcpservers.org/servers/outreach-mcp",
+    "config": {
+      "mcpServers": {
+        "Outreach": {
+          "url": "https://api.outreach.io/mcp/"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  }
+]

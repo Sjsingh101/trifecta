@@ -1,0 +1,382 @@
+[
+  {
+    "name": "Needle",
+    "detail_url": "https://mcpservers.org/servers/needle-ai/needle-mcp",
+    "config": {
+      "mcpServers": {
+        "needle": {
+          "url": "https://needle.app/mcp/v1"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Nemeton MCP",
+    "detail_url": "https://mcpservers.org/servers/juergenkoller-software/nemeton-mcp",
+    "config": {
+      "mcpServers": {
+        "nemeton": {
+          "command": "/path/to/NemetonMCP",
+          "env": {
+            "NEMETON_PORT": "22100",
+            "NEMETON_TOKEN": "your-token-here"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Neo4j",
+    "detail_url": "https://mcpservers.org/servers/neo4j-contrib/mcp-neo4j",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Neon",
+    "detail_url": "https://mcpservers.org/servers/neondatabase/mcp-server-neon",
+    "config": {
+      "mcpServers": {
+        "Neon": {
+          "type": "http",
+          "url": "https://mcp.neon.tech/mcp?category=projects&category=branches&category=endpoints&category=querying&category=schema"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "NetDocuments",
+    "detail_url": "https://mcpservers.org/servers/netdocuments-mcp",
+    "config": {
+      "mcpServers": {
+        "NetDocuments": {
+          "url": "https://web-api.us.netdocuments.app/connect/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Netlify",
+    "detail_url": "https://mcpservers.org/servers/netlify/netlify-mcp",
+    "config": {
+      "mcpServers": {
+        "netlify": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@netlify/mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "NETTS",
+    "detail_url": "https://mcpservers.org/servers/netts-mcp",
+    "config": {
+      "mcpServers": {
+        "NETTS": {
+          "url": "https://doc.netts.io/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Newsmind",
+    "detail_url": "https://mcpservers.org/servers/newsmind-app",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Nextesy MCP",
+    "detail_url": "https://mcpservers.org/servers/nextesy-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Next.js DevTools MCP",
+    "detail_url": "https://mcpservers.org/servers/vercel/next-devtools-mcp",
+    "config": {
+      "mcpServers": {
+        "next-devtools": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "next-devtools-mcp@latest"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Nifty \u2013 AI Project Management & Team Collaboration",
+    "detail_url": "https://mcpservers.org/servers/nifty-mcp",
+    "config": {
+      "mcpServers": {
+        "nifty": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "mcp-remote",
+            "https://mcp.niftypm.com/mcp",
+            "--header",
+            "Authorization:${NIFTY_AUTH}"
+          ],
+          "env": {
+            "NIFTY_AUTH": "Bearer <your Nifty personal access token>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Nimgir",
+    "detail_url": "https://mcpservers.org/servers/nimgir-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Nitrosend",
+    "detail_url": "https://mcpservers.org/servers/nitrosend-mcp",
+    "config": {
+      "mcpServers": {
+        "Nitrosend": {
+          "url": "https://api.nitrosend.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "No-code Slack MCP Client (Powered by Runbear)",
+    "detail_url": "https://mcpservers.org/servers/no-code-slack-mcp-client",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Node Mantis",
+    "detail_url": "https://mcpservers.org/servers/node-mantis-mcp",
+    "config": {
+      "mcpServers": {
+        "node-mantis": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "node-mantis",
+            "mcp"
+          ],
+          "env": {
+            "NODEMANTIS_API_KEY": "sk_live_<copy-from-dashboard>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "NordicContacts",
+    "detail_url": "https://mcpservers.org/servers/nordiccontacts-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Norman Finance",
+    "detail_url": "https://mcpservers.org/servers/norman-finance/norman-mcp-server",
+    "config": {
+      "mcpServers": {
+        "norman-finance": {
+          "type": "http",
+          "url": "https://mcp.norman.finance/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Notion MCP",
+    "detail_url": "https://mcpservers.org/servers/notion-mcp-server",
+    "config": {
+      "mcpServers": {
+        "notionApi": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@notionhq/notion-mcp-server"
+          ],
+          "env": {
+            "NOTION_TOKEN": "ntn_****"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Notte",
+    "detail_url": "https://mcpservers.org/servers/nottelabs/notte-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "NovAI Prices",
+    "detail_url": "https://mcpservers.org/servers/novai-prices-mcp",
+    "config": {
+      "mcpServers": {
+        "novai-prices": {
+          "url": "https://aiapi-pro.com/api/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Obsidian Regulatory MCP",
+    "detail_url": "https://mcpservers.org/servers/obsidian-regulatory-mcp",
+    "config": {
+      "mcpServers": {
+        "Obsidian Regulatory MCP": {
+          "url": "https://mcp.obsidianri.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "OceanBase",
+    "detail_url": "https://mcpservers.org/servers/oceanbase/mcp-oceanbase",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "ocireg",
+    "detail_url": "https://mcpservers.org/servers/StacklokLabs/ocireg-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Octagon",
+    "detail_url": "https://mcpservers.org/servers/OctagonAI/octagon-mcp-server",
+    "config": {
+      "mcpServers": {
+        "octagon-mcp-server": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "octagon-mcp@latest"
+          ],
+          "env": {
+            "OCTAGON_API_KEY": "YOUR_API_KEY_HERE"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "OctoEverywhere For 3D Printing",
+    "detail_url": "https://mcpservers.org/servers/octoeverywhere/for-3d-printing",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Octopus Deploy Official MCP Server",
+    "detail_url": "https://mcpservers.org/servers/octopus-deploy-mcp-server",
+    "config": {
+      "mcpServers": {
+        "octopus-deploy": {
+          "type": "stdio",
+          "command": "docker",
+          "args": [
+            "run",
+            "-i",
+            "--rm",
+            "-e",
+            "OCTOPUS_SERVER_URL",
+            "-e",
+            "OCTOPUS_API_KEY",
+            "octopusdeploy/mcp-server"
+          ],
+          "env": {
+            "OCTOPUS_SERVER_URL": "https://your-octopus.com",
+            "OCTOPUS_API_KEY": "YOUR_API_KEY"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Official Apollo.io MCP",
+    "detail_url": "https://mcpservers.org/servers/apolloio/apollo-mcp-plugin",
+    "config": {
+      "mcpServers": {
+        "apollo": {
+          "type": "http",
+          "url": "https://mcp.apollo.io/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "OKiDO.io",
+    "detail_url": "https://mcpservers.org/servers/okidoio-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Omni Analytics",
+    "detail_url": "https://mcpservers.org/servers/omni-analytics-mcp",
+    "config": {
+      "mcpServers": {
+        "Omni Analytics": {
+          "url": "https://callbacks.omniapp.co/callback/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "OmniMem",
+    "detail_url": "https://mcpservers.org/servers/omnimem-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  }
+]

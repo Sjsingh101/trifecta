@@ -1,138 +1,138 @@
 [
-  {
-    "name": "Typical combined dev setup (fs+fetch+github)",
-    "score": 51,
-    "grade": "D",
-    "trifecta_complete": true,
-    "source_url": "https://github.com/modelcontextprotocol/servers",
-    "top_finding": "Lethal trifecta complete in one session"
-  },
-  {
-    "name": "Filesystem (home dir, common mistake)",
-    "score": 67,
-    "grade": "C",
-    "trifecta_complete": false,
-    "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
-    "top_finding": "Over-broad filesystem scope"
-  },
-  {
-    "name": "Fetch",
-    "score": 84,
-    "grade": "B",
-    "trifecta_complete": false,
-    "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch",
-    "top_finding": "Unpinned package auto-install (uvx, no version)"
-  },
-  {
-    "name": "Brave Search",
-    "score": 84,
-    "grade": "B",
-    "trifecta_complete": false,
-    "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/brave-search",
-    "top_finding": "Unpinned package auto-install (npx, no version)"
-  },
-  {
-    "name": "Slack (archived reference)",
-    "score": 84,
-    "grade": "B",
-    "trifecta_complete": false,
-    "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/slack",
-    "top_finding": "Unpinned package auto-install (npx, no version)"
-  },
-  {
-    "name": "Filesystem (scoped project dir)",
-    "score": 92,
-    "grade": "A",
-    "trifecta_complete": false,
-    "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
-    "top_finding": "Unpinned package auto-install (npx, no version)"
-  },
-  {
-    "name": "Git",
-    "score": 92,
-    "grade": "A",
-    "trifecta_complete": false,
-    "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/git",
-    "top_finding": "Unpinned package auto-install (uvx, no version)"
-  },
-  {
-    "name": "Memory",
-    "score": 92,
-    "grade": "A",
-    "trifecta_complete": false,
-    "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory",
-    "top_finding": "Unpinned package auto-install (npx, no version)"
-  },
-  {
-    "name": "Puppeteer",
-    "score": 92,
-    "grade": "A",
-    "trifecta_complete": false,
-    "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/puppeteer",
-    "top_finding": "Unpinned package auto-install (npx, no version)"
-  },
-  {
-    "name": "Sequential Thinking",
-    "score": 92,
-    "grade": "A",
-    "trifecta_complete": false,
-    "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
-    "top_finding": "Unpinned package auto-install (npx, no version)"
-  },
-  {
-    "name": "GitLab (archived reference)",
-    "score": 92,
-    "grade": "A",
-    "trifecta_complete": false,
-    "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gitlab",
-    "top_finding": "Unpinned package auto-install (npx, no version)"
-  },
-  {
-    "name": "PostgreSQL (archived reference)",
-    "score": 92,
-    "grade": "A",
-    "trifecta_complete": false,
-    "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/postgres",
-    "top_finding": "Unpinned package auto-install (npx, no version)"
-  },
-  {
-    "name": "SQLite (archived reference)",
-    "score": 92,
-    "grade": "A",
-    "trifecta_complete": false,
-    "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sqlite",
-    "top_finding": "Unpinned package auto-install (uvx, no version)"
-  },
-  {
-    "name": "Google Drive (archived reference)",
-    "score": 92,
-    "grade": "A",
-    "trifecta_complete": false,
-    "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gdrive",
-    "top_finding": "Unpinned package auto-install (npx, no version)"
-  },
-  {
-    "name": "Sentry (archived reference)",
-    "score": 92,
-    "grade": "A",
-    "trifecta_complete": false,
-    "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sentry",
-    "top_finding": "Unpinned package auto-install (uvx, no version)"
-  },
-  {
-    "name": "EverArt (archived reference)",
-    "score": 92,
-    "grade": "A",
-    "trifecta_complete": false,
-    "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/everart",
-    "top_finding": "Unpinned package auto-install (npx, no version)"
-  },
-  {
-    "name": "GitHub (official)",
-    "score": 100,
-    "grade": "A",
-    "trifecta_complete": false,
-    "source_url": "https://github.com/github/github-mcp-server",
-    "top_finding": null
-  }
+ {
+  "name": "Typical combined dev setup (fs+fetch+github)",
+  "score": 51,
+  "grade": "D",
+  "trifecta_complete": true,
+  "source_url": "https://github.com/modelcontextprotocol/servers",
+  "top_finding": "Lethal trifecta complete in one session"
+ },
+ {
+  "name": "Filesystem (home dir, common mistake)",
+  "score": 67,
+  "grade": "C",
+  "trifecta_complete": false,
+  "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+  "top_finding": "Over-broad filesystem scope"
+ },
+ {
+  "name": "Fetch",
+  "score": 84,
+  "grade": "B",
+  "trifecta_complete": false,
+  "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch",
+  "top_finding": "Unpinned package auto-install (uvx, no version)"
+ },
+ {
+  "name": "Brave Search",
+  "score": 84,
+  "grade": "B",
+  "trifecta_complete": false,
+  "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/brave-search",
+  "top_finding": "Unpinned package auto-install (npx -y, no version)"
+ },
+ {
+  "name": "Slack (archived reference)",
+  "score": 84,
+  "grade": "B",
+  "trifecta_complete": false,
+  "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/slack",
+  "top_finding": "Unpinned package auto-install (npx -y, no version)"
+ },
+ {
+  "name": "Filesystem (scoped project dir)",
+  "score": 92,
+  "grade": "A",
+  "trifecta_complete": false,
+  "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+  "top_finding": "Unpinned package auto-install (npx -y, no version)"
+ },
+ {
+  "name": "Git",
+  "score": 92,
+  "grade": "A",
+  "trifecta_complete": false,
+  "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/git",
+  "top_finding": "Unpinned package auto-install (uvx, no version)"
+ },
+ {
+  "name": "Memory",
+  "score": 92,
+  "grade": "A",
+  "trifecta_complete": false,
+  "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory",
+  "top_finding": "Unpinned package auto-install (npx -y, no version)"
+ },
+ {
+  "name": "Puppeteer",
+  "score": 92,
+  "grade": "A",
+  "trifecta_complete": false,
+  "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/puppeteer",
+  "top_finding": "Unpinned package auto-install (npx -y, no version)"
+ },
+ {
+  "name": "Sequential Thinking",
+  "score": 92,
+  "grade": "A",
+  "trifecta_complete": false,
+  "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
+  "top_finding": "Unpinned package auto-install (npx -y, no version)"
+ },
+ {
+  "name": "GitLab (archived reference)",
+  "score": 92,
+  "grade": "A",
+  "trifecta_complete": false,
+  "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gitlab",
+  "top_finding": "Unpinned package auto-install (npx -y, no version)"
+ },
+ {
+  "name": "PostgreSQL (archived reference)",
+  "score": 92,
+  "grade": "A",
+  "trifecta_complete": false,
+  "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/postgres",
+  "top_finding": "Unpinned package auto-install (npx -y, no version)"
+ },
+ {
+  "name": "SQLite (archived reference)",
+  "score": 92,
+  "grade": "A",
+  "trifecta_complete": false,
+  "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sqlite",
+  "top_finding": "Unpinned package auto-install (uvx, no version)"
+ },
+ {
+  "name": "Google Drive (archived reference)",
+  "score": 92,
+  "grade": "A",
+  "trifecta_complete": false,
+  "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gdrive",
+  "top_finding": "Unpinned package auto-install (npx -y, no version)"
+ },
+ {
+  "name": "Sentry (archived reference)",
+  "score": 92,
+  "grade": "A",
+  "trifecta_complete": false,
+  "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sentry",
+  "top_finding": "Unpinned package auto-install (uvx, no version)"
+ },
+ {
+  "name": "EverArt (archived reference)",
+  "score": 92,
+  "grade": "A",
+  "trifecta_complete": false,
+  "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/everart",
+  "top_finding": "Unpinned package auto-install (npx -y, no version)"
+ },
+ {
+  "name": "GitHub (official)",
+  "score": 100,
+  "grade": "A",
+  "trifecta_complete": false,
+  "source_url": "https://github.com/github/github-mcp-server",
+  "top_finding": null
+ }
 ]

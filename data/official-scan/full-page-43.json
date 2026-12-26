@@ -1,0 +1,372 @@
+[
+  {
+    "name": "Upfirst",
+    "detail_url": "https://mcpservers.org/servers/upfirst-mcp",
+    "config": {
+      "mcpServers": {
+        "Upfirst": {
+          "url": "https://mcp.upfirst.ai"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "upfront rentals MCP",
+    "detail_url": "https://mcpservers.org/servers/upfront-rentals-mcp",
+    "config": {
+      "mcpServers": {
+        "upfront rentals MCP": {
+          "url": "https://www.upfront-rentals.com/MCP/Streamable"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Upstream.so",
+    "detail_url": "https://mcpservers.org/servers/upstream-mcp",
+    "config": {
+      "mcpServers": {
+        "upstream": {
+          "url": "https://studio.upstream.so/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "URL2Pin",
+    "detail_url": "https://mcpservers.org/servers/url2pin-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Urlbox Full Page Screenshots",
+    "detail_url": "https://mcpservers.org/servers/urlbox/urlbox-mcp-server",
+    "config": {
+      "mcpServers": {
+        "urlbox": {
+          "url": "https://api.urlbox.com/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (bearer <redacted> redacted in source view)."
+  },
+  {
+    "name": "urlDNA",
+    "detail_url": "https://mcpservers.org/servers/urldna/mcp",
+    "config": {
+      "mcpServers": {
+        "urlDNA": {
+          "command": "uv",
+          "args": [
+            "--directory",
+            "<YOUR_PATH>\\urldna_mcp",
+            "run",
+            "urldna_mcp\\run.py"
+          ],
+          "env": {
+            "x-api-key": "<urlDNA_API_KEY>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "URLMatcher",
+    "detail_url": "https://mcpservers.org/servers/urlmatcher-mcp",
+    "config": {
+      "mcpServers": {
+        "URLMatcher": {
+          "url": "https://api.urlmatcher.com/functions/v1/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "URnetwork",
+    "detail_url": "https://mcpservers.org/servers/mcp-bringyour-com",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "USA Carpet & Couch Cleaning",
+    "detail_url": "https://mcpservers.org/servers/usa-carpet-couch-cleaning-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "UseMo",
+    "detail_url": "https://mcpservers.org/servers/gaufire/usemo-mcp",
+    "config": {
+      "mcpServers": {
+        "usemo": {
+          "url": "https://api.usemo.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "UserJot",
+    "detail_url": "https://mcpservers.org/servers/userjot-com-mcp",
+    "config": {
+      "mcpServers": {
+        "userjot": {
+          "url": "https://api.userjot.com/v1/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "UTEC Industry Resource Center",
+    "detail_url": "https://mcpservers.org/servers/utec-industry-resource-center-mcp",
+    "config": {
+      "mcpServers": {
+        "utec-resources": {
+          "url": "https://resources.utec.co/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "uxgen",
+    "detail_url": "https://mcpservers.org/servers/kinerette/uxgen-commerce-kit",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Vacation Tracker MCP Server",
+    "detail_url": "https://mcpservers.org/servers/vacationtracker/mcp-server",
+    "config": {
+      "mcpServers": {
+        "vacationtracker": {
+          "url": "https://mcp.vacationtracker.io"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Valuecase",
+    "detail_url": "https://mcpservers.org/servers/valuecase-mcp",
+    "config": {
+      "mcpServers": {
+        "Valuecase": {
+          "url": "https://mcp.valuecase.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Vape Laws & Tax Tools",
+    "detail_url": "https://mcpservers.org/servers/vape-laws-tax-tools-mcp",
+    "config": {
+      "mcpServers": {
+        "Vape Laws & Tax Tools": {
+          "url": "https://mcp.vapesocietysupplies.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "vCISO-Fractional CISO MCP",
+    "detail_url": "https://mcpservers.org/servers/irmcon-org/irm-mcp-server",
+    "config": {
+      "mcpServers": {
+        "irm": {
+          "url": "https://mcp.irmcon.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Vectorize",
+    "detail_url": "https://mcpservers.org/servers/vectorize-io/vectorize-mcp-server",
+    "config": {
+      "mcpServers": {
+        "vectorize": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@vectorize-io/vectorize-mcp-server@latest"
+          ],
+          "env": {
+            "VECTORIZE_ORG_ID": "your-org-id",
+            "VECTORIZE_TOKEN": "your-token",
+            "VECTORIZE_PIPELINE_ID": "your-pipeline-id"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Velocity",
+    "detail_url": "https://mcpservers.org/servers/velocity-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Vercel",
+    "detail_url": "https://mcpservers.org/servers/vercel-mcp",
+    "config": {
+      "mcpServers": {
+        "Vercel": {
+          "url": "https://mcp.vercel.com"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "VerifyAPI",
+    "detail_url": "https://mcpservers.org/servers/verifyapi-mcp",
+    "config": {
+      "mcpServers": {
+        "verifyapi": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@verify-api/mcp"
+          ],
+          "env": {
+            "VERIFYAPI_API_KEY": "csk_live_..."
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Verisk Underwriting Intelligence",
+    "detail_url": "https://mcpservers.org/servers/verisk-underwriting-intelligence-mcp",
+    "config": {
+      "mcpServers": {
+        "Verisk Underwriting Intelligence": {
+          "url": "https://gatewaymcp.verisk.com/underwriting/intelligencemcp/v1"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Verisk XactRestore",
+    "detail_url": "https://mcpservers.org/servers/verisk-xactrestore-mcp",
+    "config": {
+      "mcpServers": {
+        "Verisk XactRestore": {
+          "url": "https://xactrestore-xactremodelserver-usw2-prod.propsol.io/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Verodat",
+    "detail_url": "https://mcpservers.org/servers/Verodat/verodat-mcp-server",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Verse",
+    "detail_url": "https://mcpservers.org/servers/dev-vinayagastya/verse-mcp",
+    "config": {
+      "mcpServers": {
+        "verse": {
+          "url": "https://verse.ctruh.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Vertice AI",
+    "detail_url": "https://mcpservers.org/servers/vertice-ai-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "VeyraX",
+    "detail_url": "https://mcpservers.org/servers/VeyraX/veyrax-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Viator",
+    "detail_url": "https://mcpservers.org/servers/viator-mcp",
+    "config": {
+      "mcpServers": {
+        "Viator": {
+          "url": "https://exp-app-mcp.prod.ep.viator.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "VideoDB",
+    "detail_url": "https://mcpservers.org/servers/video-db/agent-toolkit",
+    "config": {
+      "mcpServers": {
+        "videodb": {
+          "url": "https://mcp.videodb.io/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Vilix",
+    "detail_url": "https://mcpservers.org/servers/vilix-mcp",
+    "config": {
+      "mcpServers": {
+        "Vilix": {
+          "url": "https://api.vilix.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  }
+]

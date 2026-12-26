@@ -1,0 +1,388 @@
+[
+  {
+    "name": "Carta",
+    "detail_url": "https://mcpservers.org/servers/carta-mcp",
+    "config": {
+      "mcpServers": {
+        "Carta": {
+          "url": "https://mcp.app.carta.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "CarWhere VIN",
+    "detail_url": "https://mcpservers.org/servers/carwhere-vin-mcp",
+    "config": {
+      "mcpServers": {
+        "carwhere-vin": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "carwhere-vin-mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Claude Desktop)."
+  },
+  {
+    "name": "Cash App",
+    "detail_url": "https://mcpservers.org/servers/cash-app-mcp",
+    "config": {
+      "mcpServers": {
+        "Cash App": {
+          "url": "https://connect.squareup.com/v2/mcp/cash-app"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Casus MCP",
+    "detail_url": "https://mcpservers.org/servers/casus-mcp",
+    "config": {
+      "mcpServers": {
+        "Casus MCP": {
+          "url": "https://mcp.wearecasus.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; server address documented."
+  },
+  {
+    "name": "Catalogian",
+    "detail_url": "https://mcpservers.org/servers/catalogian-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page (per-record URL)."
+  },
+  {
+    "name": "Catchr",
+    "detail_url": "https://mcpservers.org/servers/catchr-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "name": "CB Insights",
+    "detail_url": "https://mcpservers.org/servers/cb-insights-mcp",
+    "config": {
+      "mcpServers": {
+        "CB Insights": {
+          "url": "https://mcp.cbinsights.com"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "CDN.MN",
+    "detail_url": "https://mcpservers.org/servers/cdnmn-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page (relative /api/mcp only)."
+  },
+  {
+    "name": "Cello MCP",
+    "detail_url": "https://mcpservers.org/servers/cello-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "name": "CertIndex MCP",
+    "detail_url": "https://mcpservers.org/servers/certindex-mcp",
+    "config": {
+      "mcpServers": {
+        "certindex": {
+          "command": "uvx",
+          "args": [
+            "certindex-mcp"
+          ],
+          "env": {
+            "CERTINDEX_API_KEY": "ctx_live_..."
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Claude Desktop)."
+  },
+  {
+    "name": "Chargebee",
+    "detail_url": "https://mcpservers.org/servers/chargebee/agentkit",
+    "config": {
+      "mcpServers": {
+        "chargebee": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@chargebee/mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Cursor)."
+  },
+  {
+    "name": "Chart",
+    "detail_url": "https://mcpservers.org/servers/antvis/mcp-server-chart",
+    "config": {
+      "mcpServers": {
+        "mcp-server-chart": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@antv/mcp-server-chart"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Mac)."
+  },
+  {
+    "name": "Charts",
+    "detail_url": "https://mcpservers.org/servers/charts-mcp",
+    "config": {
+      "mcpServers": {
+        "Charts": {
+          "url": "https://mcp.chartsgg.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Checkout Page MCP",
+    "detail_url": "https://mcpservers.org/servers/checkout-page-mcp",
+    "config": {
+      "mcpServers": {
+        "checkoutpage": {
+          "url": "https://mcp.checkoutpage.com"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Cheso MCP",
+    "detail_url": "https://mcpservers.org/servers/cheso-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "name": "Chia Health MCP Server",
+    "detail_url": "https://mcpservers.org/servers/chia-health/chia-mcp",
+    "config": {
+      "mcpServers": {
+        "chia-health": {
+          "url": "https://mcp.chia.health/"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Claude Desktop)."
+  },
+  {
+    "name": "Chipp MCP",
+    "detail_url": "https://mcpservers.org/servers/chipp-mcp",
+    "config": {
+      "mcpServers": {
+        "chipp-core": {
+          "type": "http",
+          "url": "https://mcp.chipp.ai/mcp/core"
+        },
+        "chipp-apps": {
+          "type": "http",
+          "url": "https://mcp.chipp.ai/mcp/apps"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Claude Code)."
+  },
+  {
+    "name": "Chroma",
+    "detail_url": "https://mcpservers.org/servers/chroma-core/chroma-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No full mcpServers JSON (only \"chroma\" fragment) or remote MCP URL on detail page."
+  },
+  {
+    "name": "Chrome DevTools MCP",
+    "detail_url": "https://mcpservers.org/servers/chrome-devtools-mcp-server",
+    "config": {
+      "mcpServers": {
+        "chrome-devtools": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "chrome-devtools-mcp@latest"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Chronograph",
+    "detail_url": "https://mcpservers.org/servers/chronograph-mcp",
+    "config": {
+      "mcpServers": {
+        "Chronograph": {
+          "url": "https://ai.chronograph.pe/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Chronulus AI",
+    "detail_url": "https://mcpservers.org/servers/ChronulusAI/chronulus-mcp",
+    "config": {
+      "mcpServers": {
+        "chronulus-agents": {
+          "command": "python",
+          "args": [
+            "-m",
+            "chronulus_mcp"
+          ],
+          "env": {
+            "CHRONULUS_API_KEY": "<YOUR_CHRONULUS_API_KEY>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (pip)."
+  },
+  {
+    "name": "Circleback",
+    "detail_url": "https://mcpservers.org/servers/circleback-mcp",
+    "config": {
+      "mcpServers": {
+        "Circleback": {
+          "url": "https://circleback.ai/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "CircleCI",
+    "detail_url": "https://mcpservers.org/servers/CircleCI-Public/mcp-server-circleci",
+    "config": {
+      "mcpServers": {
+        "circleci-mcp-server": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@circleci/mcp-server-circleci@latest"
+          ],
+          "env": {
+            "CIRCLECI_TOKEN": "your-circleci-token",
+            "CIRCLECI_BASE_URL": "https://circleci.com",
+            "MAX_MCP_OUTPUT_LENGTH": "50000"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Cursor NPX)."
+  },
+  {
+    "name": "Circuit",
+    "detail_url": "https://mcpservers.org/servers/circuit-mcp",
+    "config": {
+      "mcpServers": {
+        "Circuit": {
+          "url": "https://api.circuit.org/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; remote MCP server URL documented."
+  },
+  {
+    "name": "Civic Nexus",
+    "detail_url": "https://mcpservers.org/servers/civic-nexus-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "name": "Clarify",
+    "detail_url": "https://mcpservers.org/servers/clarify-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "name": "Clarity AI",
+    "detail_url": "https://mcpservers.org/servers/clarity-ai-mcp",
+    "config": {
+      "mcpServers": {
+        "Clarity AI": {
+          "url": "https://clarity-sfdr20-mcp.pro.clarity.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Claude KVM",
+    "detail_url": "https://mcpservers.org/servers/aras-workspace/claude-kvm",
+    "config": {
+      "mcpServers": {
+        "claude-kvm": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "claude-kvm"
+          ],
+          "env": {
+            "CLAUDE_KVM_PROFILE": "office-mac"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Clay",
+    "detail_url": "https://mcpservers.org/servers/clay-mcp",
+    "config": {
+      "mcpServers": {
+        "Clay": {
+          "url": "https://api.clay.com/v3/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Cleanvoice",
+    "detail_url": "https://mcpservers.org/servers/cleanvoice-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  }
+]

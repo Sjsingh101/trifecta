@@ -1,0 +1,417 @@
+[
+  {
+    "name": "Benevity",
+    "detail_url": "https://mcpservers.org/servers/benevity-mcp",
+    "config": {
+      "mcpServers": {
+        "Benevity": {
+          "url": "https://mcp.benevity.org/general/v1/nonprofit"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted remote URL documented."
+  },
+  {
+    "name": "Beyond Payday",
+    "detail_url": "https://mcpservers.org/servers/beyond-payday-mcp",
+    "config": {
+      "mcpServers": {
+        "Beyond Payday": {
+          "url": "https://beyondpayday.com/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; remote server address documented (OAuth)."
+  },
+  {
+    "name": "Bigdata.com",
+    "detail_url": "https://mcpservers.org/servers/bigdata-mcp",
+    "config": {
+      "mcpServers": {
+        "Bigdata.com": {
+          "url": "https://mcp.bigdata.com/"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "BillionVerify MCP Server",
+    "detail_url": "https://mcpservers.org/servers/billionverify-com-mcp",
+    "config": {
+      "mcpServers": {
+        "billionverify": {
+          "url": "https://mcp.billionverify.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "BioRender",
+    "detail_url": "https://mcpservers.org/servers/biorender-mcp",
+    "config": {
+      "mcpServers": {
+        "BioRender": {
+          "url": "https://mcp.services.biorender.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Bitcoin Stratigraphy \u2014 Fail-Closed AI Agent Security & MCP Server",
+    "detail_url": "https://mcpservers.org/servers/charlesstrogish/bitcoin-stratigraphy-mcp",
+    "config": {
+      "mcpServers": {
+        "bitcoin-stratigraphy": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "mcp-remote",
+            "https://bitcoinstratigraphy.com/mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Claude Desktop)."
+  },
+  {
+    "name": "Bitculator",
+    "detail_url": "https://mcpservers.org/servers/bitculator-mcp",
+    "config": {
+      "mcpServers": {
+        "Bitculator": {
+          "url": "https://bitculator.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; remote endpoint documented, Bearer MCP key required."
+  },
+  {
+    "name": "Bitly MCP Server",
+    "detail_url": "https://mcpservers.org/servers/bitly-mcp-server",
+    "config": {
+      "mcpServers": {
+        "Bitly": {
+          "type": "http",
+          "url": "https://api-ssl.bitly.com/v4/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Claude Code, OAuth)."
+  },
+  {
+    "name": "Bitnovo Pay",
+    "detail_url": "https://mcpservers.org/servers/mcp-bitnovo-pay",
+    "config": {
+      "mcpServers": {
+        "bitnovo-pay": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@bitnovopay/mcp-bitnovo-pay"
+          ],
+          "env": {
+            "BITNOVO_DEVICE_ID": "your_device_id_here",
+            "BITNOVO_BASE_URL": "https://pos.bitnovo.com"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Claude Desktop)."
+  },
+  {
+    "name": "Bitrefill",
+    "detail_url": "https://mcpservers.org/servers/bitrefill/bitrefill-mcp-server",
+    "config": {
+      "mcpServers": {
+        "bitrefill": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "bitrefill-mcp-server"
+          ],
+          "env": {
+            "BITREFILL_API_KEY": "your_api_key_here"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (self-hosted sample; hosted remote also documented)."
+  },
+  {
+    "name": "Bitrix24 MCP-DEV",
+    "detail_url": "https://mcpservers.org/servers/bitrix24-mcp-dev",
+    "config": null,
+    "method": "none",
+    "note": "No documentation available on detail page."
+  },
+  {
+    "name": "Blackbaud",
+    "detail_url": "https://mcpservers.org/servers/blackbaud-mcp",
+    "config": {
+      "mcpServers": {
+        "Blackbaud": {
+          "url": "https://mcp.sky.blackbaud.com/"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Blackstar Router",
+    "detail_url": "https://mcpservers.org/servers/blackstar-router-mcp",
+    "config": {
+      "mcpServers": {
+        "Blackstar Router": {
+          "url": "https://router.blackstar.inc/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Blender MCP",
+    "detail_url": "https://mcpservers.org/servers/blender-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No documentation available on detail page."
+  },
+  {
+    "name": "Blend MCP - Cross-channel marketing MCP",
+    "detail_url": "https://mcpservers.org/servers/blend-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "name": "Blockscout",
+    "detail_url": "https://mcpservers.org/servers/blockscout/mcp-server",
+    "config": {
+      "mcpServers": {
+        "blockscout": {
+          "url": "https://mcp.blockscout.com/mcp",
+          "timeout": 180000,
+          "headers": {
+            "Blockscout-MCP-Pro-Api-Key": "proapi_your_key_here"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Cursor)."
+  },
+  {
+    "name": "Blotato",
+    "detail_url": "https://mcpservers.org/servers/blotato-mcp",
+    "config": {
+      "mcpServers": {
+        "blotato": {
+          "url": "https://mcp.blotato.com/mcp",
+          "headers": {
+            "blotato-api-key": "YOUR_API_KEY"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Cursor)."
+  },
+  {
+    "name": "Blueprint MCP",
+    "detail_url": "https://mcpservers.org/servers/railsblueprint/blueprint-mcp",
+    "config": {
+      "mcpServers": {
+        "browser": {
+          "command": "npx",
+          "args": [
+            "@railsblueprint/blueprint-mcp@latest"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Claude Desktop)."
+  },
+  {
+    "name": "BoardWise",
+    "detail_url": "https://mcpservers.org/servers/boardwise-mcp",
+    "config": {
+      "mcpServers": {
+        "BoardWise": {
+          "url": "https://uakozrqrztgrgwoywxkx.supabase.co/functions/v1/mcp-server"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Booking.com",
+    "detail_url": "https://mcpservers.org/servers/booking-mcp",
+    "config": {
+      "mcpServers": {
+        "Booking.com": {
+          "url": "https://demandapi-mcp.booking.com/v1/mcp/8132308"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted remote URL documented."
+  },
+  {
+    "name": "boomurl mcp",
+    "detail_url": "https://mcpservers.org/servers/boomurl-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No documentation available on detail page."
+  },
+  {
+    "name": "Boords",
+    "detail_url": "https://mcpservers.org/servers/boords-mcp",
+    "config": {
+      "mcpServers": {
+        "Boords": {
+          "url": "https://app.boords.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; remote server URL documented (OAuth)."
+  },
+  {
+    "name": "Bot App\u00e9tit",
+    "detail_url": "https://mcpservers.org/servers/bot-appetit-mcp",
+    "config": {
+      "mcpServers": {
+        "bot-appetit": {
+          "url": "https://botappetit.ai/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Cursor)."
+  },
+  {
+    "name": "Box",
+    "detail_url": "https://mcpservers.org/servers/box-community/mcp-server-box",
+    "config": {
+      "mcpServers": {
+        "mcp-server-box": {
+          "command": "uv",
+          "args": [
+            "--directory",
+            "/path/to/mcp-server-box",
+            "run",
+            "src/mcp_server_box.py"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Claude Desktop STDIO)."
+  },
+  {
+    "name": "BrainOrb",
+    "detail_url": "https://mcpservers.org/servers/brainorb-ai-how-it-works",
+    "config": {
+      "mcpServers": {
+        "BrainOrb": {
+          "url": "https://app.brainorb.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; remote address documented."
+  },
+  {
+    "name": "Brandlio MCP",
+    "detail_url": "https://mcpservers.org/servers/brandlio-mcp",
+    "config": {
+      "mcpServers": {
+        "brandlio": {
+          "url": "https://mcp.brandlio.io/api/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Cursor)."
+  },
+  {
+    "name": "Brex",
+    "detail_url": "https://mcpservers.org/servers/brex-mcp",
+    "config": {
+      "mcpServers": {
+        "Brex": {
+          "url": "https://api.brex.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Bridge Town",
+    "detail_url": "https://mcpservers.org/servers/bridge-town/financial-modeling-mcp",
+    "config": {
+      "mcpServers": {
+        "bridge-town": {
+          "transport": {
+            "type": "http",
+            "url": "https://api.bridgetown.builders/mcp",
+            "headers": {
+              "Authorization": "Bearer <redacted>"
+            }
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim; token placeholder as shown."
+  },
+  {
+    "name": "Briefcase",
+    "detail_url": "https://mcpservers.org/servers/briefcase-mcp",
+    "config": {
+      "mcpServers": {
+        "Briefcase": {
+          "url": "https://api.briefcase.so/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; remote server address documented."
+  },
+  {
+    "name": "Bright Data",
+    "detail_url": "https://mcpservers.org/servers/brightdata/brightdata-mcp",
+    "config": {
+      "mcpServers": {
+        "Bright Data": {
+          "command": "npx",
+          "args": [
+            "@brightdata/mcp"
+          ],
+          "env": {
+            "API_TOKEN": "<your-api-token-here>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Claude Desktop local)."
+  }
+]

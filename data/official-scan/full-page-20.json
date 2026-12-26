@@ -1,0 +1,408 @@
+[
+  {
+    "name": "Infobip MCP servers",
+    "detail_url": "https://mcpservers.org/servers/infobip/mcp",
+    "config": {
+      "mcpServers": {
+        "infobip-sms": {
+          "type": "http",
+          "url": "https://mcp.infobip.com/sms"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Inkeep",
+    "detail_url": "https://mcpservers.org/servers/inkeep/mcp-server-python",
+    "config": {
+      "mcpServers": {
+        "inkeep-mcp-server": {
+          "command": "uv",
+          "args": [
+            "--directory",
+            "<YOUR_INKEEP_MCP_SERVER_ABSOLUTE_PATH>",
+            "run",
+            "-m",
+            "inkeep_mcp_server"
+          ],
+          "env": {
+            "INKEEP_API_BASE_URL": "https://api.inkeep.com/v1",
+            "INKEEP_API_KEY": "<YOUR_INKEEP_API_KEY>",
+            "INKEEP_API_MODEL": "inkeep-rag",
+            "INKEEP_MCP_TOOL_NAME": "search-product-content",
+            "INKEEP_MCP_TOOL_DESCRIPTION": "Retrieves product documentation about Inkeep. The query should be framed as a conversational question about Inkeep."
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (trailing comma removed)."
+  },
+  {
+    "name": "Inkrun MCP",
+    "detail_url": "https://mcpservers.org/servers/inkrun-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "InsightLeap",
+    "detail_url": "https://mcpservers.org/servers/insightleap-mcp",
+    "config": {
+      "mcpServers": {
+        "InsightLeap": {
+          "url": "https://mcp.insightleap.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Instacart",
+    "detail_url": "https://mcpservers.org/servers/instacart-mcp",
+    "config": {
+      "mcpServers": {
+        "Instacart": {
+          "url": "https://fig-mcp.instacart.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Instagit",
+    "detail_url": "https://mcpservers.org/servers/instalabsai/instagit",
+    "config": {
+      "mcpServers": {
+        "instagit": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "instagit@latest"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "InstantDB",
+    "detail_url": "https://mcpservers.org/servers/instantdb/instant",
+    "config": {
+      "mcpServers": {
+        "instant": {
+          "command": "node",
+          "args": [
+            "<path-to-your-cloned-repo>/dist/index.js",
+            "--token",
+            "<token>",
+            "--api-url",
+            "http://localhost:8888"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Instatus",
+    "detail_url": "https://mcpservers.org/servers/instatus-com-help-mcp",
+    "config": {
+      "mcpServers": {
+        "instatus": {
+          "url": "https://mcp.instatus.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Instinctor",
+    "detail_url": "https://mcpservers.org/servers/instinctor-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Integration App",
+    "detail_url": "https://mcpservers.org/servers/integration-app/mcp-server",
+    "config": {
+      "mcpServers": {
+        "membrane": {
+          "url": "https://<HOSTED_MCP_SERVER_URL>/sse?token=<redacted>"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (token <redacted> redacted in source view)."
+  },
+  {
+    "name": "Intercom",
+    "detail_url": "https://mcpservers.org/servers/intercom-mcp",
+    "config": {
+      "mcpServers": {
+        "Intercom": {
+          "url": "https://mcp.intercom.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Intugle MCP",
+    "detail_url": "https://mcpservers.org/servers/intugle/data-tools",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "IP2Location.io",
+    "detail_url": "https://mcpservers.org/servers/ip2location/mcp-ip2location-io",
+    "config": {
+      "mcpServers": {
+        "ip2location": {
+          "type": "http",
+          "url": "https://mcp.ip2location.io/",
+          "headers": {
+            "X-API-Key": "YOUR_API_KEY"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Iris",
+    "detail_url": "https://mcpservers.org/servers/iris-eval/mcp-server",
+    "config": {
+      "mcpServers": {
+        "iris-eval": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@iris-eval/mcp-server",
+            "--dashboard"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Ironclad Contracts",
+    "detail_url": "https://mcpservers.org/servers/ironclad-contracts-mcp",
+    "config": {
+      "mcpServers": {
+        "Ironclad Contracts": {
+          "url": "https://mcp.na1.ironcladapp.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Issuebage MCP Server",
+    "detail_url": "https://mcpservers.org/servers/issuebadge/mcp-server",
+    "config": {
+      "mcpServers": {
+        "issuebadge": {
+          "type": "streamable-http",
+          "url": "https://issuebadge-mcp.issuebadge.workers.dev/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (bearer <redacted> redacted in source view)."
+  },
+  {
+    "name": "Jam",
+    "detail_url": "https://mcpservers.org/servers/jam-mcp",
+    "config": {
+      "mcpServers": {
+        "Jam": {
+          "url": "https://mcp.jam.dev/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Jentic",
+    "detail_url": "https://mcpservers.org/servers/jentic-mcp",
+    "config": {
+      "mcpServers": {
+        "Jentic": {
+          "url": "https://api.jentic.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "JetBrains",
+    "detail_url": "https://mcpservers.org/servers/JetBrains/mcp-jetbrains",
+    "config": {
+      "mcpServers": {
+        "jetbrains": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@jetbrains/mcp-proxy"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Jetty.io",
+    "detail_url": "https://mcpservers.org/servers/jettyio/mlcbakery",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Jitsu",
+    "detail_url": "https://mcpservers.org/servers/jitsucom/jitsu",
+    "config": {
+      "mcpServers": {
+        "Jitsu": {
+          "url": "https://use.jitsu.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "JobYap Job Search",
+    "detail_url": "https://mcpservers.org/servers/jobyap-job-search-mcp",
+    "config": {
+      "mcpServers": {
+        "jobyap": {
+          "url": "https://mcp.jobyap.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Jotform",
+    "detail_url": "https://mcpservers.org/servers/jotform-mcp",
+    "config": {
+      "mcpServers": {
+        "Jotform": {
+          "url": "https://mcp.jotform.com"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "JP Bids MCP",
+    "detail_url": "https://mcpservers.org/servers/sugukurukabe/koko-call-mcp",
+    "config": {
+      "mcpServers": {
+        "jp-bids": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "jp-bids-mcp"
+          ],
+          "env": {
+            "JP_BIDS_PROFILE": "public_mvp"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Junê (june-mcp)",
+    "detail_url": "https://mcpservers.org/servers/junemind/june-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Just Domain MCP",
+    "detail_url": "https://mcpservers.org/servers/just-domain-mcp",
+    "config": {
+      "mcpServers": {
+        "just-domain": {
+          "type": "streamable-http",
+          "url": "https://mcp.justdomain.ai/"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Just Publish",
+    "detail_url": "https://mcpservers.org/servers/just-done/just-publish-mcp",
+    "config": {
+      "mcpServers": {
+        "just-publish": {
+          "type": "streamable-http",
+          "url": "https://mcp.justpublish.ai/"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Kadmo AI Agent: Vibe Coding, Claude Code and Codex",
+    "detail_url": "https://mcpservers.org/servers/kadmo-gmbh/kadmo-plugin",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Kaggle MCP",
+    "detail_url": "https://mcpservers.org/servers/kaggle-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Kagi Search",
+    "detail_url": "https://mcpservers.org/servers/kagisearch/kagimcp",
+    "config": {
+      "mcpServers": {
+        "kagi": {
+          "command": "uvx",
+          "args": [
+            "kagimcp"
+          ],
+          "env": {
+            "KAGI_API_KEY": "YOUR_API_KEY_HERE"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  }
+]

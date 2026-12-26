@@ -1,0 +1,335 @@
+[
+  {
+    "name": "AllVoiceLab",
+    "detail_url": "https://mcpservers.org/servers/allvoicelab/mcp",
+    "config": null,
+    "method": "none"
+  },
+  {
+    "name": "Allyson",
+    "detail_url": "https://mcpservers.org/servers/isaiahbjork/allyson-mcp",
+    "config": {
+      "mcpServers": {
+        "allyson": {
+          "command": "npx",
+          "args": [
+            "allyson-mcp",
+            "--api-key",
+            "YOUR_API_KEY"
+          ]
+        }
+      }
+    },
+    "method": "documented"
+  },
+  {
+    "name": "Alpha Vantage MCP Server",
+    "detail_url": "https://mcpservers.org/servers/alphavantage/alpha_vantage_mcp",
+    "config": null,
+    "method": "none"
+  },
+  {
+    "name": "AltBots — Fund Manager Intelligence",
+    "detail_url": "https://mcpservers.org/servers/neild-nyc/altbots-tearsheet",
+    "config": {
+      "mcpServers": {
+        "altbots": {
+          "url": "https://altbots--ndatta18-b06a.run.tools"
+        }
+      }
+    },
+    "method": "documented"
+  },
+  {
+    "name": "ALTER",
+    "detail_url": "https://mcpservers.org/servers/alter-mcp",
+    "config": null,
+    "method": "none"
+  },
+  {
+    "name": "AltTester® AI Extension",
+    "detail_url": "https://mcpservers.org/servers/alttester-ai-extension-mcp",
+    "config": null,
+    "method": "none"
+  },
+  {
+    "name": "Alwaysright Marketing",
+    "detail_url": "https://mcpservers.org/servers/alwaysright-marketing-mcp",
+    "config": {
+      "mcpServers": {
+        "Alwaysright Marketing": {
+          "url": "https://app.alwaysright.ai/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url"
+  },
+  {
+    "name": "Amazon Seller MCP Server — AgentXray",
+    "detail_url": "https://mcpservers.org/servers/agentxray-ai-amazon-mcp",
+    "config": {
+      "mcpServers": {
+        "Amazon Seller MCP Server — AgentXray": {
+          "url": "https://agentxray.ai/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url"
+  },
+  {
+    "name": "amCharts 5 MCP Server",
+    "detail_url": "https://mcpservers.org/servers/amcharts/amcharts5-mcp",
+    "config": {
+      "mcpServers": {
+        "amcharts5": {
+          "url": "https://mcp.amcharts.com/mcp"
+        }
+      }
+    },
+    "method": "documented"
+  },
+  {
+    "name": "Amplifier MCP Server",
+    "detail_url": "https://mcpservers.org/servers/amplifier-mcp-server",
+    "config": null,
+    "method": "none"
+  },
+  {
+    "name": "Amplitude",
+    "detail_url": "https://mcpservers.org/servers/amplitude-mcp",
+    "config": {
+      "mcpServers": {
+        "Amplitude": {
+          "url": "https://mcp.amplitude.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url"
+  },
+  {
+    "name": "Anasova Data",
+    "detail_url": "https://mcpservers.org/servers/anasova-data-mcp",
+    "config": {
+      "mcpServers": {
+        "Anasova Data": {
+          "url": "https://data.anasova.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url"
+  },
+  {
+    "name": "Anki MCP",
+    "detail_url": "https://mcpservers.org/servers/anki-mcp/anki-mcp-desktop",
+    "config": {
+      "mcpServers": {
+        "anki-mcp": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@ankimcp/anki-mcp-server",
+            "--stdio"
+          ],
+          "env": {
+            "ANKI_CONNECT_URL": "http://localhost:8765"
+          }
+        }
+      }
+    },
+    "method": "documented"
+  },
+  {
+    "name": "Ansvar",
+    "detail_url": "https://mcpservers.org/servers/ansvar-systems/ansvar-gateway",
+    "config": {
+      "mcpServers": {
+        "Ansvar": {
+          "url": "https://gateway.ansvar.eu/mcp"
+        }
+      }
+    },
+    "method": "remote-url"
+  },
+  {
+    "name": "Any.do MCP",
+    "detail_url": "https://mcpservers.org/servers/anydo-mcp",
+    "config": {
+      "mcpServers": {
+        "anydo": {
+          "serverUrl": "https://mcp.any.do/mcp"
+        }
+      }
+    },
+    "method": "documented"
+  },
+  {
+    "name": "Anymail Finder",
+    "detail_url": "https://mcpservers.org/servers/anymail-finder-mcp",
+    "config": null,
+    "method": "none"
+  },
+  {
+    "name": "AnyToSpeech MCP",
+    "detail_url": "https://mcpservers.org/servers/anytospeech-mcp",
+    "config": {
+      "mcpServers": {
+        "AnyToSpeech MCP": {
+          "url": "https://anytospeech.com/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url"
+  },
+  {
+    "name": "AOCI-CODE",
+    "detail_url": "https://mcpservers.org/servers/aoci-spec/aoci-code",
+    "config": null,
+    "method": "none"
+  },
+  {
+    "name": "Apache Doris",
+    "detail_url": "https://mcpservers.org/servers/apache/doris-mcp-server",
+    "config": null,
+    "method": "none"
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "leadshark": {
+          "url": "https://apex.leadshark.io/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/apex-by-leadshark-mcp",
+    "method": "json",
+    "name": "Apex by LeadShark",
+    "note": "First mcpServers JSON (Cursor)."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/serendipityoneinc/apiclaw-skills",
+    "method": "none",
+    "name": "APIClaw — Amazon Data API for AI Agents",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "apify": {
+          "url": "https://mcp.apify.com"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/apify-mcp-server",
+    "method": "json",
+    "name": "Apify",
+    "note": "First mcpServers JSON (any other MCP client)."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/apigene-mcp-gateway",
+    "method": "none",
+    "name": "Apigene MCP Gateway",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "APIMart MCP": {
+          "url": "https://mcp.apimart.ai/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/apimart-mcp",
+    "method": "remote-url",
+    "name": "APIMart MCP",
+    "note": "No mcpServers JSON; documented remote MCP URL."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "APIMatic": {
+          "args": [
+            "C:\\PATH\\TO\\PARENT\\FOLDER\\build\\index.js"
+          ],
+          "command": "node",
+          "env": {
+            "APIMATIC_API_KEY": "<Add your APIMatic token here>"
+          }
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/apimatic/apimatic-validator-mcp",
+    "method": "json",
+    "name": "APIMatic MCP",
+    "note": "First mcpServers JSON (Claude Desktop)."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "apimodels": {
+          "url": "https://api.apimodels.app/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/apimodels-mcp",
+    "method": "json",
+    "name": "apimodels",
+    "note": "First mcpServers JSON (Cursor hosted)."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "appcircle": {
+          "args": [
+            "--exclude",
+            "report"
+          ],
+          "command": "appcircle-mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/appcircleio/appcircle-mcp",
+    "method": "json",
+    "name": "Appcircle MCP Server",
+    "note": "First mcpServers JSON."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/appcontext-mcp",
+    "method": "none",
+    "name": "AppContext MCP",
+    "note": "No mcpServers JSON or hosted remote MCP URL on detail page (localhost SSE only)."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "appcontrol": {
+          "args": [],
+          "command": "C:/MCP/appcontrol-mcp.exe",
+          "timeout": 15000
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/appcontrollabs/appcontrol-mcp-go",
+    "method": "json",
+    "name": "AppControl Windows System History",
+    "note": "First mcpServers JSON (Gemini)."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "appgoat": {
+          "headers": {
+            "x-api-key": "YOUR_APPGOAT_API_KEY"
+          },
+          "url": "https://api.appgoat.ai/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/appgoat-ai",
+    "method": "json",
+    "name": "AppGoat",
+    "note": "First mcpServers JSON."
+  }
+]

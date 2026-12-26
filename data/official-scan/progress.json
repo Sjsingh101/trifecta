@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "completed_on": "2026-12-26",
+  "listed_total_at_start": 1359,
+  "listed_total_final": 1364,
+  "note": "Directory grew from 1,359 to 1,364 listings during the scan.",
+  "pages_total": 46,
+  "pages_extracted": 46,
+  "detail_pages_extracted": 1364,
+  "config_scanned": 1009,
+  "no_extractable_config": 355,
+  "method_counts": {
+    "json": 511,
+    "remote-url": 493,
+    "documented": 5
+  },
+  "method": "All 46 listing pages covered; detail pages extracted sequentially with backoff on HTTP 429. Per listing: first documented mcpServers JSON block, else documented remote URL, else another documented config; 355 listings had no extractable config.",
+  "data_files": "data/official-scan/full-page-01.json .. full-page-46.json",
+  "results_file": "data/official_leaderboard.json",
+  "stats": {
+    "avg_score": 80.4,
+    "median_score": 77,
+    "grade_counts": {
+      "A": 218,
+      "B": 56,
+      "C": 714,
+      "D": 19,
+      "F": 2
+    },
+    "no_visible_auth_configs": 689,
+    "no_visible_auth_pct": 68.3,
+    "no_auth_findings": 697,
+    "two_legs": 734,
+    "two_legs_pct": 72.7,
+    "trifecta_complete": 38,
+    "trifecta_complete_pct": 3.8,
+    "unpinned": 180,
+    "unpinned_pct": 17.8,
+    "scored_100": 37,
+    "worst": [
+      {
+        "name": "Cloudinary",
+        "score": 2,
+        "grade": "F"
+      },
+      {
+        "name": "TechFabric",
+        "score": 47,
+        "grade": "F"
+      }
+    ]
+  }
+}

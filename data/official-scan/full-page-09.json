@@ -1,0 +1,374 @@
+[
+  {
+    "name": "Clerk",
+    "detail_url": "https://mcpservers.org/servers/clerk-mcp",
+    "config": {
+      "mcpServers": {
+        "Clerk": {
+          "url": "https://mcp.clerk.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "ClickHouse",
+    "detail_url": "https://mcpservers.org/servers/ClickHouse/mcp-clickhouse",
+    "config": {
+      "mcpServers": {
+        "mcp-clickhouse": {
+          "url": "http://127.0.0.1:8000",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (bearer placeholder redacted in source view)."
+  },
+  {
+    "name": "ClickUp",
+    "detail_url": "https://mcpservers.org/servers/clickup-mcp",
+    "config": {
+      "mcpServers": {
+        "ClickUp": {
+          "url": "https://mcp.clickup.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Clipwright",
+    "detail_url": "https://mcpservers.org/servers/clipwright-mcp",
+    "config": {
+      "mcpServers": {
+        "Clipwright": {
+          "url": "https://chatgpt.clipwright.io/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; first remote URL documented (ChatGPT; other agents use https://mcp.clipwright.io/mcp)."
+  },
+  {
+    "name": "Close",
+    "detail_url": "https://mcpservers.org/servers/close-mcp",
+    "config": {
+      "mcpServers": {
+        "Close": {
+          "url": "https://mcp.close.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "ClosedLoop AI",
+    "detail_url": "https://mcpservers.org/servers/closedloop-ai-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "name": "CloudBase AI ToolKit",
+    "detail_url": "https://mcpservers.org/servers/tencentcloudbase/cloudbase-ai-toolkit",
+    "config": {
+      "mcpServers": {
+        "cloudbase": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@cloudbase/npm-launcher@1.3.0",
+            "@cloudbase/cloudbase-mcp@latest"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (MCP only)."
+  },
+  {
+    "name": "Cloudflare",
+    "detail_url": "https://mcpservers.org/servers/cloudflare/mcp-server-cloudflare",
+    "config": {
+      "mcpServers": {
+        "Cloudflare": {
+          "url": "https://mcp.cloudflare.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; first server URL documented (Cloudflare API MCP Server, recommended)."
+  },
+  {
+    "name": "Cloudflare Code Mode",
+    "detail_url": "https://mcpservers.org/servers/cloudflare-mcp",
+    "config": {
+      "mcpServers": {
+        "Cloudflare Code Mode": {
+          "url": "https://mcp.cloudflare.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Cloudinary",
+    "detail_url": "https://mcpservers.org/servers/cloudinary/mcp-servers",
+    "config": {
+      "mcpServers": {
+        "cloudinary-asset-mgmt-remote": {
+          "url": "https://asset-management.mcp.cloudinary.com/mcp"
+        },
+        "cloudinary-env-config-remote": {
+          "url": "https://environment-config.mcp.cloudinary.com/mcp"
+        },
+        "cloudinary-smd-remote": {
+          "url": "https://structured-metadata.mcp.cloudinary.com/mcp"
+        },
+        "cloudinary-analysis-remote": {
+          "url": "https://analysis.mcp.cloudinary.com/mcp"
+        },
+        "cloudinary-video-remote": {
+          "url": "https://video.mcp.cloudinary.com/mcp"
+        },
+        "mediaflows": {
+          "url": "https://mediaflows.mcp.cloudinary.com/v2/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (remote servers)."
+  },
+  {
+    "name": "Cloudzyro",
+    "detail_url": "https://mcpservers.org/servers/cloudzyro-mcp",
+    "config": {
+      "mcpServers": {
+        "cloudzyro": {
+          "url": "https://api.cloudzyro.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Cursor)."
+  },
+  {
+    "name": "CoachIQ",
+    "detail_url": "https://mcpservers.org/servers/coachiq-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "name": "CoContext",
+    "detail_url": "https://mcpservers.org/servers/cocontext-app",
+    "config": {
+      "mcpServers": {
+        "CoContext": {
+          "url": "https://mcp.cocontext.app"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; MCP server URL documented."
+  },
+  {
+    "name": "CodeVF MCP",
+    "detail_url": "https://mcpservers.org/servers/codevfllc/codevf-cli",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "name": "Codex.io Docs MCP",
+    "detail_url": "https://mcpservers.org/servers/codexio-docs-mcp",
+    "config": {
+      "mcpServers": {
+        "codex-docs": {
+          "url": "https://docs.codex.io/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Cursor)."
+  },
+  {
+    "name": "Codex Resets",
+    "detail_url": "https://mcpservers.org/servers/codex-resets-mcp",
+    "config": {
+      "mcpServers": {
+        "Codex Resets": {
+          "url": "https://codex-resets.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "CoinAPI MCP Server",
+    "detail_url": "https://mcpservers.org/servers/coinapi-mcp-server",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "name": "CoinDesk",
+    "detail_url": "https://mcpservers.org/servers/coindesk-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "name": "CoinGecko",
+    "detail_url": "https://mcpservers.org/servers/coingeckoofficial/mcp-server",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "name": "Coinrule Agentic Trading MCP",
+    "detail_url": "https://mcpservers.org/servers/coinrule-agentic-trading-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "name": "Coinversa Pulse",
+    "detail_url": "https://mcpservers.org/servers/coinversa-pulse-mcp",
+    "config": {
+      "mcpServers": {
+        "coinversa": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "mcp-remote",
+            "https://mcp.coinversa.ai/mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Claude Desktop local config)."
+  },
+  {
+    "name": "Co-Invest",
+    "detail_url": "https://mcpservers.org/servers/co-invest-mcp",
+    "config": {
+      "mcpServers": {
+        "Co-Invest": {
+          "url": "https://coinvest.liquid.trade"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; remote MCP server URL documented."
+  },
+  {
+    "name": "Comet Opik",
+    "detail_url": "https://mcpservers.org/servers/comet-ml/opik-mcp",
+    "config": {
+      "mcpServers": {
+        "opik-mcp": {
+          "url": "https://www.comet.com/opik/api/v1/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Cursor, hosted server)."
+  },
+  {
+    "name": "Common Room",
+    "detail_url": "https://mcpservers.org/servers/common-room-mcp",
+    "config": {
+      "mcpServers": {
+        "Common Room": {
+          "url": "https://mcp.commonroom.io/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Compeller",
+    "detail_url": "https://mcpservers.org/servers/compeller-mcp",
+    "config": {
+      "mcpServers": {
+        "Compeller": {
+          "url": "https://compeller.ai/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; MCP endpoint URL documented."
+  },
+  {
+    "name": "Conductor",
+    "detail_url": "https://mcpservers.org/servers/conductor-mcp",
+    "config": {
+      "mcpServers": {
+        "Conductor": {
+          "url": "https://api.conductor.build/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "ConfigCat",
+    "detail_url": "https://mcpservers.org/servers/configcat-mcp",
+    "config": {
+      "mcpServers": {
+        "ConfigCat": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@configcat/mcp-server"
+          ],
+          "env": {
+            "CONFIGCAT_API_USER": "YOUR_API_USER",
+            "CONFIGCAT_API_PASS": "YOUR_API_PASSWORD"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Cursor)."
+  },
+  {
+    "name": "Connecteurs juridiques",
+    "detail_url": "https://mcpservers.org/servers/connecteurs-juridiques-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page (address given after signup)."
+  },
+  {
+    "name": "Consensus",
+    "detail_url": "https://mcpservers.org/servers/consensus-mcp",
+    "config": {
+      "mcpServers": {
+        "Consensus": {
+          "url": "https://mcp.consensus.app/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Consumer Data Right Explorer",
+    "detail_url": "https://mcpservers.org/servers/cdrexplorer-com-au-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  }
+]

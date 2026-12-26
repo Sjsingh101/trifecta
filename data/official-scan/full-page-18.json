@@ -1,0 +1,436 @@
+[
+  {
+    "name": "Graphlit",
+    "detail_url": "https://mcpservers.org/servers/graphlit/graphlit-mcp-server",
+    "config": {
+      "mcpServers": {
+        "graphlit-mcp-server": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "graphlit-mcp-server"
+          ],
+          "env": {
+            "GRAPHLIT_ORGANIZATION_ID": "your-organization-id",
+            "GRAPHLIT_ENVIRONMENT_ID": "your-environment-id",
+            "GRAPHLIT_JWT_SECRET": "your-jwt-secret"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (trailing comma removed)."
+  },
+  {
+    "name": "GraphOS MCP Tools",
+    "detail_url": "https://mcpservers.org/servers/graphos-tools-mcp",
+    "config": {
+      "mcpServers": {
+        "GraphOS MCP Tools": {
+          "url": "https://mcp.apollographql.com"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Grapp",
+    "detail_url": "https://mcpservers.org/servers/grapp-mcp",
+    "config": {
+      "mcpServers": {
+        "Grapp": {
+          "url": "https://app.grapp.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Great Question",
+    "detail_url": "https://mcpservers.org/servers/great-question-mcp",
+    "config": {
+      "mcpServers": {
+        "Great Question": {
+          "url": "https://greatquestion.co/api/mcp/v1"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Greb-MCP",
+    "detail_url": "https://mcpservers.org/servers/greb-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Greenbook",
+    "detail_url": "https://mcpservers.org/servers/greenbookorg/mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "GreptimeDB",
+    "detail_url": "https://mcpservers.org/servers/GreptimeTeam/greptimedb-mcp-server",
+    "config": {
+      "mcpServers": {
+        "greptimedb": {
+          "command": "greptimedb-mcp-server",
+          "args": [
+            "--host",
+            "localhost",
+            "--database",
+            "public"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "GridWhy",
+    "detail_url": "https://mcpservers.org/servers/gridwhy-mcp",
+    "config": {
+      "mcpServers": {
+        "GridWhy": {
+          "url": "https://gridwhy.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "GripForge",
+    "detail_url": "https://mcpservers.org/servers/gripforge-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "GrowthBook",
+    "detail_url": "https://mcpservers.org/servers/growthbook/growthbook-mcp",
+    "config": {
+      "mcpServers": {
+        "growthbook": {
+          "command": "node",
+          "args": [
+            "/absolute/path/to/growthbook-mcp/server/index.js"
+          ],
+          "env": {
+            "GB_API_KEY": "your_api_key_or_pat",
+            "GB_API_URL": "https://api.growthbook.io"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "GTmetrix MCP",
+    "detail_url": "https://mcpservers.org/servers/gtmetrix-mcp",
+    "config": {
+      "mcpServers": {
+        "gtmetrix": {
+          "url": "https://gtmetrix.com/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (bearer <redacted> redacted in source view)."
+  },
+  {
+    "name": "Guidepoint",
+    "detail_url": "https://mcpservers.org/servers/guidepoint-mcp",
+    "config": {
+      "mcpServers": {
+        "Guidepoint": {
+          "url": "https://clapi.guidepoint.io/mcp-server/v1/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "gurddy mcp",
+    "detail_url": "https://mcpservers.org/servers/novvoo/gurddy-mcp",
+    "config": {
+      "mcpServers": {
+        "gurddy": {
+          "command": "uvx",
+          "args": [
+            "gurddy-mcp@latest"
+          ],
+          "env": {},
+          "disabled": false,
+          "autoApprove": [
+            "run_example",
+            "info",
+            "install",
+            "solve_n_queens",
+            "solve_sudoku",
+            "solve_graph_coloring",
+            "solve_map_coloring",
+            "solve_lp",
+            "solve_production_planning",
+            "solve_minimax_game",
+            "solve_minimax_decision",
+            "solve_24_point_game",
+            "solve_chicken_rabbit_problem",
+            "solve_scipy_portfolio_optimization",
+            "solve_scipy_statistical_fitting",
+            "solve_scipy_facility_location"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Guru",
+    "detail_url": "https://mcpservers.org/servers/guru-mcp",
+    "config": {
+      "mcpServers": {
+        "Guru": {
+          "url": "https://mcp.api.getguru.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "GuruWalk MCP Server",
+    "detail_url": "https://mcpservers.org/servers/guruwalk-mcp-server",
+    "config": {
+      "mcpServers": {
+        "GuruWalk MCP Server": {
+          "url": "https://back.guruwalk.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Gusto",
+    "detail_url": "https://mcpservers.org/servers/gusto-mcp",
+    "config": {
+      "mcpServers": {
+        "Gusto": {
+          "url": "https://mcp.api.gusto.com/anthropic"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "GZOO Cortex",
+    "detail_url": "https://mcpservers.org/servers/gzoonet/cortex",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Hackbait",
+    "detail_url": "https://mcpservers.org/servers/blakehbops/hackbait-mcp",
+    "config": {
+      "mcpServers": {
+        "hackbait": {
+          "url": "https://hackbait.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Harmonic",
+    "detail_url": "https://mcpservers.org/servers/harmonic-mcp",
+    "config": {
+      "mcpServers": {
+        "Harmonic": {
+          "url": "https://mcp.api.harmonic.ai"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Harmony",
+    "detail_url": "https://mcpservers.org/servers/harmony-mcp",
+    "config": {
+      "mcpServers": {
+        "Harmony": {
+          "url": "https://api.harmony.ai/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Harness",
+    "detail_url": "https://mcpservers.org/servers/harness/mcp-server",
+    "config": {
+      "mcpServers": {
+        "harness": {
+          "url": "https://mcp.harness.io/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Harvey",
+    "detail_url": "https://mcpservers.org/servers/harvey-mcp",
+    "config": {
+      "mcpServers": {
+        "Harvey": {
+          "url": "https://api.harvey.ai/hosted_mcp/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "HasData",
+    "detail_url": "https://mcpservers.org/servers/docs-hasdata-com-mcp-server",
+    "config": {
+      "mcpServers": {
+        "hasdata": {
+          "url": "https://mcp.hasdata.com/mcp",
+          "headers": {
+            "x-api-key": "<your-api-key>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "HealthEx",
+    "detail_url": "https://mcpservers.org/servers/healthex-mcp",
+    "config": {
+      "mcpServers": {
+        "HealthEx": {
+          "url": "https://api.healthex.io/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Hex",
+    "detail_url": "https://mcpservers.org/servers/hex-mcp",
+    "config": {
+      "mcpServers": {
+        "Hex": {
+          "url": "https://app.hex.tech/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "heyhey",
+    "detail_url": "https://mcpservers.org/servers/heyhey-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Hitfactor YouTube MCP",
+    "detail_url": "https://mcpservers.org/servers/hitfactor-youtube-mcp",
+    "config": {
+      "mcpServers": {
+        "Hitfactor YouTube MCP": {
+          "url": "https://hitfactorapp.com/api/v1/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Holdings MCP",
+    "detail_url": "https://mcpservers.org/servers/holdings-mcp",
+    "config": {
+      "mcpServers": {
+        "holdings": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@getholdings/mcp"
+          ],
+          "env": {
+            "HOLDINGS_API_KEY": "hw_live_your_key_here"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Hologres",
+    "detail_url": "https://mcpservers.org/servers/aliyun/alibabacloud-hologres-mcp-server",
+    "config": {
+      "mcpServers": {
+        "hologres-mcp-server": {
+          "command": "uv",
+          "args": [
+            "--directory",
+            "/path/to/alibabacloud-hologres-mcp-server",
+            "run",
+            "hologres-mcp-server"
+          ],
+          "env": {
+            "HOLOGRES_HOST": "host",
+            "HOLOGRES_PORT": "port",
+            "HOLOGRES_USER": "access_id",
+            "HOLOGRES_PASSWORD": "access_key",
+            "HOLOGRES_DATABASE": "database"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Hologrow",
+    "detail_url": "https://mcpservers.org/servers/hologrow/hologrow-mcp",
+    "config": {
+      "mcpServers": {
+        "Hologrow": {
+          "url": "https://mcp.hologrow.ai/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (bearer <redacted> redacted in source view)."
+  }
+]

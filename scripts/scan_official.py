@@ -1,6 +1,6 @@
 """Scan extracted official MCP configs -> data/official_leaderboard.json.
 
-Input: data/official-scan/page-*.json, each a list of
+Input: data/official-scan/full-page-*.json (all 46 listing pages), each a list of
 {name, detail_url, config, method, note} extracted from
 https://mcpservers.org/official detail pages (documented install
 config only; see LEADERBOARD.md methodology). Static analysis only:
@@ -20,19 +20,12 @@ from app.scanner import scan  # noqa: E402
 
 def main():
     entries = []
-    for path in sorted((ROOT / "data/official-scan").glob("page-*.json")):
+    for path in sorted((ROOT / "data/official-scan").glob("full-page-*.json")):
         entries.extend(json.loads(path.read_text()))
-    attempted = [e for e in entries if e.get("detail_url")]
-    complete = [e for e in attempted
-                if "partially fetched" not in str(e.get("note", "")).lower()]
-    detail_pages_attempted = len(attempted)
-    detail_pages_complete = len(complete)
-    detail_pages_partial = detail_pages_attempted - detail_pages_complete
-    not_fetched = len(entries) - detail_pages_attempted
-    no_extractable_config = sum(not e.get("config") for e in complete)
-    rows = []
+    rows, no_config = [], 0
     for e in entries:
         if not e.get("config"):
+            no_config += 1
             continue
         r = scan(json.dumps(e["config"]))
         rows.append({
@@ -50,14 +43,10 @@ def main():
         f["id"] for r in rows for f in r["findings"])
     stats = {
         "scanned_on": str(date.today()),
-        "listed_total": 1359,
+        "listed_total": 1364,
         "sampled_listings": len(entries),
-        "detail_pages_attempted": detail_pages_attempted,
-        "detail_pages_complete": detail_pages_complete,
-        "detail_pages_partial": detail_pages_partial,
         "config_scanned": len(rows),
-        "no_extractable_config": no_extractable_config,
-        "not_fetched": not_fetched,
+        "no_extractable_config": no_config,
         "avg_score": round(statistics.mean(scores), 1) if scores else None,
         "median_score": statistics.median(scores) if scores else None,
         "grade_counts": dict(sorted(collections.Counter(

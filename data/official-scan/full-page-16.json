@@ -1,0 +1,335 @@
+[
+  {
+    "name": "FMP",
+    "detail_url": "https://mcpservers.org/servers/fmp-mcp",
+    "config": {
+      "mcpServers": {
+        "FMP": {
+          "url": "https://financialmodelingprep.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "fomox402",
+    "detail_url": "https://mcpservers.org/servers/fomox402-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No documentation available."
+  },
+  {
+    "name": "Foresee",
+    "detail_url": "https://mcpservers.org/servers/foresee-mcp",
+    "config": {
+      "mcpServers": {
+        "Foresee": {
+          "url": "https://mcp.go-foresee.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "First documented remote endpoint; second endpoint also listed."
+  },
+  {
+    "name": "ForeverVM",
+    "detail_url": "https://mcpservers.org/servers/jamsocket/forevervm",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Formcarry MCP",
+    "detail_url": "https://mcpservers.org/servers/formcarry-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Fox Davidson UK Mortgage Calculators",
+    "detail_url": "https://mcpservers.org/servers/fox-davidson-uk-mortgage-calculators-mcp",
+    "config": {
+      "mcpServers": {
+        "Fox Davidson UK Mortgage Calculators": {
+          "url": "https://mcp.foxdavidson.co.uk/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Freebeat AI",
+    "detail_url": "https://mcpservers.org/servers/freebeat-ai-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No documentation available."
+  },
+  {
+    "name": "Freebeat MCP",
+    "detail_url": "https://mcpservers.org/servers/freebeatfit/freebeat-plugin",
+    "config": {
+      "mcpServers": {
+        "Freebeat MCP": {
+          "url": "https://freebeat.ai/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "freispace MCP Server",
+    "detail_url": "https://mcpservers.org/servers/freispace/mcp-server-analytics",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Fulcra Context",
+    "detail_url": "https://mcpservers.org/servers/fulcradynamics/fulcra-context-mcp",
+    "config": {
+      "mcpServers": {
+        "fulcra_context": {
+          "command": "uvx",
+          "args": [
+            "fulcra-context-mcp@latest"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Fulfillbot",
+    "detail_url": "https://mcpservers.org/servers/fulfillbot/product-sourcing-fulfillment",
+    "config": {
+      "mcpServers": {
+        "fulfillbot": {
+          "url": "https://api.fulfillbot.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Function Health",
+    "detail_url": "https://mcpservers.org/servers/function-health-mcp",
+    "config": {
+      "mcpServers": {
+        "Function Health": {
+          "url": "https://services.functionhealth.com/ai-chat/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Funding Signals",
+    "detail_url": "https://mcpservers.org/servers/funding-signals-mcp",
+    "config": {
+      "mcpServers": {
+        "tada": {
+          "url": "https://api.tadasignals.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "FxSocket",
+    "detail_url": "https://mcpservers.org/servers/fxsocket-mcp",
+    "config": {
+      "mcpServers": {
+        "fxsocket": {
+          "url": "https://mcp.fxsocket.com/mcp",
+          "headers": {
+            "X-API-Key": "fxs_ro_xxx"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "G2",
+    "detail_url": "https://mcpservers.org/servers/g2-mcp",
+    "config": {
+      "mcpServers": {
+        "G2": {
+          "url": "https://mcp.g2.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Gainsight (Staircase AI)",
+    "detail_url": "https://mcpservers.org/servers/gainsight-staircase-ai-mcp",
+    "config": {
+      "mcpServers": {
+        "Gainsight (Staircase AI)": {
+          "url": "https://mcp.staircase.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Gamma",
+    "detail_url": "https://mcpservers.org/servers/gamma-mcp",
+    "config": {
+      "mcpServers": {
+        "Gamma": {
+          "url": "https://mcp.gamma.app/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "GanttPRO",
+    "detail_url": "https://mcpservers.org/servers/ganttpro-mcp",
+    "config": null,
+    "method": "none",
+    "note": "Server URL only in account settings; no concrete URL shown."
+  },
+  {
+    "name": "Gastrosync MCP",
+    "detail_url": "https://mcpservers.org/servers/gastrosync-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Gavel Prep",
+    "detail_url": "https://mcpservers.org/servers/gavel-prep-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Gemini Cloud Assist",
+    "detail_url": "https://mcpservers.org/servers/gemini-cloud-assist-mcp",
+    "config": {
+      "mcpServers": {
+        "Gemini Cloud Assist": {
+          "url": "https://geminicloudassist.googleapis.com/mcp/autocloud"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Genviral",
+    "detail_url": "https://mcpservers.org/servers/genviral-mcp",
+    "config": {
+      "mcpServers": {
+        "Genviral": {
+          "url": "https://mcp.genviral.io/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "mcpServers described in prose only; remote URL used."
+  },
+  {
+    "name": "Geoapify MCP Server",
+    "detail_url": "https://mcpservers.org/servers/geoapify-mcp-server",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "getAdvantage MCP",
+    "detail_url": "https://mcpservers.org/servers/getadvantage-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "getimg",
+    "detail_url": "https://mcpservers.org/servers/getimg-mcp",
+    "config": {
+      "mcpServers": {
+        "getimg": {
+          "url": "https://getimg.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Get MCP Ads",
+    "detail_url": "https://mcpservers.org/servers/get-mcp-ads",
+    "config": {
+      "mcpServers": {
+        "Get MCP Ads": {
+          "url": "https://mcp.getmcpads.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Ghost Writer",
+    "detail_url": "https://mcpservers.org/servers/ghost-writer-mcp",
+    "config": {
+      "mcpServers": {
+        "ghost-writer": {
+          "url": "https://claudeghostwriter.com/mcp?src=learn"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Gitee",
+    "detail_url": "https://mcpservers.org/servers/oschina/mcp-gitee",
+    "config": {
+      "mcpServers": {
+        "gitee": {
+          "url": "https://api.gitee.com/mcp",
+          "headers": {
+            "Authorization": "Bearer <your personal access token>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "GitHub MCP",
+    "detail_url": "https://mcpservers.org/servers/github-mcp-server",
+    "config": {
+      "mcpServers": {
+        "GitHub MCP": {
+          "url": "https://api.githubcopilot.com/mcp/"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "VS Code servers block only in visible config; remote URL used."
+  },
+  {
+    "name": "GitKraken",
+    "detail_url": "https://mcpservers.org/servers/gitkraken/gk-cli",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  }
+]

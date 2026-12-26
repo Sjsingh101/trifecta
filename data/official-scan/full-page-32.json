@@ -1,0 +1,400 @@
+[
+  {
+    "config": {
+      "mcpServers": {
+        "propheus-digital-atlas": {
+          "url": "https://mcp.propheus.com/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/propheus/digital-atlas",
+    "method": "json",
+    "name": "Propheus Digital Atlas",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Prove AI": {
+          "url": "https://mcp.preuve.ai/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/preuve-ai-mcp",
+    "method": "remote-url",
+    "name": "Prove AI",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "proxyman": {
+          "command": "/Applications/Proxyman.app/Contents/MacOS/mcp-server"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/proxyman-mcp",
+    "method": "json",
+    "name": "Proxyman MCP",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/psecsapi-mcp",
+    "method": "none",
+    "name": "PSECSAPI",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/pslscore-mcp",
+    "method": "none",
+    "name": "PSLScore",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "pubship": {
+          "args": [
+            "pubship"
+          ],
+          "command": "uvx",
+          "env": {
+            "GOOGLE_APPLICATION_CREDENTIALS": "/absolute/private/path/service-account.json",
+            "GOOGLE_PLAY_PACKAGES": "com.example.app"
+          }
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/pubship-mcp",
+    "method": "json",
+    "name": "PubShip",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Pullfeed": {
+          "url": "https://api.pullfeed.dev/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/pullfeed-mcp",
+    "method": "remote-url",
+    "name": "Pullfeed",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "pulsetic": {
+          "args": [
+            "-y",
+            "mcp-remote",
+            "https://api.pulsetic.com/mcp",
+            "--header",
+            "Authorization: Bearer <redacted>"
+          ],
+          "command": "npx"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/designmodo/pulsetic-mcp",
+    "method": "json",
+    "name": "Pulsetic MCP Server",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Pulsix Home": {
+          "url": "https://pulsixhome.ai/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/pulsix-home-mcp",
+    "method": "remote-url",
+    "name": "Pulsix Home",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Pulsix Intelligence": {
+          "url": "https://mcp.pulsixai.io/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/pulsix-intelligence-mcp",
+    "method": "remote-url",
+    "name": "Pulsix Intelligence",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "puzzletide": {
+          "args": [
+            "-y",
+            "puzzletide-mcp"
+          ],
+          "command": "npx"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/caravaca-labs/puzzletide-cli",
+    "method": "json",
+    "name": "PuzzleTide Puzzle Generator",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/pylar-mcp",
+    "method": "none",
+    "name": "Pylar",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Pylon": {
+          "url": "https://mcp.usepylon.com/"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/pylon-mcp",
+    "method": "remote-url",
+    "name": "Pylon",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "qasper": {
+          "url": "https://qasper.ai/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/qasper-ai-mcp",
+    "method": "json",
+    "name": "Qasper",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "qasphere": {
+          "args": [
+            "-y",
+            "qasphere-mcp"
+          ],
+          "command": "npx",
+          "env": {
+            "QASPHERE_API_KEY": "your-api-key",
+            "QASPHERE_TENANT_URL": "your-company.region.qasphere.com"
+          }
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/Hypersequent/qasphere-mcp",
+    "method": "json",
+    "name": "QA Sphere",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/mcp-server-qdrant",
+    "method": "none",
+    "name": "Qdrant MCP",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "qqq-ai-visibility": {
+          "url": "https://qqq.ee/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/qqq-ai-visibility-checker-mcp",
+    "method": "json",
+    "name": "QQQ AI Visibility Checker",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "qrflow": {
+          "type": "http",
+          "url": "https://qrflow.codes/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/qrflowcodes-mcp",
+    "method": "json",
+    "name": "QRFLOW.codes",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Quanti: connectors MCP": {
+          "url": "https://ai.quanti.io/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/quantiio/mcp",
+    "method": "remote-url",
+    "name": "Quanti: connectors MCP",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Quartr": {
+          "url": "https://mcp.quartr.com/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/quartr-mcp",
+    "method": "remote-url",
+    "name": "Quartr",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/query-streams-mcp",
+    "method": "none",
+    "name": "Query Streams MCP",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "QuickBooks": {
+          "url": "https://ai-inc.quickbooks.intuit.com/v1/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/quickbooks-mcp",
+    "method": "remote-url",
+    "name": "QuickBooks",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "DataGrout": {
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          },
+          "url": "https://gateway.datagrout.ai/servers/YOUR_UUID/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/quickbooks-mcp-server",
+    "method": "json",
+    "name": "QuickBooks MCP Server",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Quo": {
+          "url": "https://mcp.quo.com/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/quo-mcp",
+    "method": "remote-url",
+    "name": "Quo",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/radaar-mcp",
+    "method": "none",
+    "name": "RADAAR MCP",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "rad-security": {
+          "headers": {
+            "Authorization": "Bearer <access_key_id>:<secret_key>:<account_id>"
+          },
+          "type": "http",
+          "url": "https://api.rad.security/mcp/"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/rad-security/mcp-server",
+    "method": "json",
+    "name": "RAD Security",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "railway": {
+          "args": [
+            "mcp"
+          ],
+          "command": "railway"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/railway-mcp",
+    "method": "json",
+    "name": "Railway MCP",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "ramp-mcp": {
+          "args": [
+            "--directory",
+            "/<ABSOLUTE-PATH-TO>/ramp-mcp",
+            "run",
+            "ramp-mcp",
+            "-s",
+            "transactions:read,reimbursements:read"
+          ],
+          "command": "uv",
+          "env": {
+            "RAMP_CLIENT_ID": "<CLIENT_ID>",
+            "RAMP_CLIENT_SECRET": "<CLIENT_SECRET>",
+            "RAMP_ENV": "<demo|qa|prd>"
+          }
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/ramp-public/ramp-mcp",
+    "method": "json",
+    "name": "Ramp",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Ramp Data": {
+          "url": "https://mcp.ramp.com/ramp-data/anthropic/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/ramp-data-mcp",
+    "method": "remote-url",
+    "name": "Ramp Data",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/rankedsoft-mcp",
+    "method": "none",
+    "name": "RankedSoft",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  }
+]

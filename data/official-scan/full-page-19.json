@@ -1,0 +1,381 @@
+[
+  {
+    "name": "Home Assistant",
+    "detail_url": "https://mcpservers.org/servers/home-assistant-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Honeydew Semantic Layer",
+    "detail_url": "https://mcpservers.org/servers/honeydew-semantic-layer-mcp",
+    "config": {
+      "mcpServers": {
+        "honeydew": {
+          "type": "http",
+          "url": "https://mcp.honeydew.cloud/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "hostbento",
+    "detail_url": "https://mcpservers.org/servers/hostbento-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Hostinger",
+    "detail_url": "https://mcpservers.org/servers/hostinger/api-mcp-server",
+    "config": {
+      "mcpServers": {
+        "hostinger": {
+          "url": "https://mcp.hostinger.com"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "HostMCPServer",
+    "detail_url": "https://mcpservers.org/servers/hostmcpserver",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "HTAG Property Intelligence MCP",
+    "detail_url": "https://mcpservers.org/servers/htag-analytics/htag-mcp",
+    "config": {
+      "mcpServers": {
+        "HTAG Property Intelligence MCP": {
+          "url": "https://api.htagai.com/mcp/v1/servers/htag/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "HTML/CSS to Image",
+    "detail_url": "https://mcpservers.org/servers/htmlcss-to-image-mcp",
+    "config": {
+      "mcpServers": {
+        "HTML/CSS to Image": {
+          "url": "https://mcp.hcti.io"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "HTMLRadar",
+    "detail_url": "https://mcpservers.org/servers/htmlradar-mcp",
+    "config": {
+      "mcpServers": {
+        "htmlradar": {
+          "url": "https://mcp.htmlradar.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Hubity",
+    "detail_url": "https://mcpservers.org/servers/hubity-mcp",
+    "config": {
+      "mcpServers": {
+        "hubity": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "mcp-remote",
+            "https://hubity.io/api/mcp",
+            "--header",
+            "Authorization: Bearer <access code>"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "HubSpot",
+    "detail_url": "https://mcpservers.org/servers/hubspot-mcp",
+    "config": {
+      "mcpServers": {
+        "HubSpot": {
+          "url": "https://mcp.hubspot.com"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Hugging Face MCP Server",
+    "detail_url": "https://mcpservers.org/servers/hugging-face-mcp",
+    "config": {
+      "mcpServers": {
+        "Hugging Face MCP Server": {
+          "url": "https://huggingface.co/mcp?login"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Human Design MCP",
+    "detail_url": "https://mcpservers.org/servers/human-design-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Hydrolix",
+    "detail_url": "https://mcpservers.org/servers/hydrolix/mcp-hydrolix",
+    "config": {
+      "mcpServers": {
+        "mcp-hydrolix": {
+          "command": "uvx",
+          "args": [
+            "--python",
+            "3.13",
+            "--refresh-package",
+            "mcp-hydrolix",
+            "mcp-hydrolix"
+          ],
+          "env": {
+            "HYDROLIX_URL": "https://<your-hydrolix-hostname>",
+            "HYDROLIX_USER": "<your-username>",
+            "HYDROLIX_PASSWORD": "<your-password>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Hyperbrowser",
+    "detail_url": "https://mcpservers.org/servers/hyperbrowserai/mcp",
+    "config": {
+      "mcpServers": {
+        "hyperbrowser": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "hyperbrowser-mcp"
+          ],
+          "env": {
+            "HYPERBROWSER_API_KEY": "YOUR-API-KEY"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "HyperKitty MCP Server",
+    "detail_url": "https://mcpservers.org/servers/hyperkitty-mcp-server",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "IBISWorld",
+    "detail_url": "https://mcpservers.org/servers/ibisworld-mcp",
+    "config": {
+      "mcpServers": {
+        "IBISWorld": {
+          "url": "https://mcp.ibisworld.com"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "IBKR",
+    "detail_url": "https://mcpservers.org/servers/ibkr-mcp",
+    "config": {
+      "mcpServers": {
+        "IBKR": {
+          "url": "https://api.ibkr.com/v1/api/mcp-public"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "IBM Instana MCP Server",
+    "detail_url": "https://mcpservers.org/servers/instana/mcp-instana",
+    "config": {
+      "mcpServers": {
+        "Instana MCP Server1": {
+          "command": "npx",
+          "args": [
+            "mcp-remote",
+            "http://0.0.0.0:8080/mcp/",
+            "--allow-http",
+            "--header",
+            "instana-base-url: ENV1_INSTANA_URL",
+            "--header",
+            "instana-api-token: ENV1_INSTANA_API_TOKEN"
+          ]
+        },
+        "Instana MCP Server2": {
+          "command": "npx",
+          "args": [
+            "mcp-remote",
+            "http://0.0.0.0:8080/mcp/",
+            "--allow-http",
+            "--header",
+            "instana-base-url: ENV2_INSTANA_URL",
+            "--header",
+            "instana-api-token: ENV2_INSTANA_API_TOKEN"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "IBM wxflows",
+    "detail_url": "https://mcpservers.org/servers/IBM/wxflows",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "ICE Data Services",
+    "detail_url": "https://mcpservers.org/servers/ice-data-services-mcp",
+    "config": {
+      "mcpServers": {
+        "ICE Data Services": {
+          "url": "https://fids-mcp.ice.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Icons8 MCP server",
+    "detail_url": "https://mcpservers.org/servers/icons8-mcp-server",
+    "config": {
+      "mcpServers": {
+        "icons8mcp": {
+          "type": "http",
+          "url": "https://mcp.icons8.com/mcp/"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "IFTTT",
+    "detail_url": "https://mcpservers.org/servers/ifttt-mcp",
+    "config": {
+      "mcpServers": {
+        "IFTTT": {
+          "url": "https://ifttt.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "iGaming Stats MCP",
+    "detail_url": "https://mcpservers.org/servers/igaming-stats-mcp",
+    "config": {
+      "mcpServers": {
+        "igaming-stats": {
+          "url": "https://casino.rip/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "iGaming Tools",
+    "detail_url": "https://mcpservers.org/servers/igaming-tools-mcp",
+    "config": {
+      "mcpServers": {
+        "igaming": {
+          "url": "https://mcp.i-gaming.tools/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Image Sorcery",
+    "detail_url": "https://mcpservers.org/servers/image-sorcery-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "iManage Work",
+    "detail_url": "https://mcpservers.org/servers/imanage-mcp",
+    "config": {
+      "mcpServers": {
+        "iManage Work": {
+          "url": "https://cloudimanage.com/mcp/work"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Imperal MCP",
+    "detail_url": "https://mcpservers.org/servers/imperal-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Inbox Zero",
+    "detail_url": "https://mcpservers.org/servers/elie222/inbox-zero",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "incident.io",
+    "detail_url": "https://mcpservers.org/servers/incident-io/incidentio-mcp-golang",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Indeed",
+    "detail_url": "https://mcpservers.org/servers/indeed-mcp",
+    "config": {
+      "mcpServers": {
+        "Indeed": {
+          "url": "https://mcp.indeed.com/claude/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  }
+]

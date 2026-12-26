@@ -1,0 +1,389 @@
+[
+  {
+    "name": "Live Web Data by Teneo Protocol",
+    "detail_url": "https://mcpservers.org/servers/live-web-data-mcp",
+    "config": {
+      "mcpServers": {
+        "Live Web Data by Teneo Protocol": {
+          "url": "https://livewebdata.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "LoadOptimizer",
+    "detail_url": "https://mcpservers.org/servers/loadoptimizer-mcp",
+    "config": {
+      "mcpServers": {
+        "LoadOptimizer": {
+          "url": "https://mcp.loadoptimizer.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "LoadSnap",
+    "detail_url": "https://mcpservers.org/servers/loadsnap-mcp",
+    "config": {
+      "mcpServers": {
+        "LoadSnap": {
+          "url": "https://app.loadsnap.co.uk/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Loadster MCP",
+    "detail_url": "https://mcpservers.org/servers/loadster/loadster-mcp",
+    "config": {
+      "mcpServers": {
+        "loadster": {
+          "type": "http",
+          "url": "https://api.loadster.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "LobbyStack",
+    "detail_url": "https://mcpservers.org/servers/docs-lobbystack-com-ai-mcp",
+    "config": {
+      "mcpServers": {
+        "LobbyStack": {
+          "url": "https://app.lobbystack.com/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "LocalCan",
+    "detail_url": "https://mcpservers.org/servers/localcan-mcp",
+    "config": {
+      "mcpServers": {
+        "localcan": {
+          "command": "/Users/you/.localcan/bin/localcan",
+          "args": [
+            "mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Local Falcon",
+    "detail_url": "https://mcpservers.org/servers/local-falcon-mcp",
+    "config": {
+      "mcpServers": {
+        "Local Falcon": {
+          "url": "https://mcp.localfalcon.com"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Logfire",
+    "detail_url": "https://mcpservers.org/servers/pydantic/logfire-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Logo.dev",
+    "detail_url": "https://mcpservers.org/servers/logodev-mcp",
+    "config": {
+      "mcpServers": {
+        "Logo.dev": {
+          "url": "https://mcp.logo.dev/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Longbridge",
+    "detail_url": "https://mcpservers.org/servers/longbridge/longbridge-mcp",
+    "config": {
+      "mcpServers": {
+        "longbridge": {
+          "url": "https://mcp.longbridge.com"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "LoreKeeper (lorekeeper.com)",
+    "detail_url": "https://mcpservers.org/servers/www-lorekeeper-com-mcp",
+    "config": {
+      "mcpServers": {
+        "lorekeeper": {
+          "url": "https://api.lorekeeper.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Lorikeet",
+    "detail_url": "https://mcpservers.org/servers/lorikeet-mcp",
+    "config": {
+      "mcpServers": {
+        "Lorikeet": {
+          "url": "https://mcp.lorikeetcx.ai/"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Lovie",
+    "detail_url": "https://mcpservers.org/servers/lovie-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "LSEG",
+    "detail_url": "https://mcpservers.org/servers/lseg-mcp",
+    "config": {
+      "mcpServers": {
+        "LSEG": {
+          "url": "https://api.analytics.lseg.com/lfa/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Lucid",
+    "detail_url": "https://mcpservers.org/servers/lucid-mcp",
+    "config": {
+      "mcpServers": {
+        "Lucid": {
+          "url": "https://mcp.lucid.app/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Lumin",
+    "detail_url": "https://mcpservers.org/servers/lumin-mcp",
+    "config": {
+      "mcpServers": {
+        "Lumin": {
+          "url": "https://mcp.luminpdf.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "LunarCrush",
+    "detail_url": "https://mcpservers.org/servers/lunarcrush-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Lusha",
+    "detail_url": "https://mcpservers.org/servers/lusha-mcp",
+    "config": {
+      "mcpServers": {
+        "Lusha": {
+          "url": "https://mcp.lusha.com/mcp/claude"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Lusor MCP",
+    "detail_url": "https://mcpservers.org/servers/lusor-mcp",
+    "config": {
+      "mcpServers": {
+        "Lusor MCP": {
+          "url": "https://mcp.lusor.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "LuxAtolls Maldives Resorts",
+    "detail_url": "https://mcpservers.org/servers/luxatolls/maldives-resorts-mcp",
+    "config": {
+      "mcpServers": {
+        "luxatolls": {
+          "url": "https://luxatolls.com/api/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Macbox",
+    "detail_url": "https://mcpservers.org/servers/macbox-mcp",
+    "config": {
+      "mcpServers": {
+        "macbox": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "macbox",
+            "mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "madOps",
+    "detail_url": "https://mcpservers.org/servers/madops-mcp",
+    "config": {
+      "mcpServers": {
+        "madOps": {
+          "url": "https://mcp.madops.ai"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Mage",
+    "detail_url": "https://mcpservers.org/servers/mage-mcp",
+    "config": {
+      "mcpServers": {
+        "mage": {
+          "url": "https://mcp.mage.space/mcp",
+          "auth": {
+            "CLIENT_ID": "https://cursor.com/mcp",
+            "scopes": [
+              "mage",
+              "offline_access"
+            ]
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Magento MCP Server",
+    "detail_url": "https://mcpservers.org/servers/magento-mcp-server",
+    "config": {
+      "mcpServers": {
+        "Magento MCP Server": {
+          "url": "https://magento.miniorange.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Magica MCP",
+    "detail_url": "https://mcpservers.org/servers/magica-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Magic Patterns",
+    "detail_url": "https://mcpservers.org/servers/magic-patterns-mcp",
+    "config": {
+      "mcpServers": {
+        "Magic Patterns": {
+          "url": "https://mcp.magicpatterns.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "MagicShot",
+    "detail_url": "https://mcpservers.org/servers/magicshot-mcp",
+    "config": {
+      "mcpServers": {
+        "magicshot": {
+          "url": "https://mcp.magicshot.ai/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Mailchimp",
+    "detail_url": "https://mcpservers.org/servers/mailchimp-mcp",
+    "config": {
+      "mcpServers": {
+        "Mailchimp": {
+          "url": "https://ai-inc.mailchimp.com/claude/mcp/v2"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "MailerLite MCP server",
+    "detail_url": "https://mcpservers.org/servers/mailerlite-mcp-server",
+    "config": {
+      "mcpServers": {
+        "mailerlite": {
+          "httpUrl": "https://mcp.mailerlite.com/mcp",
+          "timeout": 5000
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "MailerSend MCP Server",
+    "detail_url": "https://mcpservers.org/servers/mailersend-mcp-server",
+    "config": {
+      "mcpServers": {
+        "mailersend": {
+          "httpUrl": "https://mcp.mailersend.com/mcp",
+          "timeout": 5000
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  }
+]

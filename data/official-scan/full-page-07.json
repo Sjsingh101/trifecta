@@ -1,0 +1,384 @@
+[
+  {
+    "name": "Browse AI",
+    "detail_url": "https://mcpservers.org/servers/browseai-official/browseai-plugin",
+    "config": {
+      "mcpServers": {
+        "Browse AI": {
+          "url": "https://mcp.browse.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; remote Streamable HTTP URL documented."
+  },
+  {
+    "name": "Browserbase",
+    "detail_url": "https://mcpservers.org/servers/browserbase/mcp-server-browserbase",
+    "config": {
+      "mcpServers": {
+        "browserbase": {
+          "type": "http",
+          "url": "https://mcp.browserbase.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (SHTTP hosted)."
+  },
+  {
+    "name": "BrowserStack",
+    "detail_url": "https://mcpservers.org/servers/browserstack/mcp-server",
+    "config": {
+      "mcpServers": {
+        "browserstack": {
+          "url": "https://mcp.browserstack.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No full mcpServers JSON; remote URL documented."
+  },
+  {
+    "name": "BUBU DATA",
+    "detail_url": "https://mcpservers.org/servers/bubu-brain-com/bubu-data",
+    "config": {
+      "mcpServers": {
+        "bubu-data": {
+          "url": "https://YOUR-HOST/mcp.php"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Cursor, placeholder host)."
+  },
+  {
+    "name": "Bucket",
+    "detail_url": "https://mcpservers.org/servers/bucketco/bucket-javascript-sdk",
+    "config": {
+      "mcpServers": {
+        "Bucket": {
+          "url": "https://app.reflag.com/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted Reflag MCP URL documented."
+  },
+  {
+    "name": "bugAgent",
+    "detail_url": "https://mcpservers.org/servers/bugagent-mcp",
+    "config": {
+      "mcpServers": {
+        "bugagent": {
+          "type": "http",
+          "url": "https://mcp.bugagent.com/mcp",
+          "headers": {
+            "Authorization": "Bearer ba_live_YOUR_KEY_HERE"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (hosted Streamable HTTP)."
+  },
+  {
+    "name": "BugHerd",
+    "detail_url": "https://mcpservers.org/servers/bugherd-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "name": "Buildable",
+    "detail_url": "https://mcpservers.org/servers/chunkydotdev/bldbl-mcp",
+    "config": {
+      "mcpServers": {
+        "buildable": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@bldbl/mcp"
+          ],
+          "env": {
+            "BUILDABLE_API_KEY": "bp_your_api_key_here",
+            "BUILDABLE_PROJECT_ID": "your-project-id",
+            "BUILDABLE_AI_ASSISTANT_ID": "claude-desktop"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Claude Desktop)."
+  },
+  {
+    "name": "Buildkite",
+    "detail_url": "https://mcpservers.org/servers/buildkite/buildkite-mcp-server",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "name": "Bullpen",
+    "detail_url": "https://mcpservers.org/servers/greatpyrenesedad/bullpen-mcp",
+    "config": {
+      "mcpServers": {
+        "bullpen": {
+          "url": "https://bullpen.sale/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Busibee",
+    "detail_url": "https://mcpservers.org/servers/busibee-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "name": "Buzzmark",
+    "detail_url": "https://mcpservers.org/servers/buzzmark-mcp",
+    "config": {
+      "mcpServers": {
+        "Buzzmark": {
+          "url": "https://buzzmark.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; server URL documented."
+  },
+  {
+    "name": "Bynn Intelligence",
+    "detail_url": "https://mcpservers.org/servers/bynn-intelligence-mcp",
+    "config": {
+      "mcpServers": {
+        "bynn": {
+          "url": "https://mcp.bynn.com"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Cursor)."
+  },
+  {
+    "name": "Cal.com MCP",
+    "detail_url": "https://mcpservers.org/servers/calcom-mcp",
+    "config": {
+      "mcpServers": {
+        "calcom": {
+          "url": "https://mcp.cal.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Claude Desktop)."
+  },
+  {
+    "name": "CalendarBridge MCP",
+    "detail_url": "https://mcpservers.org/servers/calendarbridge-mcp",
+    "config": {
+      "mcpServers": {
+        "CalendarBridge MCP": {
+          "url": "https://manageapi.calendarbridge.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; server URL documented."
+  },
+  {
+    "name": "Calendly",
+    "detail_url": "https://mcpservers.org/servers/calendly-mcp",
+    "config": {
+      "mcpServers": {
+        "Calendly": {
+          "url": "https://mcp.calendly.com"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "call4me",
+    "detail_url": "https://mcpservers.org/servers/call4-me",
+    "config": {
+      "mcpServers": {
+        "call4me": {
+          "url": "https://call4.me/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; remote MCP URL documented."
+  },
+  {
+    "name": "Camden Tools",
+    "detail_url": "https://mcpservers.org/servers/camden-tools-mcp",
+    "config": {
+      "mcpServers": {
+        "Camden Tools": {
+          "url": "https://camdentools.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; server URL documented."
+  },
+  {
+    "name": "Campertunity",
+    "detail_url": "https://mcpservers.org/servers/campertunity/mcp-server",
+    "config": {
+      "mcpServers": {
+        "campertunity": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "campertunity-ai-tools@latest"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Campfire",
+    "detail_url": "https://mcpservers.org/servers/campfire-mcp",
+    "config": {
+      "mcpServers": {
+        "Campfire": {
+          "url": "https://api.meetcampfire.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Canary",
+    "detail_url": "https://mcpservers.org/servers/canary-mcp",
+    "config": {
+      "mcpServers": {
+        "canary": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@osauer/canary-mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Candice AI - MCP",
+    "detail_url": "https://mcpservers.org/servers/candice-ai-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "name": "Candid",
+    "detail_url": "https://mcpservers.org/servers/candid-mcp",
+    "config": {
+      "mcpServers": {
+        "Candid": {
+          "url": "https://mcp.candid.org/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Cantrip.ai",
+    "detail_url": "https://mcpservers.org/servers/cantripai-mcp",
+    "config": {
+      "mcpServers": {
+        "cantrip": {
+          "command": "npx",
+          "args": [
+            "mcp-server-cantrip"
+          ],
+          "env": {
+            "CANTRIP_API_KEY": "ct_your_key"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Canva",
+    "detail_url": "https://mcpservers.org/servers/canva-mcp",
+    "config": {
+      "mcpServers": {
+        "Canva": {
+          "url": "https://mcp.canva.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Capital.com Public API MCP Server",
+    "detail_url": "https://mcpservers.org/servers/capital-com-sv/capital-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "name": "Captapi",
+    "detail_url": "https://mcpservers.org/servers/captapi-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "name": "Car Background AI",
+    "detail_url": "https://mcpservers.org/servers/car-background-ai-mcp",
+    "config": {
+      "mcpServers": {
+        "Car Background AI": {
+          "url": "https://api.carbackground.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Cardboard AI",
+    "detail_url": "https://mcpservers.org/servers/cardboard-ai-mcp",
+    "config": {
+      "mcpServers": {
+        "Cardboard AI": {
+          "url": "https://mcp.cardboard.ai/claude"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; first remote URL documented (Claude; ChatGPT uses https://mcp.cardboard.ai/mcp)."
+  },
+  {
+    "name": "CardNexus",
+    "detail_url": "https://mcpservers.org/servers/cardnexus-mcp",
+    "config": {
+      "mcpServers": {
+        "CardNexus": {
+          "url": "https://mcp.cardnexus.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  }
+]

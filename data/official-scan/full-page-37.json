@@ -1,0 +1,386 @@
+[
+  {
+    "name": "Smarter Loans",
+    "detail_url": "https://mcpservers.org/servers/smarter-loans-mcp",
+    "config": {
+      "mcpServers": {
+        "smarter-loans": {
+          "httpUrl": "https://agents.smarter.loans/mcp/google"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "SMS8 - SMS GATEWAY using your phone",
+    "detail_url": "https://mcpservers.org/servers/1fancy/sms8-sms-gateway",
+    "config": {
+      "mcpServers": {
+        "sms8": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "sms8-mcp"
+          ],
+          "env": {
+            "SMS8_API_KEY": "sk_xxx"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "SnapDeploy MCP",
+    "detail_url": "https://mcpservers.org/servers/aar-labs/snapdeploy-mcp",
+    "config": {
+      "mcpServers": {
+        "snapdeploy": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@snapdeploy/mcp"
+          ],
+          "env": {
+            "SNAPDEPLOY_API_KEY": "sd_pat_your_token"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "SnapEX Pay",
+    "detail_url": "https://mcpservers.org/servers/snapexpay/snapex-pay-mcp",
+    "config": {
+      "mcpServers": {
+        "snapex-pay": {
+          "url": "https://pay.snapex.pro/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "SnapshotArchive MCP",
+    "detail_url": "https://mcpservers.org/servers/snapshotarchive-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "SnapWidget",
+    "detail_url": "https://mcpservers.org/servers/snapwidget-mcp",
+    "config": {
+      "mcpServers": {
+        "SnapWidget": {
+          "url": "https://snapwidget.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "sncro.net",
+    "detail_url": "https://mcpservers.org/servers/scottconfusedgorilla/sncro-relay",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Snov.io",
+    "detail_url": "https://mcpservers.org/servers/snovio-mcp",
+    "config": {
+      "mcpServers": {
+        "Snov.io": {
+          "url": "https://mcp.snov.io/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "SocialAPIs \u2014 Facebook & Instagram Data",
+    "detail_url": "https://mcpservers.org/servers/socialapis-facebook-instagram-data-mcp",
+    "config": {
+      "mcpServers": {
+        "socialapis": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@socialapis/mcp"
+          ],
+          "env": {
+            "SOCIALAPIS_API_KEY": "YOUR_API_KEY"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "SocialDesk",
+    "detail_url": "https://mcpservers.org/servers/socialdesk-ai/mcp-server",
+    "config": {
+      "mcpServers": {
+        "SocialDesk": {
+          "url": "https://app.socialdesk.ai/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Social Growth Engineers",
+    "detail_url": "https://mcpservers.org/servers/social-growth-engineers-mcp",
+    "config": {
+      "mcpServers": {
+        "socialgrowthengineers": {
+          "type": "http",
+          "url": "https://www.socialgrowthengineers.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "SocialPost.ai",
+    "detail_url": "https://mcpservers.org/servers/socialpostai-mcp",
+    "config": {
+      "mcpServers": {
+        "SocialPost.ai": {
+          "url": "https://app.socialpost.ai/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Socialprofiler",
+    "detail_url": "https://mcpservers.org/servers/socialprofiler-mcp",
+    "config": {
+      "mcpServers": {
+        "Socialprofiler": {
+          "url": "https://mcp.socialprofiler.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Solve Intelligence",
+    "detail_url": "https://mcpservers.org/servers/solve-intelligence-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "SonarQube",
+    "detail_url": "https://mcpservers.org/servers/SonarSource/sonarqube-mcp-server",
+    "config": {
+      "mcpServers": {
+        "sonarqube": {
+          "command": "docker",
+          "args": [
+            "run",
+            "--init",
+            "--pull=always",
+            "-i",
+            "--rm",
+            "-e",
+            "SONARQUBE_TOKEN",
+            "-e",
+            "SONARQUBE_ORG",
+            "sonarsource/sonarqube-mcp"
+          ],
+          "env": {
+            "SONARQUBE_TOKEN": "<YOUR_TOKEN>",
+            "SONARQUBE_ORG": "<YOUR_ORG>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Sophtron",
+    "detail_url": "https://mcpservers.org/servers/mcp-sophtron-com-mcp",
+    "config": {
+      "mcpServers": {
+        "Sophtron": {
+          "url": "https://mcp.sophtron.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "soundside.ai",
+    "detail_url": "https://mcpservers.org/servers/soundside-design/soundside-docs",
+    "config": {
+      "mcpServers": {
+        "soundside.ai": {
+          "url": "https://mcp.soundside.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Soundza",
+    "detail_url": "https://mcpservers.org/servers/soundza-mcp",
+    "config": {
+      "mcpServers": {
+        "Soundza": {
+          "url": "https://mcp.soundza.com/mcp/oauth"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "SparkRay MCP",
+    "detail_url": "https://mcpservers.org/servers/sparkray-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "SpeedOf.Me Speed Test MCP",
+    "detail_url": "https://mcpservers.org/servers/speedofme-speed-test-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No documentation available; no mcpServers JSON or documented remote URL."
+  },
+  {
+    "name": "S&P Global",
+    "detail_url": "https://mcpservers.org/servers/sp-global-mcp",
+    "config": {
+      "mcpServers": {
+        "S&P Global": {
+          "url": "https://kfinance.kensho.com/integrations/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "SpicyAPI MCP Server",
+    "detail_url": "https://mcpservers.org/servers/spicyapi-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Spiral MCP",
+    "detail_url": "https://mcpservers.org/servers/www-spiral-ad-mcp",
+    "config": {
+      "mcpServers": {
+        "Spiral MCP": {
+          "url": "https://public-api.spiral.ad/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Splice",
+    "detail_url": "https://mcpservers.org/servers/splice-mcp",
+    "config": {
+      "mcpServers": {
+        "Splice": {
+          "url": "https://mcp.splice.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Spotify",
+    "detail_url": "https://mcpservers.org/servers/spotify-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Spottable",
+    "detail_url": "https://mcpservers.org/servers/spottableapp-com-mcp",
+    "config": {
+      "mcpServers": {
+        "Spottable": {
+          "url": "https://api.spottableapp.com/v1/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Spreo MCP",
+    "detail_url": "https://mcpservers.org/servers/spreo-io-product-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Springbrand.ai",
+    "detail_url": "https://mcpservers.org/servers/springbrandai-mcp",
+    "config": {
+      "mcpServers": {
+        "Springbrand.ai": {
+          "url": "https://connector.springbrand.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Sprouts Data Intelligence",
+    "detail_url": "https://mcpservers.org/servers/sprouts-mcp",
+    "config": {
+      "mcpServers": {
+        "Sprouts Data Intelligence": {
+          "url": "https://sprouts-mcp-server.kartikay-dhar.workers.dev"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Square",
+    "detail_url": "https://mcpservers.org/servers/square/square-mcp-server",
+    "config": {
+      "mcpServers": {
+        "mcp_square_api": {
+          "command": "npx",
+          "args": [
+            "mcp-remote",
+            "https://mcp.squareup.com/mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  }
+]

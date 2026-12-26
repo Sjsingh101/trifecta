@@ -1,0 +1,383 @@
+[
+  {
+    "name": "Autodesk Product Help",
+    "detail_url": "https://mcpservers.org/servers/autodesk-product-help-mcp",
+    "config": {
+      "mcpServers": {
+        "autodesk-product-help": {
+          "url": "https://developer.api.autodesk.com/knowledge/public/v1/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted remote URL from npx add-mcp."
+  },
+  {
+    "name": "auto-geo",
+    "detail_url": "https://mcpservers.org/servers/auto-geo-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "name": "Avastudio for Agents",
+    "detail_url": "https://mcpservers.org/servers/hologramxyz/avastudio-mcp",
+    "config": {
+      "mcpServers": {
+        "avastudio": {
+          "url": "https://mcp.avastudio.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted remote MCP URL documented."
+  },
+  {
+    "name": "avr-docs-mcp",
+    "detail_url": "https://mcpservers.org/servers/avr-docs-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or hosted remote MCP URL; self-hosted stdio/HTTP only."
+  },
+  {
+    "name": "AWS Bedrock KB Retrieval",
+    "detail_url": "https://mcpservers.org/servers/awslabs/bedrock-kb-retrieval-mcp-server",
+    "config": {
+      "mcpServers": {
+        "awslabs.bedrock-kb-retrieval-mcp-server": {
+          "command": "uvx",
+          "args": [
+            "awslabs.bedrock-kb-retrieval-mcp-server@latest"
+          ],
+          "env": {
+            "AWS_PROFILE": "your-profile-name",
+            "AWS_REGION": "us-east-1",
+            "FASTMCP_LOG_LEVEL": "ERROR",
+            "KB_INCLUSION_TAG_KEY": "optional-tag-key-to-filter-kbs",
+            "BEDROCK_KB_RERANKING_ENABLED": "false"
+          },
+          "disabled": false,
+          "autoApprove": []
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "AWS CDK",
+    "detail_url": "https://mcpservers.org/servers/awslabs/cdk-mcp-server",
+    "config": null,
+    "method": "none",
+    "note": "No documentation available on detail page."
+  },
+  {
+    "name": "AWS CloudTrail",
+    "detail_url": "https://mcpservers.org/servers/cloudtrail-mcp-server",
+    "config": {
+      "mcpServers": {
+        "awslabs.cloudtrail-mcp-server": {
+          "autoApprove": [],
+          "disabled": false,
+          "command": "uvx",
+          "args": [
+            "awslabs.cloudtrail-mcp-server@latest"
+          ],
+          "env": {
+            "AWS_PROFILE": "[The AWS Profile Name to use for AWS access]",
+            "FASTMCP_LOG_LEVEL": "ERROR"
+          },
+          "transportType": "stdio"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "AWS Core",
+    "detail_url": "https://mcpservers.org/servers/awslabs/core-mcp-server",
+    "config": null,
+    "method": "none",
+    "note": "No documentation available on detail page."
+  },
+  {
+    "name": "AWS Cost Analysis",
+    "detail_url": "https://mcpservers.org/servers/awslabs/cost-analysis-mcp-server",
+    "config": null,
+    "method": "none",
+    "note": "No documentation available on detail page."
+  },
+  {
+    "name": "AWS Documentation",
+    "detail_url": "https://mcpservers.org/servers/awslabs/aws-documentation-mcp-server",
+    "config": {
+      "mcpServers": {
+        "awslabs.aws-documentation-mcp-server": {
+          "command": "uvx",
+          "args": [
+            "awslabs.aws-documentation-mcp-server@latest"
+          ],
+          "env": {
+            "FASTMCP_LOG_LEVEL": "ERROR",
+            "AWS_DOCUMENTATION_PARTITION": "aws",
+            "MCP_USER_AGENT": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          },
+          "disabled": false,
+          "autoApprove": []
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "AWS DynamoDB",
+    "detail_url": "https://mcpservers.org/servers/dynamodb-mcp-server",
+    "config": {
+      "mcpServers": {
+        "awslabs-dynamodb-mcp-server": {
+          "command": "uvx",
+          "args": [
+            "awslabs.dynamodb-mcp-server@latest"
+          ],
+          "env": {
+            "FASTMCP_LOG_LEVEL": "ERROR"
+          },
+          "disabled": false,
+          "autoApprove": []
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "AWS Marketplace",
+    "detail_url": "https://mcpservers.org/servers/aws-marketplace-mcp",
+    "config": {
+      "mcpServers": {
+        "aws-marketplace": {
+          "url": "https://marketplace-mcp.us-east-1.api.aws/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted remote URL from npx add-mcp."
+  },
+  {
+    "name": "AWS Nova Canvas",
+    "detail_url": "https://mcpservers.org/servers/awslabs/nova-canvas-mcp-server",
+    "config": null,
+    "method": "none",
+    "note": "No documentation available on detail page."
+  },
+  {
+    "name": "Axiom",
+    "detail_url": "https://mcpservers.org/servers/axiomhq/mcp-server-axiom",
+    "config": {
+      "mcpServers": {
+        "axiom": {
+          "command": "/path/to/your/axiom-mcp-binary",
+          "args": [
+            "--config",
+            "/path/to/your/config.txt"
+          ],
+          "env": {
+            "AXIOM_TOKEN": "xaat-your-api-token",
+            "AXIOM_URL": "https://api.axiom.co"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON; inline // comment in original env omitted for valid JSON."
+  },
+  {
+    "name": "Azquo",
+    "detail_url": "https://mcpservers.org/servers/azquo-mcp",
+    "config": {
+      "mcpServers": {
+        "azquo": {
+          "url": "https://data.azquo.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted remote MCP URL documented."
+  },
+  {
+    "name": "Azure MCP Server",
+    "detail_url": "https://mcpservers.org/servers/azure-mcp-server",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "name": "B2Proxy",
+    "detail_url": "https://mcpservers.org/servers/b2proxy-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "name": "BabyNews (베이비뉴스)",
+    "detail_url": "https://mcpservers.org/servers/babynews-mcp",
+    "config": {
+      "mcpServers": {
+        "babynews": {
+          "url": "https://mcp.ibabynews.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; remote URL on detail page (listing text differed)."
+  },
+  {
+    "name": "Backlane",
+    "detail_url": "https://mcpservers.org/servers/getbacklane-com-en",
+    "config": {
+      "mcpServers": {
+        "backlane": {
+          "url": "https://app.getbacklane.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Cursor)."
+  },
+  {
+    "name": "BACKLNK",
+    "detail_url": "https://mcpservers.org/servers/backlnk-mcp",
+    "config": {
+      "mcpServers": {
+        "backlnk": {
+          "url": "https://backlnk.com/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; remote URL from claude mcp add --transport http, Authorization header required."
+  },
+  {
+    "name": "Ball Ranks Fantasy Sports",
+    "detail_url": "https://mcpservers.org/servers/ballranks-com",
+    "config": {
+      "mcpServers": {
+        "ball-ranks": {
+          "url": "https://ballranks.com/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; MCP endpoint documented."
+  },
+  {
+    "name": "Banking Assistant (Metabind demo)",
+    "detail_url": "https://mcpservers.org/servers/banking-assistant-metabind-demo-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "name": "BankingMCP",
+    "detail_url": "https://mcpservers.org/servers/bankingmcp",
+    "config": {
+      "mcpServers": {
+        "bankingmcp": {
+          "url": "https://banking-mcp.com/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; remote MCP address documented."
+  },
+  {
+    "name": "Bankless Onchain",
+    "detail_url": "https://mcpservers.org/servers/bankless/onchain-mcp",
+    "config": {
+      "mcpServers": {
+        "bankless": {
+          "command": "npx",
+          "args": [
+            "@bankless/onchain-mcp"
+          ],
+          "env": {
+            "BANKLESS_API_TOKEN": "your_api_token_here"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Base44",
+    "detail_url": "https://mcpservers.org/servers/base44-mcp",
+    "config": {
+      "mcpServers": {
+        "base44": {
+          "url": "https://app.base44.com/mcp/"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted remote URL from npx add-mcp, OAuth."
+  },
+  {
+    "name": "Based Loans",
+    "detail_url": "https://mcpservers.org/servers/0xvarius/basedloans-agents",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or hosted remote MCP URL; npx stdio only on detail page."
+  },
+  {
+    "name": "Baserow",
+    "detail_url": "https://mcpservers.org/servers/baserow/baserow-mcp",
+    "config": {
+      "mcpServers": {
+        "baserow": {
+          "url": "https://api.baserow.io/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Cursor)."
+  },
+  {
+    "name": "Bastion: External Attack Surface Monitoring",
+    "detail_url": "https://mcpservers.org/servers/bastion-external-attack-surface-monitoring-mcp",
+    "config": {
+      "mcpServers": {
+        "afs": {
+          "url": "https://mcp.attacksurfacescan.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "BatchData MCP (Real Estate & Contact Data)",
+    "detail_url": "https://mcpservers.org/servers/batchdata-io",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "name": "BatchData MCP (Real Estate & Contact Data)",
+    "detail_url": "https://mcpservers.org/servers/batchdataco/batchdata-mcp-server",
+    "config": {
+      "mcpServers": {
+        "batchdata": {
+          "url": "https://mcp.batchdata.com"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Cursor)."
+  }
+]

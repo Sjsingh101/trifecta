@@ -1,0 +1,419 @@
+[
+  {
+    "name": "AgentPixel",
+    "detail_url": "https://mcpservers.org/servers/agentpixel",
+    "config": {
+      "mcpServers": {
+        "AgentPixel": {
+          "url": "https://agentpixel.io/mcp",
+          "headers": {
+            "Authorization": "Bearer ${env:AGENTPIXEL_API_KEY}",
+            "X-AgentPixel-Source": "cursor"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON (Cursor manual setup)."
+  },
+  {
+    "name": "AgentQL",
+    "detail_url": "https://mcpservers.org/servers/tinyfish-io/agentql-mcp",
+    "config": {
+      "mcpServers": {
+        "agentql": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "agentql-mcp"
+          ],
+          "env": {
+            "AGENTQL_API_KEY": "YOUR_API_KEY"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON (Claude Desktop)."
+  },
+  {
+    "name": "AgentRPC",
+    "detail_url": "https://mcpservers.org/servers/agentrpc/agentrpc",
+    "config": {
+      "mcpServers": {
+        "agentrpc": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "agentrpc",
+            "mcp"
+          ],
+          "env": {
+            "AGENTRPC_API_SECRET": "<YOUR_API_SECRET>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON (Claude Desktop)."
+  },
+  {
+    "name": "Agenty",
+    "detail_url": "https://mcpservers.org/servers/agenty-mcp",
+    "config": {
+      "mcpServers": {
+        "agenty": {
+          "url": "https://api.agenty.ai/mcp",
+          "headers": {
+            "Authorization": "Bearer YOUR_API_KEY"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON; page says replace YOUR_API_KEY."
+  },
+  {
+    "name": "AgileHero",
+    "detail_url": "https://mcpservers.org/servers/agilehero-io-docs-mcp",
+    "config": {
+      "mcpServers": {
+        "agilehero": {
+          "type": "http",
+          "url": "https://mcp.agilehero.io/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON (GitHub Copilot CLI); OAuth sign-in."
+  },
+  {
+    "name": "AGS Extend SDK MCP Server",
+    "detail_url": "https://mcpservers.org/servers/accelbyte/ags-extend-sdk-mcp-server",
+    "config": {
+      "mcpServers": {
+        "extend-sdk": {
+          "type": "http",
+          "url": "<URL>"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON (Cursor); <URL> is https://<mcp-server-host>/extend-mcp/{language}."
+  },
+  {
+    "name": "AhaSend Email API & SMTP relay",
+    "detail_url": "https://mcpservers.org/servers/ahasend/ahasend-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL; Go module to embed, local dev binary via claude mcp add only."
+  },
+  {
+    "name": "Ahrefs MCP",
+    "detail_url": "https://mcpservers.org/servers/ahrefs-mcp-server",
+    "config": {
+      "mcpServers": {
+        "Ahrefs MCP": {
+          "url": "https://api.ahrefs.com/mcp/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; documented Streamable HTTP connection URL, OAuth."
+  },
+  {
+    "name": "AI Agents Marketplace",
+    "detail_url": "https://mcpservers.org/servers/ai-agents-marketplace-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on page; directory description only."
+  },
+  {
+    "name": "AI Diagram Maker MCP",
+    "detail_url": "https://mcpservers.org/servers/erajasekar/ai-diagram-maker-mcp",
+    "config": {
+      "mcpServers": {
+        "ai-diagram-maker": {
+          "url": "https://mcp.aidiagrammaker.com/mcp",
+          "headers": {
+            "X-ADM-API-Key": "YOUR_API_KEY"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON (remote server example)."
+  },
+  {
+    "name": "AI Directories",
+    "detail_url": "https://mcpservers.org/servers/ai-directories-mcp",
+    "config": {
+      "mcpServers": {
+        "aidirectories": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "mcp-remote",
+            "https://www.aidirectori.es/api/mcp",
+            "--header",
+            "Authorization:Bearer aid_..."
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON (Cursor); aid_ key placeholder as rendered on page."
+  },
+  {
+    "name": "Aiera",
+    "detail_url": "https://mcpservers.org/servers/aiera-mcp",
+    "config": {
+      "mcpServers": {
+        "Aiera": {
+          "url": "https://mcp-pub.aiera.com/"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted MCP URL via npx add-mcp."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "memory": {
+          "args": [
+            "--db",
+            "~/.claude/ai-memory.db",
+            "mcp",
+            "--tier",
+            "semantic"
+          ],
+          "command": "ai-memory"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/alphaonedev/ai-memory-mcp",
+    "method": "json",
+    "name": "ai-memory",
+    "note": "First mcpServers JSON."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "ainews-radar": {
+          "type": "http",
+          "url": "https://ainews.today/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/ai-news-today-mcp-ai-release-radar",
+    "method": "json",
+    "name": "AI News Today MCP: AI Release Radar",
+    "note": "First mcpServers JSON (config file)."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "AirOps": {
+          "url": "https://app.airops.com/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/airops-mcp",
+    "method": "remote-url",
+    "name": "AirOps",
+    "note": "No mcpServers JSON; hosted remote URL documented."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Airtable": {
+          "url": "https://mcp.airtable.com/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/airtable-mcp-server",
+    "method": "remote-url",
+    "name": "Airtable",
+    "note": "No mcpServers JSON; documented remote MCP URL."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "airtreks": {
+          "url": "https://mcp.airtreks.com/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/sekeener/airtreks-mcp",
+    "method": "json",
+    "name": "AirTreks MCP",
+    "note": "First mcpServers JSON (Cursor)."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Airwallex": {
+          "url": "https://mcp-demo.airwallex.com/developer"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/airwallex-mcp",
+    "method": "remote-url",
+    "name": "Airwallex",
+    "note": "No mcpServers JSON; hosted remote URL from npx add-mcp."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "AIsa": {
+          "url": "https://mcp.aisa.one/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/aisa-mcp",
+    "method": "remote-url",
+    "name": "AIsa",
+    "note": "No mcpServers JSON; hosted remote URL from npx add-mcp."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "AI Search Readiness Check": {
+          "url": "https://connector.primal.co.th/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/ai-search-readiness-check-mcp",
+    "method": "remote-url",
+    "name": "AI Search Readiness Check",
+    "note": "No mcpServers JSON; documented connector address."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/aisecuritywarden-mcp",
+    "method": "none",
+    "name": "aiSecurityWarden",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/aithon-mcp",
+    "method": "none",
+    "name": "Aithon — AI Agent Marketplace",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "aiven-mcp": {
+          "url": "https://mcp.aiven.live/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/Aiven-Open/mcp-aiven",
+    "method": "json",
+    "name": "Aiven-Open/mcp-aiven",
+    "note": "First mcpServers JSON (Cursor)."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "aituber": {
+          "url": "https://mcp.aituber.app"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/ai-video-mcp-by-aituber",
+    "method": "json",
+    "name": "AI Video MCP by AITuber",
+    "note": "First mcpServers JSON (Cursor)."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Aiwyn Tax": {
+          "url": "https://mcp.columnapi.com/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/aiwyn-tax-mcp",
+    "method": "remote-url",
+    "name": "Aiwyn Tax",
+    "note": "No mcpServers JSON; hosted remote URL from npx add-mcp."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "alapi": {
+          "env": {
+            "ALAPI_TOKEN": "在 ALAPI 平台申请创建的 token"
+          },
+          "path": "/path/to/mcp-alapi-cn"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/ALAPI-SDK/mcp-alapi-cn",
+    "method": "json",
+    "name": "ALAPI",
+    "note": "First mcpServers JSON."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "yunxiao": {
+          "args": [
+            "-y",
+            "alibabacloud-devops-mcp-server"
+          ],
+          "command": "npx",
+          "env": {
+            "YUNXIAO_ACCESS_TOKEN": "<YOUR_TOKEN>",
+            "YUNXIAO_API_BASE_URL": "https://your-org.devops.aliyuncs.com"
+          }
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/aliyun/alibabacloud-devops-mcp-server",
+    "method": "json",
+    "name": "AlibabaCloud DevOps MCP",
+    "note": "First mcpServers JSON (Region Edition)."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/aliceappai/mcp-server-alice",
+    "method": "none",
+    "name": "Alice MCP Server",
+    "note": "No mcpServers JSON or fixed remote MCP URL on detail page (per-user generated connection URL)."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "allswap": {
+          "args": [
+            "-y",
+            "@allswapio/mcp-server"
+          ],
+          "command": "npx"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/allswap-io-docs-mcp",
+    "method": "json",
+    "name": "AllSwap MCP Server",
+    "note": "First mcpServers JSON."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "AllTrails": {
+          "url": "https://www.alltrails.com/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/alltrails-mcp",
+    "method": "remote-url",
+    "name": "AllTrails",
+    "note": "No mcpServers JSON; hosted remote URL from npx add-mcp."
+  }
+]

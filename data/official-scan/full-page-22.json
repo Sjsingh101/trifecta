@@ -1,0 +1,390 @@
+[
+  {
+    "name": "Lacuna Research",
+    "detail_url": "https://mcpservers.org/servers/tiptreesystems/lacuna-research-mcp",
+    "config": {
+      "mcpServers": {
+        "lacuna-research": {
+          "url": "https://lacuna.tiptreesystems.com/api/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Langfuse Prompt Management",
+    "detail_url": "https://mcpservers.org/servers/langfuse/mcp-server-langfuse",
+    "config": {
+      "mcpServers": {
+        "langfuse": {
+          "command": "node",
+          "args": [
+            "<absolute-path>/build/index.js"
+          ],
+          "env": {
+            "LANGFUSE_PUBLIC_KEY": "your-public-key",
+            "LANGFUSE_SECRET_KEY": "your-secret-key",
+            "LANGFUSE_BASEURL": "https://cloud.langfuse.com"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Laravel Boost",
+    "detail_url": "https://mcpservers.org/servers/boost",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Last9",
+    "detail_url": "https://mcpservers.org/servers/last9/last9-mcp-server",
+    "config": {
+      "mcpServers": {
+        "last9": {
+          "type": "http",
+          "url": "https://app.last9.io/api/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "lastminute.com",
+    "detail_url": "https://mcpservers.org/servers/lastminute-mcp",
+    "config": {
+      "mcpServers": {
+        "lastminute.com": {
+          "url": "https://mcp.lastminute.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Launchdog.dev",
+    "detail_url": "https://mcpservers.org/servers/launchdogdev-mcp",
+    "config": {
+      "mcpServers": {
+        "Launchdog.dev": {
+          "url": "https://launchdog.dev/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Lawve AI",
+    "detail_url": "https://mcpservers.org/servers/lawve-ai-mcp",
+    "config": {
+      "mcpServers": {
+        "Lawve AI": {
+          "url": "https://mcp.lawve.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "LeadFuze MCP Server",
+    "detail_url": "https://mcpservers.org/servers/leadfuze/mcp-server",
+    "config": {
+      "mcpServers": {
+        "leadfuze": {
+          "url": "https://mcp.leadfuze.com/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Leapd.ai",
+    "detail_url": "https://mcpservers.org/servers/leapdai-mcp",
+    "config": {
+      "mcpServers": {
+        "leapd": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "github:leapd-ai/leapd-mcp"
+          ],
+          "env": {
+            "LEAPD_API_KEY": "${LEAPD_API_KEY}"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Learning Commons Knowledge Graph",
+    "detail_url": "https://mcpservers.org/servers/learning-commons-knowledge-graph-mcp",
+    "config": {
+      "mcpServers": {
+        "Learning Commons Knowledge Graph": {
+          "url": "https://kg.mcp.learningcommons.org/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Legal Data Hunter",
+    "detail_url": "https://mcpservers.org/servers/legal-data-hunter-mcp",
+    "config": {
+      "mcpServers": {
+        "Legal Data Hunter": {
+          "url": "https://legaldatahunter.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "LegalZoom",
+    "detail_url": "https://mcpservers.org/servers/legalzoom-mcp",
+    "config": {
+      "mcpServers": {
+        "LegalZoom": {
+          "url": "https://www.legalzoom.com/mcp/claude/v1"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Lena",
+    "detail_url": "https://mcpservers.org/servers/lena-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "LexTandem",
+    "detail_url": "https://mcpservers.org/servers/lextandem-com-connecteur",
+    "config": {
+      "mcpServers": {
+        "LexTandem": {
+          "url": "https://mcp.lextandem.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "libtmux-mcp server",
+    "detail_url": "https://mcpservers.org/servers/libtmux-mcp-server",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Lightning Faucet MCP",
+    "detail_url": "https://mcpservers.org/servers/lightningfaucet/mcp-server",
+    "config": {
+      "mcpServers": {
+        "lightning-wallet": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "lightning-wallet-mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Lightrun",
+    "detail_url": "https://mcpservers.org/servers/lightrun-platform/lightrun-mcp-server",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Lightsprint",
+    "detail_url": "https://mcpservers.org/servers/lightsprint-mcp",
+    "config": {
+      "mcpServers": {
+        "lightsprint": {
+          "type": "http",
+          "url": "https://app.lightsprint.ai/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "LILT",
+    "detail_url": "https://mcpservers.org/servers/lilt-mcp",
+    "config": {
+      "mcpServers": {
+        "LILT": {
+          "url": "https://mcp.lilt.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Linear",
+    "detail_url": "https://mcpservers.org/servers/linear-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "LINE Official Account",
+    "detail_url": "https://mcpservers.org/servers/line/line-bot-mcp-server",
+    "config": {
+      "mcpServers": {
+        "line-bot": {
+          "command": "npx",
+          "args": [
+            "@line/line-bot-mcp-server"
+          ],
+          "env": {
+            "NPM_CONFIG_IGNORE_SCRIPTS": "true",
+            "CHANNEL_ACCESS_TOKEN": "FILL_HERE",
+            "DESTINATION_USER_ID": "FILL_HERE"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Lingo.dev",
+    "detail_url": "https://mcpservers.org/servers/lingodotdev/lingo.dev",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "LinkedIn Ads MCP by AdPlug",
+    "detail_url": "https://mcpservers.org/servers/linkedin-ads-mcp-by-adplug",
+    "config": {
+      "mcpServers": {
+        "LinkedIn Ads MCP by AdPlug": {
+          "url": "https://api.adplug.app/mcp/linkedin-ads"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "LinkedIn Ads MCP - DemandSense Intelligence Hub",
+    "detail_url": "https://mcpservers.org/servers/linkedin-ads-mcp-demandsense-intelligence-hub",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "LinkedIn Ads MCP Server by AdKit",
+    "detail_url": "https://mcpservers.org/servers/linkedin-ads-mcp-server-by-adkit",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "LinkedIn Data MCP",
+    "detail_url": "https://mcpservers.org/servers/envoapi-official/linkedin-data-mcp",
+    "config": {
+      "mcpServers": {
+        "envoapi": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "mcp-remote",
+            "https://api.envoapi.com/mcp",
+            "--header",
+            "Authorization:${ENVO_AUTH_HEADER}"
+          ],
+          "env": {
+            "ENVO_AUTH_HEADER": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "LinkedIn MCP",
+    "detail_url": "https://mcpservers.org/servers/coolsapiens/linkedin-mcp",
+    "config": {
+      "mcpServers": {
+        "talktohumans": {
+          "url": "https://api.talktohumans.app/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Linkly Link Shortener",
+    "detail_url": "https://mcpservers.org/servers/linkly-link-shortener-mcp",
+    "config": {
+      "mcpServers": {
+        "Linkly Link Shortener": {
+          "url": "https://mcp.linklyhq.com"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Linkly Pages",
+    "detail_url": "https://mcpservers.org/servers/pages-linkly-ai",
+    "config": {
+      "mcpServers": {
+        "Linkly Pages": {
+          "url": "https://mcp.pages.linkly.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "LiveReacting",
+    "detail_url": "https://mcpservers.org/servers/livereacting-mcp",
+    "config": {
+      "mcpServers": {
+        "livereacting": {
+          "type": "http",
+          "url": "https://mcp.livereacting.com/mcp",
+          "headers": {
+            "Authorization": "Bearer ${LIVEREACTING_API_KEY}"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  }
+]

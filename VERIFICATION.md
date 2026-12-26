@@ -94,7 +94,7 @@ Added `action.yml` (composite), `app/cli.py`, `.github/workflows/ci.yml`, `.gith
 | Auto-discovery | Finds `.cursor/mcp.json` in a temp workspace (test) |
 | Annotations | `::error file=...,line=...` emitted; line is best-effort evidence match |
 
-Limitations: the action has not run on GitHub itself yet; that happens after publish (dogfood workflow uses `uses: ./` on the safe sample and asserts typical/lethal samples fail). The README example now points to `sjsingh101/trifecta@v1.0.0`. Annotation line numbers are best-effort (evidence token match), not parser-exact. Test-count claims in LINKEDIN.md updated 12/12 to 21/21.
+Limitations: the action has not run on GitHub itself yet; that happens after publish (dogfood workflow uses `uses: ./` on the safe sample and asserts typical/lethal samples fail). `sjsingh101/trifecta@v1` in the README is a placeholder until the repo and a `v1` tag exist. Annotation line numbers are best-effort (evidence token match), not parser-exact. Test-count claims in LINKEDIN.md updated 12/12 to 21/21.
 
 ## Pages site + issue scan verification (2026-12-26 IST)
 
@@ -122,15 +122,17 @@ Security decisions:
 
 Limitations: Pages deploy and issue-scan workflow have not run on GitHub yet; that happens after publish (repo creation, Pages source setting, `v1` tag for the Action). JS parity covers score/grade/ legs/findings; evidence strings may differ in JSON spacing from Python. The browser report has no SHA fingerprint (Python-only). Issue-scan abuse control relies on GitHub rate limits plus the caps above; a determined spammer can still open many issues, each costing one short workflow run.
 
-## Official servers sample verification (2026-12-26 IST)
+## Official servers scan verification (2026-12-26 IST)
 
-Source: https://mcpservers.org/official, 1,359 listed. Robots.txt allows `/` (disallows `/admin`, `/api/`). Direct scripted fetch was Cloudflare-challenged (403); extraction used browser page reads. Sampled listing pages 1, 8, 15, 22, 29, 36, 43 (210 listings). Detail pages attempted: 44; 43 returned in full and one (Field Ascend) was truncated partway. Nine complete detail pages had no extractable config. The remaining 166 sampled listings were never fetched after the site rate-limited the crawl (HTTP 429). Configs extracted and scanned: 34 (17 documented `mcpServers` JSON, 17 documented remote URL). Do not claim all 1,359 were scanned.
+Source: https://mcpservers.org/official. The directory listed 1,359 official servers when the scan started and 1,364 when it finished; it grew during the scan. All 46 listing pages were covered and all 1,364 detail pages were extracted, sequentially, with backoff on HTTP 429 responses. Extraction data: `data/official-scan/full-page-01.json` to `full-page-46.json` (45 pages of 30 listings plus a final page of 14 = 1,364 entries, 1,364 unique detail URLs). Final state recorded in `data/official-scan/progress.json`.
 
-Results (`python3 scripts/scan_official.py`, data in `data/official-scan/`, output `data/official_leaderboard.json`): average 80.0/100, median 77, grades 6 A / 1 B / 27 C, trifecta complete 1/34, two legs 28/34, no visible auth in config text 26/34, unpinned 3/34.
+Configs scanned: 1,009 of 1,364 listings — 511 from the first documented `mcpServers` JSON block, 493 from a documented remote URL where no such JSON block was present, 5 from another documented config. 355 listings had no extractable config on their detail page and were not config-scanned. Claim wording: all 1,364 listings checked, 1,009 documented configs scanned. Not "1,364 configs scanned".
 
-Caveats: biased partial sample (first entries per sampled page); remote OAuth auth is invisible in config text, so no-auth means not visible, not absent; keyword leg detection.
+Results (`python3 scripts/scan_official.py`, output `data/official_leaderboard.json`): average 80.4/100, median 77, grades 218 A / 56 B / 714 C / 19 D / 2 F, trifecta complete 38/1,009 (3.8%), two legs 734/1,009 (72.7%), no visible auth in config text 689/1,009 configs (68.3%; 697 no-auth findings because some documented configs contain several servers), unpinned 180/1,009 (17.8%). 37 configs scored 100/A, including 1Password MCP. Worst: Cloudinary 2/F (documented multi-server config; the no-auth finding repeats across its servers and stacks), then TechFabric 47/F.
 
-Bug found and fixed in this pass: scanner did not recognise `serverUrl`/`httpUrl` config keys, so a remote config using `serverUrl` scored 100/A with no findings. Fixed in `app/scanner.py` and `docs/scanner.js`, regression test added, 35/35 tests pass including JS parity. Manual sample check: extracted configs inspected against detail-page notes; placeholders only, no real secrets in `data/official-scan/`.
+Caveats: config text only — remote OAuth auth is invisible in config text, so no-auth means not visible, not absent; this caveat must travel with the 68.3% number everywhere it is posted. Keyword-based leg detection can misfire on names. Multi-server documented configs are scored as one session.
+
+Bug found and fixed during this scan: the scanner did not recognise `serverUrl`/`httpUrl` config keys, so a remote config using `serverUrl` scored 100/A with no findings. Fixed in `app/scanner.py` and `docs/scanner.js`, regression test added. Manual check: extracted configs inspected against detail-page notes; placeholders only, no real secrets in `data/official-scan/`.
 
 ## Runner detection fix (2026-12-26 IST)
 

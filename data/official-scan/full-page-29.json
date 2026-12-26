@@ -1,0 +1,376 @@
+[
+  {
+    "name": "Outstand MCP",
+    "detail_url": "https://mcpservers.org/servers/outstand-mcp",
+    "config": {
+      "mcpServers": {
+        "outstand": {
+          "command": "npx",
+          "args": [
+            "mcp-remote",
+            "https://mcp.outstand.so/mcp",
+            "--header",
+            "Authorization: Bearer <redacted>"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Overture",
+    "detail_url": "https://mcpservers.org/servers/sixhq/overture",
+    "config": {
+      "mcpServers": {
+        "overture": {
+          "command": "npx",
+          "args": [
+            "overture-mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Owkin",
+    "detail_url": "https://mcpservers.org/servers/owkin-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Oxylabs",
+    "detail_url": "https://mcpservers.org/servers/oxylabs/oxylabs-mcp",
+    "config": {
+      "mcpServers": {
+        "oxylabs": {
+          "url": "https://mcp.oxylabs.io/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Ozri Calls",
+    "detail_url": "https://mcpservers.org/servers/ozri-calls-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Packy Tracking MCP",
+    "detail_url": "https://mcpservers.org/servers/packy-tracking/packy-tracking-mcp",
+    "config": {
+      "mcpServers": {
+        "packy-tracking-mcp": {
+          "url": "https://mcp.parceltracking.app/mcp",
+          "headers": {
+            "Authorization": "Bearer <YOUR_API_KEY>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Padel Expert Lab",
+    "detail_url": "https://mcpservers.org/servers/padel-expert-lab-mcp",
+    "config": {
+      "mcpServers": {
+        "Padel Expert Lab": {
+          "url": "https://padelexpertlab.com/api/mcp/"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Paged Website Upload",
+    "detail_url": "https://mcpservers.org/servers/paged-website-upload-mcp",
+    "config": {
+      "mcpServers": {
+        "Paged Website Upload": {
+          "url": "https://paged.net/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "PageProofer",
+    "detail_url": "https://mcpservers.org/servers/pageproofer-mcp",
+    "config": {
+      "mcpServers": {
+        "PageProofer": {
+          "url": "https://app.pageproofer.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "PagerDuty",
+    "detail_url": "https://mcpservers.org/servers/pagerduty-mcp",
+    "config": {
+      "mcpServers": {
+        "PagerDuty": {
+          "url": "https://mcp.pagerduty.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Paidnice",
+    "detail_url": "https://mcpservers.org/servers/paidnice-mcp",
+    "config": {
+      "mcpServers": {
+        "Paidnice": {
+          "url": "https://mcp.paidnice.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Parallel Search",
+    "detail_url": "https://mcpservers.org/servers/parallel-mcp",
+    "config": {
+      "mcpServers": {
+        "Parallel Search": {
+          "url": "https://search.parallel.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Parallel Task MCP",
+    "detail_url": "https://mcpservers.org/servers/docs-parallel-ai-integrations-mcp-installation",
+    "config": {
+      "mcpServers": {
+        "parallel-task": {
+          "url": "https://task-mcp.parallel.ai/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Patent Connector",
+    "detail_url": "https://mcpservers.org/servers/patent-connector-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "PatentRef",
+    "detail_url": "https://mcpservers.org/servers/patentref-mcp",
+    "config": {
+      "mcpServers": {
+        "patentref": {
+          "command": "patentref-mcp",
+          "env": {
+            "PATENTREF_API_KEY": "..."
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Patricia",
+    "detail_url": "https://mcpservers.org/servers/patricia-app/patricia-plugin",
+    "config": {
+      "mcpServers": {
+        "Patricia": {
+          "url": "https://api.patricia.app/v1/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "PayPal",
+    "detail_url": "https://mcpservers.org/servers/paypal/agent-toolkit",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "PayRam Crypto Card Payment Gateway",
+    "detail_url": "https://mcpservers.org/servers/payram/payram-mcp",
+    "config": {
+      "mcpServers": {
+        "payram": {
+          "url": "https://mcp.payram.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "PDF Content Search MCP",
+    "detail_url": "https://mcpservers.org/servers/juergenkoller-software/pdf-content-search-mcp",
+    "config": {
+      "mcpServers": {
+        "pdf-content-search": {
+          "command": "/path/to/pdf-content-search-mcp",
+          "env": {
+            "PDF_CS_TOKEN": "your-token-here",
+            "PDF_CS_PORT": "44477"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "PDFCraft",
+    "detail_url": "https://mcpservers.org/servers/pdfcraft-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "pdf.net MCP",
+    "detail_url": "https://mcpservers.org/servers/pdfnet-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Pearch",
+    "detail_url": "https://mcpservers.org/servers/Pearch-ai/mcp_pearch",
+    "config": {
+      "mcpServers": {
+        "Pearch.ai": {
+          "url": "https://mcp.pearch.ai/mcp",
+          "headers": {
+            "Authorization": "Bearer ${env:PEARCH_API_KEY}"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Pearl",
+    "detail_url": "https://mcpservers.org/servers/pearl/pearl",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Peek.com Remote MCP Server",
+    "detail_url": "https://mcpservers.org/servers/peekcom-remote-mcp-server",
+    "config": {
+      "mcpServers": {
+        "Peek.com Remote MCP Server": {
+          "url": "https://mcp.peek.com"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "PendingDelete.net",
+    "detail_url": "https://mcpservers.org/servers/pendingdeletenet-mcp",
+    "config": {
+      "mcpServers": {
+        "pendingdelete": {
+          "url": "https://mcp.pendingdelete.net/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Pendo",
+    "detail_url": "https://mcpservers.org/servers/pendo-mcp",
+    "config": {
+      "mcpServers": {
+        "Pendo": {
+          "url": "https://app.pendo.io/mcp/v0/shttp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Perfect Wiki",
+    "detail_url": "https://mcpservers.org/servers/perfectwiki-mcp",
+    "config": {
+      "mcpServers": {
+        "perfect-wiki": {
+          "url": "https://api.perfectwiki.xyz/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Perisclaw",
+    "detail_url": "https://mcpservers.org/servers/perisclaw-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Perplexity Ask MCP Server",
+    "detail_url": "https://mcpservers.org/servers/perplexity-ask-mcp-server",
+    "config": {
+      "mcpServers": {
+        "perplexity": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@perplexity-ai/mcp-server"
+          ],
+          "env": {
+            "PERPLEXITY_API_KEY": "your_key_here"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Persuasion Taxonomy MCP",
+    "detail_url": "https://mcpservers.org/servers/persuasion-taxonomy-mcp",
+    "config": {
+      "mcpServers": {
+        "persuasion-taxonomy": {
+          "url": "https://taxonomy.coppica.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  }
+]

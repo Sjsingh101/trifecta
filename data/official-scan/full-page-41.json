@@ -1,0 +1,356 @@
+[
+  {
+    "name": "Tidio",
+    "detail_url": "https://mcpservers.org/servers/tidio-mcp",
+    "config": {
+      "mcpServers": {
+        "tidio": {
+          "command": "npx",
+          "args": [
+            "tidio-mcp-connector"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Tieline",
+    "detail_url": "https://mcpservers.org/servers/tieline-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "TikTok Ads MCP Server by AdKit",
+    "detail_url": "https://mcpservers.org/servers/tiktok-ads-mcp-server-by-adkit",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Tinybird",
+    "detail_url": "https://mcpservers.org/servers/tinybirdco/mcp-tinybird",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "tldraw",
+    "detail_url": "https://mcpservers.org/servers/tldraw-mcp",
+    "config": {
+      "mcpServers": {
+        "tldraw": {
+          "url": "https://tldraw-mcp-app.tldraw.workers.dev/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Tldv",
+    "detail_url": "https://mcpservers.org/servers/tldv/tldv-mcp-server",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Todoist MCP",
+    "detail_url": "https://mcpservers.org/servers/Doist/todoist-mcp",
+    "config": {
+      "mcpServers": {
+        "todoist": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "mcp-remote",
+            "https://ai.todoist.net/mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Tokenectomy Razor",
+    "detail_url": "https://mcpservers.org/servers/tokenectomy-labs/tokenectomy",
+    "config": {
+      "mcpServers": {
+        "tokenectomy": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "tokenectomy-razor",
+            "--mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Token Metrics",
+    "detail_url": "https://mcpservers.org/servers/token-metrics/mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "tokensave",
+    "detail_url": "https://mcpservers.org/servers/aovestdipaperino/tokensave",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Tomba MCP",
+    "detail_url": "https://mcpservers.org/servers/tomba-io/tomba-mcp-server",
+    "config": {
+      "mcpServers": {
+        "tomba": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@tomba-io/tomba-mcp-server"
+          ],
+          "env": {
+            "TOMBA_API_KEY": "your-api-key-here",
+            "TOMBA_SECRET_KEY": "your-secret-key-here"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Toolbox POD",
+    "detail_url": "https://mcpservers.org/servers/toolbox-pod-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Toolforest MCP",
+    "detail_url": "https://mcpservers.org/servers/toolforest-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "TopCounsel by The L Suite",
+    "detail_url": "https://mcpservers.org/servers/topcounsel-mcp",
+    "config": {
+      "mcpServers": {
+        "TopCounsel by The L Suite": {
+          "url": "https://api.techgc.co/api/mcp/topcounsel"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Tourelle",
+    "detail_url": "https://mcpservers.org/servers/tourelle-mcp",
+    "config": {
+      "mcpServers": {
+        "Tourelle": {
+          "url": "https://mcp.meettourelle.com"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Tovee.AI",
+    "detail_url": "https://mcpservers.org/servers/toveeai-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Trackingplan",
+    "detail_url": "https://mcpservers.org/servers/www-trackingplan-com-docs-mcp-endpoint",
+    "config": {
+      "mcpServers": {
+        "Trackingplan": {
+          "url": "https://mcp.trackingplan.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "TrackIQ MCP",
+    "detail_url": "https://mcpservers.org/servers/trackiq-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "TrackMage",
+    "detail_url": "https://mcpservers.org/servers/trackmage/trackmage-mcp-server",
+    "config": {
+      "mcpServers": {
+        "trackmage": {
+          "transport": {
+            "type": "http",
+            "host": "localhost",
+            "port": 3000
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Trade Agent",
+    "detail_url": "https://mcpservers.org/servers/Trade-Agent/trade-agent-mcp",
+    "config": {
+      "mcpServers": {
+        "Trade Agent": {
+          "url": "https://mcp.tradeit.app/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "TradeMemory Protocol",
+    "detail_url": "https://mcpservers.org/servers/mnemox-ai/tradememory-protocol",
+    "config": {
+      "mcpServers": {
+        "tradememory": {
+          "command": "uvx",
+          "args": [
+            "tradememory-protocol"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "TransClipper",
+    "detail_url": "https://mcpservers.org/servers/transclipper-mcp",
+    "config": {
+      "mcpServers": {
+        "TransClipper": {
+          "url": "https://transclipper.ai/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "treg",
+    "detail_url": "https://mcpservers.org/servers/treg-mcp",
+    "config": {
+      "mcpServers": {
+        "treg": {
+          "url": "https://treg.to/mcp/"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Trellis",
+    "detail_url": "https://mcpservers.org/servers/trellis-mcp",
+    "config": {
+      "mcpServers": {
+        "Trellis": {
+          "url": "https://mcp.trellis.law/anthropic"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Trello MCP Server",
+    "detail_url": "https://mcpservers.org/servers/atlassian/trello-mcp-server",
+    "config": {
+      "mcpServers": {
+        "Trello MCP Server": {
+          "url": "https://mcp.trello.com/v1"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Triage Index",
+    "detail_url": "https://mcpservers.org/servers/triage-index-mcp",
+    "config": {
+      "mcpServers": {
+        "triageindex-read": {
+          "url": "https://mcp.triageindex.ai/mcp",
+          "transport": "streamable-http"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Trimble SketchUp",
+    "detail_url": "https://mcpservers.org/servers/sketchup-mcp",
+    "config": {
+      "mcpServers": {
+        "Trimble SketchUp": {
+          "url": "https://api.sketchup.com/mcp/v1/sketchup/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "trip1",
+    "detail_url": "https://mcpservers.org/servers/trip1-mcp",
+    "config": {
+      "mcpServers": {
+        "trip1": {
+          "type": "http",
+          "url": "https://trip1.com/api/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Tripadvisor",
+    "detail_url": "https://mcpservers.org/servers/tripadvisor-mcp",
+    "config": {
+      "mcpServers": {
+        "Tripadvisor": {
+          "url": "https://production.ai-mcp-extensibility-prd.tamg.cloud/ogMvjY4De1G7CiHanMOAgddl/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "TripLedger",
+    "detail_url": "https://mcpservers.org/servers/tripledger-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  }
+]

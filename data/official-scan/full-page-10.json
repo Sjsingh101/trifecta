@@ -1,0 +1,370 @@
+[
+    {
+        "config": null,
+        "detail_url": "https://mcpservers.org/servers/content-camel-mcp",
+        "method": "none",
+        "name": "Content Camel",
+        "note": "No mcpServers JSON or remote MCP URL on detail page."
+    },
+    {
+        "config": {
+            "mcpServers": {
+                "Contentsquare": {
+                    "url": "https://api.contentsquare.com/mcp"
+                }
+            }
+        },
+        "detail_url": "https://mcpservers.org/servers/contentsquare-mcp",
+        "method": "remote-url",
+        "name": "Contentsquare",
+        "note": "No mcpServers JSON; hosted via npx add-mcp."
+    },
+    {
+        "config": null,
+        "detail_url": "https://mcpservers.org/servers/context4-mcp",
+        "method": "none",
+        "name": "Context4",
+        "note": "No mcpServers JSON or remote MCP URL on detail page."
+    },
+    {
+        "config": {
+            "mcpServers": {
+                "Context7 MCP": {
+                    "url": "https://mcp.context7.com/mcp"
+                }
+            }
+        },
+        "detail_url": "https://mcpservers.org/servers/context7-mcp-server",
+        "method": "remote-url",
+        "name": "Context7 MCP",
+        "note": "No mcpServers JSON; server URL documented for manual configuration."
+    },
+    {
+        "config": null,
+        "detail_url": "https://mcpservers.org/servers/contextstream-mcp",
+        "method": "none",
+        "name": "ContextStream",
+        "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+    },
+    {
+        "config": {
+            "mcpServers": {
+                "controlplane": {
+                    "type": "http",
+                    "url": "https://mcp.cpln.io/mcp"
+                }
+            }
+        },
+        "detail_url": "https://mcpservers.org/servers/controlplane-com/ai-plugin",
+        "method": "json",
+        "name": "Control Plane",
+        "note": "First mcpServers JSON verbatim (generic MCP client)."
+    },
+    {
+        "config": {
+            "mcpServers": {
+                "Convertlyft": {
+                    "url": "https://mcp.convertlyft.com/mcp"
+                }
+            }
+        },
+        "detail_url": "https://mcpservers.org/servers/convertlyft-mcp",
+        "method": "remote-url",
+        "name": "Convertlyft",
+        "note": "No mcpServers JSON; MCP server URL documented."
+    },
+    {
+        "config": null,
+        "detail_url": "https://mcpservers.org/servers/get-convex/convex-mcp-server",
+        "method": "none",
+        "name": "Convex",
+        "note": "No documentation available on detail page."
+    },
+    {
+        "config": {
+            "mcpServers": {
+                "convo": {
+                    "command": "convo-mcp",
+                    "env": {
+                        "CONVO_API_KEY": "convo_your_api_key_here"
+                    }
+                }
+            }
+        },
+        "detail_url": "https://mcpservers.org/servers/itsconvo/mcp-server",
+        "method": "json",
+        "name": "Convo",
+        "note": "First mcpServers JSON verbatim (Claude Desktop)."
+    },
+    {
+        "config": {
+            "mcpServers": {
+                "cookieyes-mcp": {
+                    "url": "https://app.cookieyes.com/mcp"
+                }
+            }
+        },
+        "detail_url": "https://mcpservers.org/servers/cookieyes-mcp",
+        "method": "json",
+        "name": "CookieYes",
+        "note": "First mcpServers JSON verbatim (Cursor)."
+    },
+    {
+        "config": {
+            "mcpServers": {
+                "coresignal": {
+                    "url": "https://mcp.coresignal.com/mcp/v2"
+                }
+            }
+        },
+        "detail_url": "https://mcpservers.org/servers/Coresignal-com/coresignal-mcp",
+        "method": "json",
+        "name": "Coresignal",
+        "note": "First mcpServers JSON verbatim (Cursor)."
+    },
+    {
+        "config": {
+            "mcpServers": {
+                "COROS": {
+                    "url": "https://mcp.coros.com/mcp"
+                }
+            }
+        },
+        "detail_url": "https://mcpservers.org/servers/coros-mcp",
+        "method": "remote-url",
+        "name": "COROS",
+        "note": "No mcpServers JSON; hosted via npx add-mcp."
+    },
+    {
+        "config": {
+            "mcpServers": {
+                "Cortellis Regulatory Intelligence": {
+                    "url": "https://api.clarivate.com/lifesciences/mcp-regulatory/mcp"
+                }
+            }
+        },
+        "detail_url": "https://mcpservers.org/servers/cortellis-regulatory-intelligence-mcp",
+        "method": "remote-url",
+        "name": "Cortellis Regulatory Intelligence",
+        "note": "No mcpServers JSON; hosted MCP URL documented."
+    },
+    {
+        "config": {
+            "mcpServers": {
+                "couchbase": {
+                    "args": [
+                        "couchbase-mcp-server",
+                        "operational"
+                    ],
+                    "command": "uvx",
+                    "env": {
+                        "CB_CONNECTION_STRING": "couchbases://connection-string",
+                        "CB_PASSWORD": "password",
+                        "CB_USERNAME": "username"
+                    }
+                }
+            }
+        },
+        "detail_url": "https://mcpservers.org/servers/Couchbase-Ecosystem/mcp-server-couchbase",
+        "method": "json",
+        "name": "Couchbase",
+        "note": "First mcpServers JSON verbatim (PyPI with uvx)."
+    },
+    {
+        "config": {
+            "mcpServers": {
+                "Coupler.io": {
+                    "url": "https://mcp.coupler.io/mcp"
+                }
+            }
+        },
+        "detail_url": "https://mcpservers.org/servers/coupler-io-mcp",
+        "method": "remote-url",
+        "name": "Coupler.io",
+        "note": "No mcpServers JSON; hosted via npx add-mcp."
+    },
+    {
+        "config": {
+            "mcpServers": {
+                "CourtListener": {
+                    "url": "https://mcp.courtlistener.com/"
+                }
+            }
+        },
+        "detail_url": "https://mcpservers.org/servers/courtlistener-mcp",
+        "method": "remote-url",
+        "name": "CourtListener",
+        "note": "No mcpServers JSON; hosted via npx add-mcp."
+    },
+    {
+        "config": {
+            "mcpServers": {
+                "Courtroom5": {
+                    "url": "https://mcp.courtroom5.com/v1"
+                }
+            }
+        },
+        "detail_url": "https://mcpservers.org/servers/courtroom5-mcp",
+        "method": "remote-url",
+        "name": "Courtroom5",
+        "note": "No mcpServers JSON; hosted via npx add-mcp."
+    },
+    {
+        "config": {
+            "mcpServers": {
+                "courtsapp": {
+                    "url": "https://api.courtsapp.com/mcp"
+                }
+            }
+        },
+        "detail_url": "https://mcpservers.org/servers/courtsapp-com",
+        "method": "json",
+        "name": "CourtsApp",
+        "note": "First mcpServers JSON verbatim (Cursor)."
+    },
+    {
+        "config": null,
+        "detail_url": "https://mcpservers.org/servers/cowboy-mcp",
+        "method": "none",
+        "name": "Cowboy MCP",
+        "note": "No mcpServers JSON or concrete remote MCP URL on detail page (self-hosted WordPress site)."
+    },
+    {
+        "config": null,
+        "detail_url": "https://mcpservers.org/servers/cpapass-uniform-cpa-exam-mcp",
+        "method": "none",
+        "name": "CPAPass Uniform CPA Exam",
+        "note": "No mcpServers JSON or remote MCP URL on detail page."
+    },
+    {
+        "config": {
+            "mcpServers": {
+                "Craft": {
+                    "url": "https://mcp.craft.do/my/mcp"
+                }
+            }
+        },
+        "detail_url": "https://mcpservers.org/servers/craft-mcp",
+        "method": "remote-url",
+        "name": "Craft",
+        "note": "No mcpServers JSON; hosted via npx add-mcp."
+    },
+    {
+        "config": {
+            "mcpServers": {
+                "Crawl4AI": {
+                    "url": "https://api.crawl4ai.com/mcp"
+                }
+            }
+        },
+        "detail_url": "https://mcpservers.org/servers/crawl4ai-mcp",
+        "method": "remote-url",
+        "name": "Crawl4AI",
+        "note": "No mcpServers JSON; hosted MCP URL documented."
+    },
+    {
+        "config": {
+            "mcpServers": {
+                "Credit Karma": {
+                    "url": "https://anthropic.mcp.creditkarma.com/mcp"
+                }
+            }
+        },
+        "detail_url": "https://mcpservers.org/servers/credit-karma-mcp",
+        "method": "remote-url",
+        "name": "Credit Karma",
+        "note": "No mcpServers JSON; hosted MCP URL documented."
+    },
+    {
+        "config": {
+            "mcpServers": {
+                "crevio": {
+                    "headers": {
+                        "Authorization": "Bearer <CREVIO_API_TOKEN>"
+                    },
+                    "url": "https://mcp.crevio.co/mcp"
+                }
+            }
+        },
+        "detail_url": "https://mcpservers.org/servers/crevio-mcp",
+        "method": "json",
+        "name": "Crevio",
+        "note": "First mcpServers JSON verbatim (Claude Desktop / Cursor)."
+    },
+    {
+        "config": {
+            "mcpServers": {
+                "CRIC\u7269\u4e1aAI": {
+                    "headers": {
+                        "Authorization": "Bearer {{\u60a8\u7684 CRIC\u7269\u4e1aAI Access Token}}"
+                    },
+                    "transportType": "sse",
+                    "url": "https://mcp.wuye.dichanai.com/sse/mcp"
+                }
+            }
+        },
+        "detail_url": "https://mcpservers.org/servers/wuye-ai/mcp-server-wuye-ai",
+        "method": "json",
+        "name": "CRIC Wuye AI",
+        "note": "First mcpServers JSON verbatim (Cline SSE)."
+    },
+    {
+        "config": {
+            "mcpServers": {
+                "Crossbeam": {
+                    "url": "https://mcp.crossbeam.com"
+                }
+            }
+        },
+        "detail_url": "https://mcpservers.org/servers/crossbeam-mcp",
+        "method": "remote-url",
+        "name": "Crossbeam",
+        "note": "No mcpServers JSON; hosted via npx add-mcp."
+    },
+    {
+        "config": {
+            "mcpServers": {
+                "Crypto.com": {
+                    "url": "https://mcp.crypto.com/market-data/mcp"
+                }
+            }
+        },
+        "detail_url": "https://mcpservers.org/servers/crypto-com-mcp",
+        "method": "remote-url",
+        "name": "Crypto.com",
+        "note": "No mcpServers JSON; remote MCP URL documented."
+    },
+    {
+        "config": {
+            "mcpServers": {
+                "cryptostruct": {
+                    "url": "https://cryptostruct.com/mcp"
+                }
+            }
+        },
+        "detail_url": "https://mcpservers.org/servers/cryptostruct/mcp-server",
+        "method": "json",
+        "name": "CryptoStruct",
+        "note": "First mcpServers JSON verbatim (Cursor / generic)."
+    },
+    {
+        "config": {
+            "mcpServers": {
+                "ctlogs": {
+                    "url": "https://mcp.ctlogs.dev/mcp"
+                }
+            }
+        },
+        "detail_url": "https://mcpservers.org/servers/ctlogsdev-certificate-transparency-search-mcp",
+        "method": "json",
+        "name": "ctlogs.dev - Certificate Transparency Search",
+        "note": "First mcpServers JSON verbatim (Cursor)."
+    },
+    {
+        "config": null,
+        "detail_url": "https://mcpservers.org/servers/trycua/cua",
+        "method": "none",
+        "name": "Cua",
+        "note": "No documentation available on detail page."
+    }
+]

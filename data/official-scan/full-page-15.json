@@ -1,0 +1,376 @@
+[
+  {
+    "name": "FetchSERP",
+    "detail_url": "https://mcpservers.org/servers/fetchSERP/fetchserp-mcp-server-node",
+    "config": null,
+    "method": "none",
+    "note": "No documentation available; no mcpServers JSON or documented remote URL."
+  },
+  {
+    "name": "Fever Event Discovery",
+    "detail_url": "https://mcpservers.org/servers/fever-event-discovery-mcp",
+    "config": {
+      "mcpServers": {
+        "Fever Event Discovery": {
+          "url": "https://data-search.apigw.feverup.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "name": "Fewsats",
+    "detail_url": "https://mcpservers.org/servers/Fewsats/fewsats-mcp",
+    "config": {
+      "mcpServers": {
+        "Fewsats Server": {
+          "command": "uvx",
+          "args": [
+            "fewsats-mcp"
+          ],
+          "env": {
+            "FEWSATS_API_KEY": "YOUR_FEWSATS_API_KEY"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Fibery",
+    "detail_url": "https://mcpservers.org/servers/Fibery-inc/fibery-mcp-server",
+    "config": {
+      "mcpServers": {
+        "fibery": {
+          "url": "https://mcp.fibery.io/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Field Ascend",
+    "detail_url": "https://mcpservers.org/servers/field-ascend-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Figma",
+    "detail_url": "https://mcpservers.org/servers/figma-mcp",
+    "config": {
+      "mcpServers": {
+        "figma": {
+          "url": "https://mcp.figma.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "FileClerk",
+    "detail_url": "https://mcpservers.org/servers/fileclerk-co-uk",
+    "config": {
+      "mcpServers": {
+        "FileClerk": {
+          "url": "https://fileclerk.co.uk/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "name": "Fileport",
+    "detail_url": "https://mcpservers.org/servers/fileport-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No documentation available; no mcpServers JSON or documented remote URL."
+  },
+  {
+    "name": "FilesOkay",
+    "detail_url": "https://mcpservers.org/servers/filesokay-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "FileToPDF",
+    "detail_url": "https://mcpservers.org/servers/filetopdf/filetopdf-mcp",
+    "config": {
+      "mcpServers": {
+        "filetopdf": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "filetopdf-mcp"
+          ],
+          "env": {
+            "FILETOPDF_API_KEY": "sk_live_YOUR_API_KEY"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Final POS – Custom POS Builder",
+    "detail_url": "https://mcpservers.org/servers/final-commerce/final-pos-mcp",
+    "config": {
+      "mcpServers": {
+        "final": {
+          "url": "https://ai.finalpos.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Financial Datasets",
+    "detail_url": "https://mcpservers.org/servers/financial-datasets/mcp-server",
+    "config": {
+      "mcpServers": {
+        "financial-datasets": {
+          "command": "/path/to/uv",
+          "args": [
+            "--directory",
+            "/absolute/path/to/financial-datasets-mcp",
+            "run",
+            "server.py"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Finatic Portfolio MCP",
+    "detail_url": "https://mcpservers.org/servers/finatic-portfolio-mcp",
+    "config": {
+      "mcpServers": {
+        "finatic-developer": {
+          "url": "https://api.finatic.dev/mcp/developer"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "FineProxy MCP Server",
+    "detail_url": "https://mcpservers.org/servers/fineproxy-mcp-server",
+    "config": {
+      "mcpServers": {
+        "fineproxy": {
+          "url": "https://fineproxy.org/account_new/api/v1/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "FinImpulse MCP",
+    "detail_url": "https://mcpservers.org/servers/finimpulse-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Fintel",
+    "detail_url": "https://mcpservers.org/servers/fintel-mcp",
+    "config": {
+      "mcpServers": {
+        "Fintel": {
+          "url": "https://mcp.fintel.io/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "name": "Firebase MCP Server",
+    "detail_url": "https://mcpservers.org/servers/firebase-mcp-server",
+    "config": {
+      "mcpServers": {
+        "firebase": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "firebase-tools@latest",
+            "mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Firecrawl MCP",
+    "detail_url": "https://mcpservers.org/servers/firecrawl-mcp-server",
+    "config": {
+      "mcpServers": {
+        "firecrawl-mcp": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "firecrawl-mcp@latest"
+          ],
+          "env": {
+            "FIRECRAWL_API_KEY": "YOUR-API-KEY"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Fireflies",
+    "detail_url": "https://mcpservers.org/servers/fireflies-mcp",
+    "config": {
+      "mcpServers": {
+        "Fireflies": {
+          "url": "https://api.fireflies.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "name": "firefox-devtools-mcp",
+    "detail_url": "https://mcpservers.org/servers/mozilla/firefox-devtools-mcp",
+    "config": {
+      "mcpServers": {
+        "firefox": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@mozilla/firefox-mcp@latest",
+            "--headless",
+            "--viewport",
+            "1280x720"
+          ],
+          "env": {
+            "START_URL": "about:blank"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Fireproof",
+    "detail_url": "https://mcpservers.org/servers/fireproof-storage/mcp-database-server",
+    "config": {
+      "mcpServers": {
+        "fireproof": {
+          "command": "/path/to/fireproof-mcp/build/index.js"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Fiscal.ai",
+    "detail_url": "https://mcpservers.org/servers/fiscal-ai-mcp",
+    "config": {
+      "mcpServers": {
+        "Fiscal.ai": {
+          "url": "https://api.fiscal.ai/mcp/sse"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "name": "fixRAgent",
+    "detail_url": "https://mcpservers.org/servers/fixragent-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Fixter",
+    "detail_url": "https://mcpservers.org/servers/fixter-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Fixture CRM",
+    "detail_url": "https://mcpservers.org/servers/www-fixture-ai-docs-guides-agents-fixture-mcp",
+    "config": {
+      "mcpServers": {
+        "Fixture CRM": {
+          "url": "https://api.fixture.app/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "name": "Flatland",
+    "detail_url": "https://mcpservers.org/servers/flatland-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No documentation available; no mcpServers JSON or documented remote URL."
+  },
+  {
+    "name": "Flavo",
+    "detail_url": "https://mcpservers.org/servers/flavo-mcp",
+    "config": {
+      "mcpServers": {
+        "Flavo": {
+          "url": "https://flavo.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "name": "flomo",
+    "detail_url": "https://mcpservers.org/servers/flomo-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Floot",
+    "detail_url": "https://mcpservers.org/servers/floot-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "FLORA",
+    "detail_url": "https://mcpservers.org/servers/flora-mcp",
+    "config": {
+      "mcpServers": {
+        "FLORA": {
+          "url": "https://agents.flora.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted remote URL."
+  }
+]

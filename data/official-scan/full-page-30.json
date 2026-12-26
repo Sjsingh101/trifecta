@@ -1,0 +1,396 @@
+[
+  {
+    "name": "Pethost",
+    "detail_url": "https://mcpservers.org/servers/pethost-mcp",
+    "config": {
+      "mcpServers": {
+        "Pethost": {
+          "url": "https://mcp.pethost.dev/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Pexafy",
+    "detail_url": "https://mcpservers.org/servers/pexafy-mcp",
+    "config": {
+      "mcpServers": {
+        "pexafy": {
+          "type": "http",
+          "url": "https://mcp.pexafy.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "pg-aiguide",
+    "detail_url": "https://mcpservers.org/servers/timescale/pg-aiguide",
+    "config": {
+      "mcpServers": {
+        "pg-aiguide": {
+          "url": "https://mcp.tigerdata.com/docs"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "PGYER",
+    "detail_url": "https://mcpservers.org/servers/PGYER/pgyer-mcp-server",
+    "config": {
+      "mcpServers": {
+        "pgyer": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "pgyer-mcp-server"
+          ],
+          "env": {
+            "PGYER_API_KEY": "<your_pgyer_api_key>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Picardo",
+    "detail_url": "https://mcpservers.org/servers/picardo-mcp",
+    "config": {
+      "mcpServers": {
+        "Picardo": {
+          "url": "https://mcp.picardo.health/claude"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "PickADive Scuba Diving",
+    "detail_url": "https://mcpservers.org/servers/afiliptsov/pickadive-mcp",
+    "config": {
+      "mcpServers": {
+        "pickadive": {
+          "url": "https://pickadive.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Picsart GenAI MCP",
+    "detail_url": "https://mcpservers.org/servers/picsart-genai-mcp",
+    "config": {
+      "mcpServers": {
+        "picsart-gen-ai": {
+          "url": "https://api.picsart.com/gen-ai/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Pidgeon",
+    "detail_url": "https://mcpservers.org/servers/pidgeon-mcp",
+    "config": {
+      "mcpServers": {
+        "Pidgeon": {
+          "url": "https://pidgeon.ai/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "pigi.finance - DeFi Vault Intelligence MCP",
+    "detail_url": "https://mcpservers.org/servers/pigi-fi/pigi-mcp",
+    "config": {
+      "mcpServers": {
+        "pigi": {
+          "url": "https://mcp.pigi.finance/api/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "PIL",
+    "detail_url": "https://mcpservers.org/servers/pjpoulose/pil",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Pinafly UAT MCP",
+    "detail_url": "https://mcpservers.org/servers/pinafly-uat-mcp",
+    "config": {
+      "mcpServers": {
+        "pinafly-uat": {
+          "url": "https://pinafly.com/mcp/uat"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "PineForge Codegen",
+    "detail_url": "https://mcpservers.org/servers/pineforge-4pass/pineforge-codegen-mcp",
+    "config": {
+      "mcpServers": {
+        "pineforge-backtest": {
+          "command": "docker",
+          "args": [
+            "run",
+            "--rm",
+            "-i",
+            "-v",
+            "/absolute/path/to/your/data:/work",
+            "ghcr.io/pineforge-4pass/pineforge-backtest-mcp:latest"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Pingram",
+    "detail_url": "https://mcpservers.org/servers/pingram-mcp",
+    "config": {
+      "mcpServers": {
+        "pingram": {
+          "url": "https://mcp.pingram.io"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Pinterest Ads MCP Server by AdKit",
+    "detail_url": "https://mcpservers.org/servers/pinterest-ads-mcp-server-by-adkit",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Pipelinica Marketing MCP",
+    "detail_url": "https://mcpservers.org/servers/pipelinica-marketing-mcp",
+    "config": {
+      "mcpServers": {
+        "Pipelinica Marketing MCP": {
+          "url": "https://app.pipelinica.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Pipeyield: Google Ads search terms review",
+    "detail_url": "https://mcpservers.org/servers/pipeyield-mcp",
+    "config": {
+      "mcpServers": {
+        "Pipeyield: Google Ads search terms review": {
+          "url": "https://app.pipeyield.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "PitchBook",
+    "detail_url": "https://mcpservers.org/servers/pitchbook-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Pixel Art Generator MCP - Sprite Fusion",
+    "detail_url": "https://mcpservers.org/servers/pixel-art-generator-mcp-sprite-fusion",
+    "config": {
+      "mcpServers": {
+        "spritefusion": {
+          "url": "https://www.spritefusion.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Pixelesq",
+    "detail_url": "https://mcpservers.org/servers/pixelesq-mcp",
+    "config": {
+      "mcpServers": {
+        "Pixelesq": {
+          "url": "https://mcp.pixelesq.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "PixelFlow",
+    "detail_url": "https://mcpservers.org/servers/pixelflow-org/mcp",
+    "config": {
+      "mcpServers": {
+        "PixelFlow": {
+          "url": "https://api.pixelflow.so/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Plaid Developer Tools",
+    "detail_url": "https://mcpservers.org/servers/plaid-developer-tools-mcp",
+    "config": {
+      "mcpServers": {
+        "Plaid Developer Tools": {
+          "url": "https://api.dashboard.plaid.com/mcp/"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Plainpaper",
+    "detail_url": "https://mcpservers.org/servers/plainpaper-mcp",
+    "config": {
+      "mcpServers": {
+        "Plainpaper": {
+          "url": "https://mcp.plainpaper.io/mcp/"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Plane",
+    "detail_url": "https://mcpservers.org/servers/makeplane/plane-mcp-server",
+    "config": {
+      "mcpServers": {
+        "plane": {
+          "command": "uvx",
+          "args": [
+            "plane-mcp-server",
+            "stdio"
+          ],
+          "env": {
+            "PLANE_API_KEY": "<your-api-key>",
+            "PLANE_WORKSPACE_SLUG": "<your-workspace-slug>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "PlanetScale",
+    "detail_url": "https://mcpservers.org/servers/planetscale-mcp",
+    "config": {
+      "mcpServers": {
+        "PlanetScale": {
+          "url": "https://mcp.pscale.dev/mcp/planetscale"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "PlanWright",
+    "detail_url": "https://mcpservers.org/servers/planwright/planwright",
+    "config": {
+      "mcpServers": {
+        "PlanWright": {
+          "url": "https://mcp.planwright.tools/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Platfone - Receive SMS & Virtual Numbers MCP",
+    "detail_url": "https://mcpservers.org/servers/platfone-com/mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Plaud MCP",
+    "detail_url": "https://mcpservers.org/servers/plaud-mcp",
+    "config": {
+      "mcpServers": {
+        "plaud": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@plaud-ai/mcp@latest"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Play Digital Signage",
+    "detail_url": "https://mcpservers.org/servers/play-digital-signage-mcp",
+    "config": {
+      "mcpServers": {
+        "Play Digital Signage": {
+          "url": "https://mcp.playsignage.com"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "PlayMCP",
+    "detail_url": "https://mcpservers.org/servers/playmcp-mcp",
+    "config": {
+      "mcpServers": {
+        "PlayMCP": {
+          "url": "https://playmcp.kakao.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Play Sheet Music",
+    "detail_url": "https://mcpservers.org/servers/play-sheet-music-mcp",
+    "config": {
+      "mcpServers": {
+        "Play Sheet Music": {
+          "url": "https://example-server.modelcontextprotocol.io/sheet-music/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  }
+]

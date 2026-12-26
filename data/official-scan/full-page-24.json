@@ -1,0 +1,364 @@
+[
+  {
+    "name": "Mailgun",
+    "detail_url": "https://mcpservers.org/servers/mailgun/mailgun-mcp-server",
+    "config": {
+      "mcpServers": {
+        "mailgun": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@mailgun/mcp-server"
+          ],
+          "env": {
+            "MAILGUN_API_KEY": "YOUR-mailgun-api-key",
+            "MAILGUN_API_REGION": "us"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Mailpro",
+    "detail_url": "https://mcpservers.org/servers/mailpro-mcp",
+    "config": {
+      "mcpServers": {
+        "Mailpro": {
+          "url": "https://api.mailpro.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Mailr",
+    "detail_url": "https://mcpservers.org/servers/mailr-mcp",
+    "config": {
+      "mcpServers": {
+        "mailr": {
+          "url": "https://mailr.dev/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Mail The Block",
+    "detail_url": "https://mcpservers.org/servers/mail-the-block-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Mailtrap",
+    "detail_url": "https://mcpservers.org/servers/railsware/mailtrap-mcp",
+    "config": {
+      "mcpServers": {
+        "mailtrap": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "mcp-mailtrap"
+          ],
+          "env": {
+            "MAILTRAP_API_TOKEN": "your_mailtrap_api_token",
+            "DEFAULT_FROM_EMAIL": "your_sender@example.com",
+            "MAILTRAP_ACCOUNT_ID": "your_account_id",
+            "MAILTRAP_SANDBOX_ID": "your_sandbox_id"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Make",
+    "detail_url": "https://mcpservers.org/servers/integromat/make-mcp-server",
+    "config": {
+      "mcpServers": {
+        "Make": {
+          "url": "https://mcp.make.com"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Malwarebytes",
+    "detail_url": "https://mcpservers.org/servers/malwarebytes-mcp",
+    "config": {
+      "mcpServers": {
+        "Malwarebytes": {
+          "url": "https://scamguard.malwarebytes.com/claude/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Mangrove AI",
+    "detail_url": "https://mcpservers.org/servers/mangrovetechnologies/mangrove-agent",
+    "config": {
+      "mcpServers": {
+        "Mangrove AI": {
+          "url": "https://api.mangrovedeveloper.ai/mcp/"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Mapbox",
+    "detail_url": "https://mcpservers.org/servers/mapbox/mcp-server",
+    "config": {
+      "mcpServers": {
+        "Mapbox": {
+          "url": "https://mcp.mapbox.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Mapsdata",
+    "detail_url": "https://mcpservers.org/servers/mapsdata-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Marcora",
+    "detail_url": "https://mcpservers.org/servers/marcora-mcp",
+    "config": {
+      "mcpServers": {
+        "Marcora": {
+          "url": "https://mcp.marcora.ai"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Marketing",
+    "detail_url": "https://mcpservers.org/servers/marketing-mcp-honeyfield-at-en",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Mastra Docs",
+    "detail_url": "https://mcpservers.org/servers/Mastra/mcp-docs-server",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Mastra",
+    "detail_url": "https://mcpservers.org/servers/mastra-ai/mastra",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Mastros",
+    "detail_url": "https://mcpservers.org/servers/mastros-mcp",
+    "config": {
+      "mcpServers": {
+        "Mastros": {
+          "url": "https://mcp.mastros.online/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "MATLAB Core",
+    "detail_url": "https://mcpservers.org/servers/matlab/matlab-mcp-core-server",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "MatPlotLibNet",
+    "detail_url": "https://mcpservers.org/servers/xkqg/matplotlibnet",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Matthew Hartley Music",
+    "detail_url": "https://mcpservers.org/servers/matthew-hartley-music-mcp",
+    "config": {
+      "mcpServers": {
+        "matthew-hartley-music": {
+          "type": "http",
+          "url": "https://matthewhartleymusic.com/wp-json/mcp/v1/message"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "MCPBundles",
+    "detail_url": "https://mcpservers.org/servers/mcpbundles",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Mcpcodeserver",
+    "detail_url": "https://mcpservers.org/servers/zbowling/mcpcodeserver",
+    "config": {
+      "mcpServers": {
+        "mcpcodeserver": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "mcpcodeserver",
+            "--config",
+            "/path/to/your/mcp.json"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "DB Wizard",
+    "detail_url": "https://mcpservers.org/servers/mcp-db-wizard",
+    "config": {
+      "mcpServers": {
+        "payroll": {
+          "url": "http://localhost:8080/mcp/alice/payroll",
+          "headers": {
+            "Authorization": "Bearer <id>.<secret>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Gd",
+    "detail_url": "https://mcpservers.org/servers/mcp-gd",
+    "config": {
+      "mcpServers": {
+        "mcp-gd": {
+          "url": "https://mcp.gd/mcp/sse"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Lingvanex Translate",
+    "detail_url": "https://mcpservers.org/servers/lingvanex-mt/mcp-lingvanex-translate",
+    "config": {
+      "mcpServers": {
+        "translate": {
+          "command": "node",
+          "args": [
+            "C:\\Users\\path\\to\\project\\dist\\index.js"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Notifications",
+    "detail_url": "https://mcpservers.org/servers/artemeey/mcp-notifications",
+    "config": {
+      "mcpServers": {
+        "notifications": {
+          "command": "mcp-notifications",
+          "args": []
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Research Friend",
+    "detail_url": "https://mcpservers.org/servers/permacommons/mcp-research-friend",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Rigor",
+    "detail_url": "https://mcpservers.org/servers/mcp-rigor",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "By TestMu AI",
+    "detail_url": "https://mcpservers.org/servers/mcp-server-by-testmu-ai",
+    "config": {
+      "mcpServers": {
+        "mcp-lambdatest": {
+          "url": "https://mcp.lambdatest.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Toolbox For Databases",
+    "detail_url": "https://mcpservers.org/servers/googleapis/genai-toolbox",
+    "config": {
+      "mcpServers": {
+        "toolbox-postgres": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@toolbox-sdk/server",
+            "--prebuilt=postgres",
+            "--stdio"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "MCPVault",
+    "detail_url": "https://mcpservers.org/servers/coburn2716/mcpvault-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "MDN",
+    "detail_url": "https://mcpservers.org/servers/mdn-mcp",
+    "config": {
+      "mcpServers": {
+        "MDN": {
+          "url": "https://mcp.mdn.mozilla.net/"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  }
+]

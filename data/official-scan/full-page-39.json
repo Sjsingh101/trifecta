@@ -1,0 +1,355 @@
+[
+  {
+    "name": "Supermetrics",
+    "detail_url": "https://mcpservers.org/servers/supermetrics-mcp",
+    "config": {
+      "mcpServers": {
+        "Supermetrics": {
+          "url": "https://mcp.supermetrics.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Superserve Sandbox MCP",
+    "detail_url": "https://mcpservers.org/servers/superserve-sandbox-mcp-server",
+    "config": {
+      "mcpServers": {
+        "superserve": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "-p",
+            "@superserve/mcp",
+            "superserve-mcp"
+          ],
+          "env": {
+            "SUPERSERVE_API_KEY": "ss_live_xxxxxxxxxxxxxxxx"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Supplementscanner",
+    "detail_url": "https://mcpservers.org/servers/supplementscanner-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "suprsonic-mcp",
+    "detail_url": "https://mcpservers.org/servers/o-mega-enterprise/suprsonic-mcp",
+    "config": {
+      "mcpServers": {
+        "suprsonic": {
+          "url": "https://suprsonic.ai/v1/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (bearer <redacted> redacted in source view)."
+  },
+  {
+    "name": "SurroScore",
+    "detail_url": "https://mcpservers.org/servers/surroscore-mcp",
+    "config": {
+      "mcpServers": {
+        "SurroScore": {
+          "url": "https://surroscore.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "SurveyMonkey",
+    "detail_url": "https://mcpservers.org/servers/surveymonkey-mcp",
+    "config": {
+      "mcpServers": {
+        "SurveyMonkey": {
+          "url": "https://mcp.surveymonkey.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Svelte MCP",
+    "detail_url": "https://mcpservers.org/servers/sveltejs/mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "SVGator MCP",
+    "detail_url": "https://mcpservers.org/servers/svgator/mcp",
+    "config": {
+      "mcpServers": {
+        "SVGator MCP": {
+          "url": "https://mcp.svgator.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Swarm MCP",
+    "detail_url": "https://mcpservers.org/servers/swarm-mcp",
+    "config": {
+      "mcpServers": {
+        "Swarm MCP": {
+          "url": "https://api.foursquare.com/v2/streaming/mcp/swarm-beta"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Switchboard",
+    "detail_url": "https://mcpservers.org/servers/switchboard-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Sybill",
+    "detail_url": "https://mcpservers.org/servers/sybill-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Synaplan Multimodal Gateway",
+    "detail_url": "https://mcpservers.org/servers/metadist/synaplan",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Synapse MCP from Myelix Labs",
+    "detail_url": "https://mcpservers.org/servers/synapse-mcp-dev",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Synapse.org",
+    "detail_url": "https://mcpservers.org/servers/synapse-org-mcp",
+    "config": {
+      "mcpServers": {
+        "Synapse.org": {
+          "url": "https://mcp.synapse.org/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "sync. labs",
+    "detail_url": "https://mcpservers.org/servers/synchronicity-labs/mcp-server",
+    "config": {
+      "mcpServers": {
+        "sync. labs": {
+          "url": "https://mcp.sync.so/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Syncro",
+    "detail_url": "https://mcpservers.org/servers/syncro-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Synter Ads",
+    "detail_url": "https://mcpservers.org/servers/jshorwitz/synter-mcp-server",
+    "config": {
+      "mcpServers": {
+        "synter": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@synterai/mcp-server@latest"
+          ],
+          "env": {
+            "SYNTER_API_KEY": "${SYNTER_API_KEY}"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Synthesize Bio",
+    "detail_url": "https://mcpservers.org/servers/synthesize-bio-mcp",
+    "config": {
+      "mcpServers": {
+        "Synthesize Bio": {
+          "url": "https://app.synthesize.bio/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Tactiq.io",
+    "detail_url": "https://mcpservers.org/servers/tactiqio-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "TakeProfit",
+    "detail_url": "https://mcpservers.org/servers/takeprofit-mcp",
+    "config": {
+      "mcpServers": {
+        "charting.com": {
+          "url": "https://mcp.charting.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "TalkToHumans MCP",
+    "detail_url": "https://mcpservers.org/servers/talktohumans-mcp",
+    "config": {
+      "mcpServers": {
+        "talktohumans": {
+          "url": "https://api.talktohumans.app/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Tally",
+    "detail_url": "https://mcpservers.org/servers/tally-mcp",
+    "config": {
+      "mcpServers": {
+        "tally": {
+          "url": "https://api.tally.so/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (bearer <redacted> redacted in source view)."
+  },
+  {
+    "name": "Tango",
+    "detail_url": "https://mcpservers.org/servers/tango-government-contracting-mcp",
+    "config": {
+      "mcpServers": {
+        "Tango": {
+          "url": "https://govcon.dev/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Taplio",
+    "detail_url": "https://mcpservers.org/servers/taplioofficial/taplio-linkedin-mcp",
+    "config": {
+      "mcpServers": {
+        "taplio": {
+          "url": "https://mcp.taplio.com/"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Tarteel MCP Server",
+    "detail_url": "https://mcpservers.org/servers/tarteel-mcp-server",
+    "config": {
+      "mcpServers": {
+        "Tarteel MCP Server": {
+          "url": "https://mcp.tarteel.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Taskade",
+    "detail_url": "https://mcpservers.org/servers/taskade/mcp",
+    "config": {
+      "mcpServers": {
+        "taskade": {
+          "type": "http",
+          "url": "https://www.taskade.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Taskeract",
+    "detail_url": "https://mcpservers.org/servers/Acqusys/taskeract-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "TaskerArmy Agent",
+    "detail_url": "https://mcpservers.org/servers/taskerarmy-agent-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Taskrabbit Booking Assistance",
+    "detail_url": "https://mcpservers.org/servers/taskrabbit-mcp",
+    "config": {
+      "mcpServers": {
+        "Taskrabbit Booking Assistance": {
+          "url": "https://mcp.taskrabbit.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Taskwind",
+    "detail_url": "https://mcpservers.org/servers/taskwind-ai-docs",
+    "config": {
+      "mcpServers": {
+        "Taskwind": {
+          "url": "https://taskwind.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  }
+]

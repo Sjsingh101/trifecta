@@ -1,0 +1,385 @@
+[
+  {
+    "config": {
+      "mcpServers": {
+        "epitome": {
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          },
+          "url": "https://epitome.fyi/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/gunning4it/epitome",
+    "method": "json",
+    "name": "Epitome",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Era Context": {
+          "url": "https://context.era.app"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/era-context-mcp",
+    "method": "remote-url",
+    "name": "Era Context",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Eraser": {
+          "url": "https://app.eraser.io/api/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/eraser-mcp",
+    "method": "remote-url",
+    "name": "Eraser",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/esagu-mcp",
+    "method": "none",
+    "name": "eSagu MCP",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "esa": {
+          "args": [
+            "run",
+            "-i",
+            "--rm",
+            "-e",
+            "ESA_ACCESS_TOKEN",
+            "-e",
+            "LANG",
+            "ghcr.io/esaio/esa-mcp-server"
+          ],
+          "command": "docker",
+          "env": {
+            "ESA_ACCESS_TOKEN": "your_personal_access_token",
+            "LANG": "en"
+          }
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/esa-mcp-server",
+    "method": "json",
+    "name": "esa MCP Server",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "mcp-server-esignatures": {
+          "args": [
+            "mcp-server-esignatures"
+          ],
+          "command": "uvx",
+          "env": {
+            "ESIGNATURES_SECRET_TOKEN": "your-esignatures-api-secret-token"
+          }
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/esignaturescom/mcp-server-esignatures",
+    "method": "json",
+    "name": "eSignatures",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "eSIMfly MCP": {
+          "url": "https://mcp.esimfly.net/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/esimfly-mcp",
+    "method": "remote-url",
+    "name": "eSIMfly MCP",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/ets-power-editor-mcp",
+    "method": "none",
+    "name": "ETS Power Editor",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "eventtia": {
+          "url": "https://connect-mcp.eventtia.com/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/www-eventtia-com-mcp-server",
+    "method": "json",
+    "name": "Eventtia",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Everlaw": {
+          "url": "https://api.everlaw.com/v1/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/everlaw-mcp",
+    "method": "remote-url",
+    "name": "Everlaw",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/evibe-portfolio-mcp",
+    "method": "none",
+    "name": "Evibe Portfolio",
+    "note": "No mcpServers JSON; private per-user endpoint only, no concrete remote MCP URL."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "evonx": {
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          },
+          "url": "https://mcp.evonx.ai/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/evonx-ai-game-maker-mcp",
+    "method": "json",
+    "name": "EvonX AI Game Maker",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "exa": {
+          "type": "streamable-http",
+          "url": "https://mcp.exa.ai/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/exa-labs/exa-mcp-server",
+    "method": "json",
+    "name": "Exa MCP",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Excalidraw": {
+          "url": "https://mcp.excalidraw.com/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/excalidraw-app-demo-mcp",
+    "method": "remote-url",
+    "name": "Excalidraw",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Exclusive Digits Phone Numbers": {
+          "url": "https://exclusivedigits.com/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/exclusive-digits-phone-numbers-mcp",
+    "method": "remote-url",
+    "name": "Exclusive Digits Phone Numbers",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Expedia": {
+          "url": "https://www.expedia.com/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/expedia-mcp",
+    "method": "remote-url",
+    "name": "Expedia",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "ExpirationPilot": {
+          "url": "https://expirationpilot.com/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/expirationpilot-mcp",
+    "method": "remote-url",
+    "name": "ExpirationPilot",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/extentos-mcp",
+    "method": "none",
+    "name": "Extentos MCP",
+    "note": "No mcpServers JSON block or concrete remote MCP URL."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/futurebrowser/fabric-agent-plugins",
+    "method": "none",
+    "name": "Fabric",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Fabric MCP Server": {
+          "url": "https://mcp.equinix.com/fabric"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/fabric-mcp-server",
+    "method": "remote-url",
+    "name": "Fabric MCP Server",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "FactSet": {
+          "url": "https://mcp.factset.com/content/v1"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/factset-mcp",
+    "method": "remote-url",
+    "name": "FactSet",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/familiar-mcp",
+    "method": "none",
+    "name": "Familiar",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "fastFOREX.io": {
+          "url": "https://mcp.fastforex.io/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/fastforexio-currency-crypto-forex-mcp",
+    "method": "remote-url",
+    "name": "fastFOREX.io",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "instagram-data": {
+          "url": "https://data.fastsocial.co/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/fastsocial-instagram-data-mcp",
+    "method": "json",
+    "name": "FastSocial Instagram Data",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Fathom": {
+          "url": "https://api.fathom.ai/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/fathom-mcp",
+    "method": "remote-url",
+    "name": "Fathom",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "fathom": {
+          "args": [
+            "-y",
+            "fathom-fyi"
+          ],
+          "command": "npx"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/0xhashy/fathom-fyi",
+    "method": "json",
+    "name": "Fathom",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/feedier-mcp",
+    "method": "none",
+    "name": "Feedier",
+    "note": "No documentation available; no mcpServers JSON or documented remote URL."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "feedmansion": {
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          },
+          "type": "streamable-http",
+          "url": "https://feedmansion.com/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/feedmansion-social-media-mcp",
+    "method": "json",
+    "name": "FeedMansion Social Media MCP",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Fellow.ai": {
+          "url": "https://fellow.app/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/fellow-ai-mcp",
+    "method": "remote-url",
+    "name": "Fellow.ai",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Ferryhopper MCP Server": {
+          "url": "https://mcp.ferryhopper.com/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/ferryhopper-mcp-server",
+    "method": "remote-url",
+    "name": "Ferryhopper MCP Server",
+    "note": "No mcpServers JSON; hosted remote URL."
+  }
+]

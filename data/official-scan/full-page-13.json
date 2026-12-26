@@ -1,0 +1,398 @@
+[
+  {
+    "name": "Docusign",
+    "detail_url": "https://mcpservers.org/servers/docusign-mcp",
+    "config": {
+      "mcpServers": {
+        "Docusign": {
+          "url": "https://mcp.docusign.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "name": "Dokie AI MCP",
+    "detail_url": "https://mcpservers.org/servers/dokie-ai-mcp",
+    "config": {
+      "mcpServers": {
+        "dokie": {
+          "type": "http",
+          "url": "https://mcp.dokie.ai/mcp",
+          "bearer_token_env_var": "DOKIE_API_KEY"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "DotLy ID",
+    "detail_url": "https://mcpservers.org/servers/dotly-id-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No documentation available; no mcpServers JSON or documented remote URL."
+  },
+  {
+    "name": "Dovetail",
+    "detail_url": "https://mcpservers.org/servers/dovetail/dovetail-mcp",
+    "config": {
+      "mcpServers": {
+        "dovetail-mcp": {
+          "command": "node",
+          "args": [
+            "<path-to-your-index-js-file>"
+          ],
+          "env": {
+            "DOVETAIL_API_TOKEN": "<YOUR_TOKEN>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Drand",
+    "detail_url": "https://mcpservers.org/servers/randa-mu/drand-mcp-server",
+    "config": {
+      "mcpServers": {
+        "drand": {
+          "command": "npx",
+          "args": [
+            "drand-mcp-server"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "DroneBundle",
+    "detail_url": "https://mcpservers.org/servers/dronebundle/dronebundle-mcp",
+    "config": {
+      "mcpServers": {
+        "dronebundle": {
+          "url": "https://api.dronebundle.com/v1/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Cursor)."
+  },
+  {
+    "name": "DSers Official MCP Server",
+    "detail_url": "https://mcpservers.org/servers/dsers/dsers-mcp-server",
+    "config": {
+      "mcpServers": {
+        "dsers": {
+          "type": "http",
+          "url": "https://ai.dsers.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "DualEntry MCP",
+    "detail_url": "https://mcpservers.org/servers/dualentry-mcp",
+    "config": {
+      "mcpServers": {
+        "DualEntry MCP": {
+          "url": "https://api.dualentry.com/mcp/"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "name": "Duobox",
+    "detail_url": "https://mcpservers.org/servers/duobox-mcp",
+    "config": {
+      "mcpServers": {
+        "duobox": {
+          "url": "https://mcp.duobox.io/v1/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Cursor)."
+  },
+  {
+    "name": "E2B",
+    "detail_url": "https://mcpservers.org/servers/e2b-dev/mcp-server",
+    "config": null,
+    "method": "none",
+    "note": "Deprecated; no mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Eagle MCP",
+    "detail_url": "https://mcpservers.org/servers/eagle-mcp",
+    "config": {
+      "mcpServers": {
+        "eagle-mcp": {
+          "transport": "http",
+          "type": "streamable-http",
+          "streamable": true,
+          "url": "http://localhost:41596/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "EchoWave Video MCP",
+    "detail_url": "https://mcpservers.org/servers/echowave-video-mcp",
+    "config": {
+      "mcpServers": {
+        "EchoWave Video MCP": {
+          "url": "https://echowave.io/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "name": "EcomEye",
+    "detail_url": "https://mcpservers.org/servers/ecomeye-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Edgegap",
+    "detail_url": "https://mcpservers.org/servers/edgegap/edgegap-mcp",
+    "config": {
+      "mcpServers": {
+        "edgegap": {
+          "url": "https://mcp.edgegap.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Cursor)."
+  },
+  {
+    "name": "EdgeOne Pages MCP",
+    "detail_url": "https://mcpservers.org/servers/TencentEdgeOne/edgeone-pages-mcp",
+    "config": {
+      "mcpServers": {
+        "edgeone-makers-mcp-server": {
+          "timeout": 600,
+          "command": "npx",
+          "args": [
+            "@edgeone/makers-mcp@latest"
+          ],
+          "env": {
+            "EDGEONE_PAGES_API_TOKEN": "",
+            "EDGEONE_PAGES_PROJECT_NAME": ""
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "EduBase",
+    "detail_url": "https://mcpservers.org/servers/EduBase/MCP",
+    "config": {
+      "mcpServers": {
+        "edubase": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@edubase/mcp"
+          ],
+          "env": {
+            "EDUBASE_API_URL": "https://www.edubase.net/api",
+            "EDUBASE_API_APP": "your_integration_app_id",
+            "EDUBASE_API_KEY": "your_integration_secret_key"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Egnyte",
+    "detail_url": "https://mcpservers.org/servers/egnyte-mcp",
+    "config": {
+      "mcpServers": {
+        "Egnyte": {
+          "url": "https://mcp-server.egnyte.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Elastic Email MCP",
+    "detail_url": "https://mcpservers.org/servers/elastic-email-mcp",
+    "config": {
+      "mcpServers": {
+        "Elastic Email MCP": {
+          "url": "https://mcp.elasticemail.com"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON (VS Code servers format only); hosted remote URL."
+  },
+  {
+    "name": "Elementary",
+    "detail_url": "https://mcpservers.org/servers/elementary-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "ELEMENT.FM",
+    "detail_url": "https://mcpservers.org/servers/elementfm/mcp",
+    "config": null,
+    "method": "none",
+    "note": "No documentation loaded; no mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Elementor Ultra",
+    "detail_url": "https://mcpservers.org/servers/algorismus-io/elementor-ultra-mcp",
+    "config": {
+      "mcpServers": {
+        "elementor-ultra": {
+          "command": "node",
+          "args": [
+            "/path/to/elementor-ultra-mcp/packages/server/dist/index.js"
+          ],
+          "env": {
+            "WP_URL": "https://your-site.com",
+            "WP_USER": "admin",
+            "WP_APP_PASSWORD": "xxxx xxxx xxxx xxxx xxxx xxxx",
+            "ULTRA_TOOLS": "full"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Elephant: PDF AI & Docs Q&A",
+    "detail_url": "https://mcpservers.org/servers/calypso-so/elephant-mcp",
+    "config": {
+      "mcpServers": {
+        "elephant": {
+          "type": "http",
+          "url": "https://mcp.calypso.so/elephant/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "ElevenLabs",
+    "detail_url": "https://mcpservers.org/servers/elevenlabs/elevenlabs-mcp",
+    "config": {
+      "mcpServers": {
+        "ElevenLabs": {
+          "command": "uvx",
+          "args": [
+            "elevenlabs-mcp"
+          ],
+          "env": {
+            "ELEVENLABS_API_KEY": "<insert-your-api-key-here>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "EmbedSocial MCP",
+    "detail_url": "https://mcpservers.org/servers/embedsocial-mcp",
+    "config": {
+      "mcpServers": {
+        "EmbedSocial MCP": {
+          "url": "https://embedsocial.com/admin/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "name": "EMILIA Protocol",
+    "detail_url": "https://mcpservers.org/servers/emiliaprotocol/emilia-protocol",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "EM+x",
+    "detail_url": "https://mcpservers.org/servers/emx-mcp",
+    "config": {
+      "mcpServers": {
+        "emplusx": {
+          "url": "https://emplusx.com/api/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Encited MCP",
+    "detail_url": "https://mcpservers.org/servers/encited-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Engram MCP Server",
+    "detail_url": "https://mcpservers.org/servers/engram-memory-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No documentation available; no mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "engrava-mcp",
+    "detail_url": "https://mcpservers.org/servers/sovantica/engrava-mcp",
+    "config": {
+      "mcpServers": {
+        "engrava": {
+          "command": "uvx",
+          "args": [
+            "engrava-mcp"
+          ],
+          "env": {
+            "ENGRAVA_DB_PATH": "/absolute/path/to/memory.db"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "EOR Advisor by Employ Borderless",
+    "detail_url": "https://mcpservers.org/servers/eor-advisor-by-employ-borderless-mcp",
+    "config": {
+      "mcpServers": {
+        "employ-borderless": {
+          "url": "https://mcp.employborderless.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  }
+]

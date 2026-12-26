@@ -1,0 +1,411 @@
+[
+  {
+    "name": "AppHandoff MCP Server",
+    "detail_url": "https://mcpservers.org/servers/apphandoff-mcp-server",
+    "config": {
+      "mcpServers": {
+        "apphandoff": {
+          "url": "https://api.apphandoff.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; documented: claude mcp add apphandoff --transport http https://api.apphandoff.com/mcp"
+  },
+  {
+    "name": "AppleScript BB MCP Server",
+    "detail_url": "https://mcpservers.org/servers/applescript-bb-mcp-server",
+    "config": {
+      "mcpServers": {
+        "bb-applescript": {
+          "command": "deno",
+          "args": [
+            "run",
+            "--allow-all",
+            "--unstable-kv",
+            "jsr:@beyondbetter/bb-applescript-mcp-server"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON on page (Claude Desktop)."
+  },
+  {
+    "name": "AppsAI",
+    "detail_url": "https://mcpservers.org/servers/appsai-inc/mcp-server",
+    "config": {
+      "mcpServers": {
+        "appsai": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@appsai/mcp-server"
+          ],
+          "env": {
+            "APPSAI_API_KEY": "your_key"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON on page (Claude Desktop)."
+  },
+  {
+    "name": "App Store Tracker",
+    "detail_url": "https://mcpservers.org/servers/www-appstoretracker-com-mcp",
+    "config": {
+      "mcpServers": {
+        "app-store-tracker": {
+          "url": "https://www.appstoretracker.com/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Hosted MCP Server via npx add-mcp 'https://www.appstoretracker.com/api/mcp'."
+  },
+  {
+    "name": "apteka.online",
+    "detail_url": "https://mcpservers.org/servers/aptekaonline-mcp",
+    "config": {
+      "mcpServers": {
+        "apteka-online": {
+          "url": "https://apteka.online/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Documented MCP server https://apteka.online/mcp (Streamable HTTP, no login); no mcpServers JSON on page."
+  },
+  {
+    "name": "arcadegnt",
+    "detail_url": "https://mcpservers.org/servers/arcadegnt-mcp",
+    "config": {
+      "mcpServers": {
+        "arcadegnt": {
+          "url": "https://arcadegnt.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON on page (Cursor); OAuth 2.1."
+  },
+  {
+    "name": "Archcore MCP",
+    "detail_url": "https://mcpservers.org/servers/archcore-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on page; relocation notice / CLI install only."
+  },
+  {
+    "name": "Architect MCP",
+    "detail_url": "https://mcpservers.org/servers/architect-mcp",
+    "config": {
+      "mcpServers": {
+        "architect": {
+          "url": "https://router.inference.ai.exchange/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Streamable HTTP at https://router.inference.ai.exchange/mcp; claude mcp add --transport http architect https://router.inference.ai.exchange/mcp"
+  },
+  {
+    "name": "Aries",
+    "detail_url": "https://mcpservers.org/servers/finance-dev-mcp-server",
+    "config": {
+      "mcpServers": {
+        "aries": {
+          "url": "https://mcp.aries.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Server URL https://mcp.aries.com/mcp, Streamable HTTP, OAuth; no mcpServers JSON on page."
+  },
+  {
+    "name": "Armor Crypto MCP",
+    "detail_url": "https://mcpservers.org/servers/armorwallet/armor-crypto-mcp",
+    "config": {
+      "mcpServers": {
+        "armor-crypto-mcp": {
+          "command": "uvx",
+          "args": [
+            "armor-crypto-mcp@latest",
+            "--version"
+          ],
+          "env": {
+            "ARMOR_API_KEY": "<PUT-YOUR-KEY-HERE>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON on page."
+  },
+  {
+    "name": "Arsen MCP",
+    "detail_url": "https://mcpservers.org/servers/arsen-co-en-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on page."
+  },
+  {
+    "name": "Articos MCP",
+    "detail_url": "https://mcpservers.org/servers/articos-mcp",
+    "config": {
+      "mcpServers": {
+        "articos": {
+          "url": "https://mcp.articos.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Connection URL https://mcp.articos.com/mcp documented; no mcpServers JSON on page."
+  },
+  {
+    "name": "Asana",
+    "detail_url": "https://mcpservers.org/servers/asana-mcp",
+    "config": {
+      "mcpServers": {
+        "asana": {
+          "url": "https://mcp.asana.com/v2/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Hosted MCP Server via npx add-mcp 'https://mcp.asana.com/v2/mcp'."
+  },
+  {
+    "name": "AskOne: Live Q&A and Polls",
+    "detail_url": "https://mcpservers.org/servers/askone-live-qa-and-polls-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on page."
+  },
+  {
+    "name": "AskWatch Google Search Console MCP",
+    "detail_url": "https://mcpservers.org/servers/askwatch-google-search-console-mcp",
+    "config": {
+      "mcpServers": {
+        "askwatch-gsc": {
+          "url": "https://mcp.askwatch.ai/gsc/your-personal-key"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Personal remote MCP URL template https://mcp.askwatch.ai/gsc/your-personal-key; no mcpServers JSON on page."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "AstraEye Labs": {
+          "url": "https://astraeyelabs.io/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/alexeykovalyov/astraeye-labs-mcp",
+    "method": "remote-url",
+    "name": "AstraEye Labs",
+    "note": "No mcpServers JSON; documented remote server URL."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/astucia-wiki-mcp",
+    "method": "none",
+    "name": "Astucia Wiki",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "atla-mcp-server": {
+          "args": [
+            "atla-mcp-server"
+          ],
+          "command": "uvx",
+          "env": {
+            "ATLA_API_KEY": "<your-atla-api-key>"
+          }
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/atla-ai/atla-mcp-server",
+    "method": "json",
+    "name": "Atla",
+    "note": "First mcpServers JSON (Claude Desktop)."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "atlan": {
+          "args": [
+            "run",
+            "-i",
+            "--rm",
+            "-e",
+            "ATLAN_API_KEY=<YOUR_API_KEY>",
+            "-e",
+            "ATLAN_BASE_URL=https://<YOUR_INSTANCE>.atlan.com",
+            "-e",
+            "ATLAN_AGENT_ID=<YOUR_AGENT_ID>",
+            "ghcr.io/atlanhq/atlan-mcp-server:latest"
+          ],
+          "command": "docker"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/atlanhq/agent-toolkit",
+    "method": "json",
+    "name": "Atlan",
+    "note": "First mcpServers JSON (Docker/Claude Desktop); API-key placeholder redacted in source view, restored from page note."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Atlassian MCP Server": {
+          "url": "https://mcp.atlassian.com/v2/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/atlassian-mcp-server",
+    "method": "remote-url",
+    "name": "Atlassian MCP Server",
+    "note": "No mcpServers JSON; documented remote server URL (v2)."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "atomicmail": {
+          "args": [
+            "-y",
+            "@atomicmail/mcp-github"
+          ],
+          "command": "npx"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/atomic-mail/atomic-mail-agentic",
+    "method": "json",
+    "name": "Atomic Mail Agentic",
+    "note": "First mcpServers JSON."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "atono": {
+          "type": "http",
+          "url": "https://mcp.atono.io/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/atono-io/atono-mcp-server",
+    "method": "json",
+    "name": "Atono",
+    "note": "First mcpServers JSON (Cursor)."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/attio-mcp",
+    "method": "none",
+    "name": "Attio",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Audible": {
+          "url": "https://mcp.audible.com/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/audible-mcp",
+    "method": "remote-url",
+    "name": "Audible",
+    "note": "No mcpServers JSON; hosted remote URL documented."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "audiense-insights": {
+          "args": [
+            "-y",
+            "mcp-audiense-insights"
+          ],
+          "command": "npx",
+          "env": {
+            "AUDIENSE_CLIENT_ID": "your_client_id_here",
+            "AUDIENSE_CLIENT_SECRET": "your_client_secret_here",
+            "TWITTER_BEARER_TOKEN": "your_token_here"
+          }
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/AudienseCo/mcp-audiense-insights",
+    "method": "json",
+    "name": "Audiense Insights",
+    "note": "First mcpServers JSON (Claude Desktop)."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "auditbadger": {
+          "url": "https://{account}.auditbadger.com/agent/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/auditbadger-mcp",
+    "method": "json",
+    "name": "AuditBadger MCP",
+    "note": "First mcpServers JSON (Cursor)."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/mwstech/auditra",
+    "method": "none",
+    "name": "Auditra",
+    "note": "No mcpServers JSON or fixed remote MCP URL on detail page (per-site token URL)."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Aura": {
+          "url": "https://mcp.auraintelligence.com/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/aura-mcp",
+    "method": "remote-url",
+    "name": "Aura",
+    "note": "No mcpServers JSON; hosted remote URL from npx add-mcp."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Aurora": {
+          "url": "https://mcp.ai.consilio.com"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/aurora-mcp",
+    "method": "remote-url",
+    "name": "Aurora",
+    "note": "No mcpServers JSON; hosted remote URL from npx add-mcp."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "authn8": {
+          "headers": {
+            "Authorization": "Bearer ${env:AUTHN8_TOKEN}"
+          },
+          "url": "https://api.authn8.com/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/authn8/mcp-server",
+    "method": "json",
+    "name": "Authn8",
+    "note": "First mcpServers JSON (Cursor)."
+  }
+]

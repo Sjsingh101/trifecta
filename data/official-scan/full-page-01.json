@@ -1,0 +1,337 @@
+[
+  {
+    "config": {
+      "mcpServers": {
+        "perfume-finder": {
+          "serverUrl": "https://mcp.10ml.com/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/mcp-10ml-com-mcp",
+    "method": "json",
+    "name": "10ML Perfume Finder",
+    "note": "First mcpServers JSON (Windsurf)."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "1password": {
+          "command": "1password-mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/1password-mcp",
+    "method": "json",
+    "name": "1Password MCP",
+    "note": "First mcpServers JSON (manual JSON config)."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "1stay": {
+          "url": "https://mcp.stayker.com/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/stayker-com/1stay-mcp",
+    "method": "json",
+    "name": "1Stay Hotel Booking",
+    "note": "First mcpServers JSON."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "21st": {
+          "url": "https://21st.dev/api/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/21st-dev/magic-mcp",
+    "method": "json",
+    "name": "21st.dev Magic",
+    "note": "First mcpServers JSON."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "2chat": {
+          "type": "http",
+          "url": "https://mcp.2chat.io/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/2chat-mcp",
+    "method": "json",
+    "name": "2Chat MCP",
+    "note": "First mcpServers JSON."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "2slides": {
+          "type": "http",
+          "url": "https://2slides.com/api/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/2slides-mcp",
+    "method": "json",
+    "name": "2slides",
+    "note": "First mcpServers JSON (project config)."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/42min-mcp",
+    "method": "none",
+    "name": "42min",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Aakaar AI": {
+          "url": "https://mcp.aakaarai.com/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/aakaar-ai-mcp",
+    "method": "remote-url",
+    "name": "Aakaar AI",
+    "note": "No mcpServers JSON; hosted remote URL from npx add-mcp."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "ACE": {
+          "url": "https://api.acemarketmap.com/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/ace-mcp",
+    "method": "remote-url",
+    "name": "ACE",
+    "note": "No mcpServers JSON; documented remote server address."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Achriom": {
+          "url": "https://mcp.achriom.com/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/achriom/achriom-mcp",
+    "method": "remote-url",
+    "name": "Achriom",
+    "note": "No mcpServers JSON; documented MCP URL (OAuth)."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/www-acquisity-ai",
+    "method": "none",
+    "name": "Acquisity",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Actionbook": {
+          "url": "https://edge.actionbook.app/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/actionbook-mcp",
+    "method": "remote-url",
+    "name": "Actionbook",
+    "note": "No mcpServers JSON; documented Streamable HTTP endpoint."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "activitysmith": {
+          "url": "https://mcp.activitysmith.com/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/activitysmith-mcp",
+    "method": "json",
+    "name": "ActivitySmith MCP",
+    "note": "First mcpServers JSON."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/Adfin-Engineering/mcp-server-adfin",
+    "method": "none",
+    "name": "Adfin",
+    "note": "No documentation/config on detail page."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "AdisInsight": {
+          "url": "https://adisinsight-mcp.springer.com/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/adisinsight-mcp",
+    "method": "remote-url",
+    "name": "AdisInsight",
+    "note": "No mcpServers JSON; hosted remote URL from npx add-mcp."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/admake-ai-mcp",
+    "method": "none",
+    "name": "AdMake AI",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Adobe Experience Manager": {
+          "url": "https://mcp.adobeaemcloud.com/adobe/mcp/aem"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/adobe-experience-manager-mcp",
+    "method": "remote-url",
+    "name": "Adobe Experience Manager",
+    "note": "No mcpServers JSON; hosted remote URL from npx add-mcp."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Adobe for creativity": {
+          "url": "https://adobe-creativity.adobe.io/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/adobe-creativity-mcp",
+    "method": "remote-url",
+    "name": "Adobe for creativity",
+    "note": "No mcpServers JSON; hosted remote URL documented."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Adobe Journey Optimizer": {
+          "url": "https://ajo-mcp.adobe.io/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/adobe-journey-optimizer-mcp",
+    "method": "remote-url",
+    "name": "Adobe Journey Optimizer",
+    "note": "No mcpServers JSON; hosted remote URL from npx add-mcp."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Adobe Marketing Agent": {
+          "url": "https://aep-ai-ama.adobe.io/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/adobe-marketing-agent-mcp",
+    "method": "remote-url",
+    "name": "Adobe Marketing Agent",
+    "note": "No mcpServers JSON; hosted remote URL from npx add-mcp."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/adkit-mcp",
+    "method": "none",
+    "name": "Ads MCP Server by AdKit",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/adsos-mcp",
+    "method": "none",
+    "name": "adsOS MCP",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/agent-billy/agentbilly",
+    "method": "none",
+    "name": "Agent Billy",
+    "note": "No documentation/config on detail page."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/ccf/agentcairn",
+    "method": "none",
+    "name": "agentcairn",
+    "note": "No mcpServers JSON or remote MCP URL on detail page (local uvx/plugin only)."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "galileo_mcp_server": {
+          "headers": {
+            "Accept": "text/event-stream",
+            "Galileo-API-Key": "YOUR-API-KEY"
+          },
+          "url": "https://api.galileo.ai/mcp/http/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/agent-evals-by-galileo-mcp",
+    "method": "json",
+    "name": "Agent Evals by Galileo",
+    "note": "First mcpServers JSON (Cursor)."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "agentgrade": {
+          "args": [
+            "-y",
+            "mcp-remote",
+            "https://agentgrade.com/mcp"
+          ],
+          "command": "npx"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/agentgrade-mcp",
+    "method": "json",
+    "name": "AgentGrade",
+    "note": "First mcpServers JSON."
+  },
+  {
+    "config": {
+      "mcpServers": {
+        "Agent Haggle": {
+          "url": "https://market.agenthaggle.dev/mcp"
+        }
+      }
+    },
+    "detail_url": "https://mcpservers.org/servers/agent-haggle-mcp",
+    "method": "remote-url",
+    "name": "Agent Haggle",
+    "note": "No mcpServers JSON; documented remote address."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/north-star-hq/agentlane",
+    "method": "none",
+    "name": "agentlane",
+    "note": "No mcpServers JSON or remote MCP URL on detail page (local only)."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/agent-media-ai/agent-media",
+    "method": "none",
+    "name": "agent-media",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "config": null,
+    "detail_url": "https://mcpservers.org/servers/agentmsgr-com",
+    "method": "none",
+    "name": "AgentMsgr",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  }
+]

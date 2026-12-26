@@ -1,0 +1,190 @@
+[
+  {
+    "name": "Zen7-Payment-Agent",
+    "detail_url": "https://mcpservers.org/servers/zen7-labs/zen7-payment-agent",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "ZenML",
+    "detail_url": "https://mcpservers.org/servers/zenml-io/mcp-zenml",
+    "config": {
+      "mcpServers": {
+        "zenml": {
+          "command": "/usr/local/bin/uv",
+          "args": [
+            "run",
+            "path/to/server/zenml_server.py"
+          ],
+          "env": {
+            "LOGLEVEL": "WARNING",
+            "NO_COLOR": "1",
+            "ZENML_LOGGING_COLORS_DISABLED": "true",
+            "ZENML_LOGGING_VERBOSITY": "WARN",
+            "ZENML_ENABLE_RICH_TRACEBACK": "false",
+            "ZENML_MCP_PROFILE": "compact",
+            "ZENML_MCP_WRITE_POLICY": "read_write",
+            "PYTHONUNBUFFERED": "1",
+            "PYTHONIOENCODING": "UTF-8",
+            "ZENML_STORE_URL": "https://your-zenml-server-goes-here.com",
+            "ZENML_STORE_API_KEY": "your-api-key-here"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Zens AI",
+    "detail_url": "https://mcpservers.org/servers/zens-ai-mcp",
+    "config": {
+      "mcpServers": {
+        "Zens AI": {
+          "url": "https://zens.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Zensei MCP",
+    "detail_url": "https://mcpservers.org/servers/zensei-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Zeptap",
+    "detail_url": "https://mcpservers.org/servers/zeptap-mcp",
+    "config": {
+      "mcpServers": {
+        "Zeptap": {
+          "url": "http://127.0.0.1:47801/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Zerion API MCP",
+    "detail_url": "https://mcpservers.org/servers/zerion-api-mcp",
+    "config": {
+      "mcpServers": {
+        "zerion-api": {
+          "url": "https://developers.zerion.io/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Zernio MCP",
+    "detail_url": "https://mcpservers.org/servers/zernio-mcp",
+    "config": {
+      "mcpServers": {
+        "Zernio MCP": {
+          "url": "https://mcp.zernio.com/v2/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Zip1",
+    "detail_url": "https://mcpservers.org/servers/zip1-mcp",
+    "config": {
+      "mcpServers": {
+        "zip1": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "mcp-remote",
+            "https://zip1.io/mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "ZipRecruiter",
+    "detail_url": "https://mcpservers.org/servers/ziprecruiter-mcp",
+    "config": {
+      "mcpServers": {
+        "ZipRecruiter": {
+          "url": "https://api.ziprecruiter.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Zo",
+    "detail_url": "https://mcpservers.org/servers/zo-mcp",
+    "config": {
+      "mcpServers": {
+        "zo": {
+          "type": "http",
+          "url": "https://api.zo.computer/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (bearer <redacted> redacted in source view)."
+  },
+  {
+    "name": "Zocks",
+    "detail_url": "https://mcpservers.org/servers/zocks-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Zomato MCP",
+    "detail_url": "https://mcpservers.org/servers/zomato-mcp",
+    "config": {
+      "mcpServers": {
+        "zomato-mcp": {
+          "command": "npx",
+          "args": [
+            "mcp-remote",
+            "https://mcp-server.zomato.com/mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Zoom",
+    "detail_url": "https://mcpservers.org/servers/zoom-mcp",
+    "config": {
+      "mcpServers": {
+        "Zoom": {
+          "url": "https://mcp.zoom.us/mcp/zoom/streamable"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "zplflow",
+    "detail_url": "https://mcpservers.org/servers/zplflow-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  }
+]

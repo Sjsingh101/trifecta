@@ -1,0 +1,376 @@
+[
+  {
+    "name": "Debitura",
+    "detail_url": "https://mcpservers.org/servers/debitura-mcp",
+    "config": {
+      "mcpServers": {
+        "Debitura": {
+          "url": "https://mcp.debitura.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "name": "Debugg AI",
+    "detail_url": "https://mcpservers.org/servers/debugg-ai/debugg-ai-mcp",
+    "config": {
+      "mcpServers": {
+        "debugg-ai": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@debugg-ai/debugg-ai-mcp"
+          ],
+          "env": {
+            "DEBUGGAI_API_KEY": "your_api_key_here"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Decodo",
+    "detail_url": "https://mcpservers.org/servers/Decodo/decodo-mcp-server",
+    "config": {
+      "mcpServers": {
+        "Decodo": {
+          "url": "https://mcp.decodo.com/mcp",
+          "headers": {
+            "Authorization": "Bearer <api_key>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "DeepLedger: Bill MCP Server",
+    "detail_url": "https://mcpservers.org/servers/deepledger-bill-mcp-server",
+    "config": {
+      "mcpServers": {
+        "DeepLedger: Bill MCP Server": {
+          "url": "https://mcp.deepledger.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "name": "DeepLedger: QuickBooks Desktop and Enterprise MCP server",
+    "detail_url": "https://mcpservers.org/servers/deepledger-quickbooks-desktop-and-enterprise-mcp-server",
+    "config": {
+      "mcpServers": {
+        "DeepLedger: QuickBooks Desktop and Enterprise MCP server": {
+          "url": "https://mcp.deepledger.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "name": "DeepLedger — QuickBooks Online MCP Server",
+    "detail_url": "https://mcpservers.org/servers/deepledger-ai-integrations",
+    "config": {
+      "mcpServers": {
+        "deepledger": {
+          "url": "https://mcp.deepledger.ai/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Cursor)."
+  },
+  {
+    "name": "DeepResearch",
+    "detail_url": "https://mcpservers.org/servers/OctagonAI/octagon-deep-research-mcp",
+    "config": {
+      "mcpServers": {
+        "octagon-deep-research-mcp": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "octagon-deep-research-mcp@latest"
+          ],
+          "env": {
+            "OCTAGON_API_KEY": "YOUR_API_KEY_HERE"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "DeepWiki by Devin",
+    "detail_url": "https://mcpservers.org/servers/devin/deepwiki",
+    "config": {
+      "mcpServers": {
+        "deepwiki": {
+          "serverUrl": "https://mcp.deepwiki.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Devin Desktop)."
+  },
+  {
+    "name": "Defen.so",
+    "detail_url": "https://mcpservers.org/servers/1fancy/defen.so",
+    "config": null,
+    "method": "none",
+    "note": "Moved to Jikida; no mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Definely",
+    "detail_url": "https://mcpservers.org/servers/definely-mcp",
+    "config": {
+      "mcpServers": {
+        "Definely": {
+          "url": "https://mcp.app.definely.com/"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "delinea-mcp",
+    "detail_url": "https://mcpservers.org/servers/delinea-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "DemandBird",
+    "detail_url": "https://mcpservers.org/servers/demandbird-mcp",
+    "config": {
+      "mcpServers": {
+        "demandbird": {
+          "type": "http",
+          "url": "https://app.demandbird.com/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim; bearer placeholder redacted in source view."
+  },
+  {
+    "name": "Demo Magic",
+    "detail_url": "https://mcpservers.org/servers/demo-magic-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Demucs.net — AI Stem Splitter & Vocal Remover MCP",
+    "detail_url": "https://mcpservers.org/servers/demucs-net-stem-splitter",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "der die das – German noun genders (Lingviko)",
+    "detail_url": "https://mcpservers.org/servers/lingviko-com-der-die-das",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Descrybe Legal Engine",
+    "detail_url": "https://mcpservers.org/servers/descrybe-legal-engine-mcp",
+    "config": {
+      "mcpServers": {
+        "Descrybe Legal Engine": {
+          "url": "https://mcp.descrybe.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "DevCycle",
+    "detail_url": "https://mcpservers.org/servers/devcycle-mcp",
+    "config": {
+      "mcpServers": {
+        "DevCycle": {
+          "url": "https://mcp.devcycle.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "name": "DevHub",
+    "detail_url": "https://mcpservers.org/servers/devhub/devhub-cms-mcp",
+    "config": {
+      "mcpServers": {
+        "devhub_cms_mcp": {
+          "command": "uvx",
+          "args": [
+            "devhub-cms-mcp"
+          ],
+          "env": {
+            "DEVHUB_API_KEY": "YOUR_KEY_HERE",
+            "DEVHUB_API_SECRET": "YOUR_SECRET_HERE",
+            "DEVHUB_BASE_URL": "https://yourbrand.cloudfrontend.net"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Devopness",
+    "detail_url": "https://mcpservers.org/servers/devopness",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL; one-click install only."
+  },
+  {
+    "name": "DevRev Remote MCP",
+    "detail_url": "https://mcpservers.org/servers/devrev-mcp",
+    "config": {
+      "mcpServers": {
+        "DevRev Remote MCP": {
+          "url": "https://api.devrev.ai/mcp/v1"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "name": "DexPaprika",
+    "detail_url": "https://mcpservers.org/servers/coinpaprika/dexpaprika-mcp",
+    "config": {
+      "mcpServers": {
+        "dexpaprika": {
+          "command": "npx",
+          "args": [
+            "dexpaprika-mcp@latest"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Dice",
+    "detail_url": "https://mcpservers.org/servers/dice-mcp",
+    "config": {
+      "mcpServers": {
+        "Dice": {
+          "url": "https://mcp.dice.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Digits",
+    "detail_url": "https://mcpservers.org/servers/digits-mcp",
+    "config": {
+      "mcpServers": {
+        "Digits": {
+          "url": "https://api.digits.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Digma",
+    "detail_url": "https://mcpservers.org/servers/digma-ai/digma-mcp-server",
+    "config": {
+      "mcpServers": {
+        "digma": {
+          "url": "https://<DIGMA_API_URL>/mcp/DIGMA_API_TOKEN>/sse"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (placeholder URL as in source)."
+  },
+  {
+    "name": "DINO-X",
+    "detail_url": "https://mcpservers.org/servers/IDEA-Research/DINO-X-MCP",
+    "config": {
+      "mcpServers": {
+        "dinox-mcp": {
+          "url": "https://mcp.deepdataspace.com/mcp?key=your-api-key"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "DirectBooker",
+    "detail_url": "https://mcpservers.org/servers/directbooker-mcp",
+    "config": {
+      "mcpServers": {
+        "DirectBooker": {
+          "url": "https://www.directbooker.ai/claude"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted remote URL."
+  },
+  {
+    "name": "DMARC MCP Server",
+    "detail_url": "https://mcpservers.org/servers/dmarc-mcp-server",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL; setup behind sign-in."
+  },
+  {
+    "name": "Docker MCP Toolkit",
+    "detail_url": "https://mcpservers.org/servers/docker-mcp-toolkit",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "DocSpring",
+    "detail_url": "https://mcpservers.org/servers/docspring-mcp",
+    "config": {
+      "mcpServers": {
+        "docspring": {
+          "url": "https://mcp.docspring.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Cursor)."
+  },
+  {
+    "name": "DocuSeal",
+    "detail_url": "https://mcpservers.org/servers/docuseal-mcp",
+    "config": {
+      "mcpServers": {
+        "DocuSeal": {
+          "url": "https://docuseal.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  }
+]

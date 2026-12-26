@@ -1,0 +1,428 @@
+[
+  {
+    "name": "Taste Match",
+    "detail_url": "https://mcpservers.org/servers/taste-match-mcp",
+    "config": {
+      "mcpServers": {
+        "Taste Match": {
+          "url": "https://mcp.tastematch.io/"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Tavily",
+    "detail_url": "https://mcpservers.org/servers/tavily-mcp-server",
+    "config": {
+      "mcpServers": {
+        "tavily-remote-mcp": {
+          "command": "npx -y mcp-remote https://mcp.tavily.com/mcp/?tavilyApiKey=<your-api-key>",
+          "env": {}
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Tavimi",
+    "detail_url": "https://mcpservers.org/servers/tavimi-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "TechFabric",
+    "detail_url": "https://mcpservers.org/servers/techfabric-mcp",
+    "config": {
+      "mcpServers": {
+        "techfabric": {
+          "url": "https://www.techfabric.com/mcp"
+        },
+        "databricks-field-guide": {
+          "url": "https://databricks.techfabric.com/mcp"
+        },
+        "fabric": {
+          "url": "https://fabric.pro/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Teleprompter MCP",
+    "detail_url": "https://mcpservers.org/servers/teleprompter-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Telerivet MCP",
+    "detail_url": "https://mcpservers.org/servers/telerivet-mcp",
+    "config": {
+      "mcpServers": {
+        "Telerivet MCP": {
+          "url": "https://api.telerivet.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Telinfy MCP server",
+    "detail_url": "https://mcpservers.org/servers/telinfy-mcp-server-guide",
+    "config": {
+      "mcpServers": {
+        "telinfy": {
+          "serverUrl": "https://mcp.telinfy.com/sse"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "TempGuru Event Staffing",
+    "detail_url": "https://mcpservers.org/servers/kissmyabs32/tempguru-mcp",
+    "config": {
+      "mcpServers": {
+        "tempguru-event-staffing": {
+          "url": "https://mcp.tempguru.co/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "TemplateFox",
+    "detail_url": "https://mcpservers.org/servers/templatefox-mcp",
+    "config": {
+      "mcpServers": {
+        "templatefox": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@templatefox/mcp-server"
+          ],
+          "env": {
+            "TEMPLATEFOX_API_KEY": "sk_your_api_key_here"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Tencent Cloud COS MCP",
+    "detail_url": "https://mcpservers.org/servers/Tencent/cos-mcp",
+    "config": {
+      "mcpServers": {
+        "cos-mcp": {
+          "command": "npx",
+          "args": [
+            "cos-mcp",
+            "--Region=yourRegion",
+            "--Bucket=yourBucket",
+            "--SecretId=yourSecretId",
+            "--SecretKey=yourSecretKey",
+            "--DatasetName=yourDatasetname"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Tenvo MCP",
+    "detail_url": "https://mcpservers.org/servers/godeskflow/tenvo-mcp",
+    "config": {
+      "mcpServers": {
+        "godesk": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "godesk-mcp"
+          ],
+          "env": {
+            "GODESK_BROKER_URL": "http://127.0.0.1:7700",
+            "GODESK_BROKER_TOKEN": "paste-the-pairing-token-here"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Teradata",
+    "detail_url": "https://mcpservers.org/servers/Teradata/teradata-mcp-server",
+    "config": {
+      "mcpServers": {
+        "teradata": {
+          "command": "uvx",
+          "args": [
+            "teradata-mcp-server"
+          ],
+          "env": {
+            "DATABASE_URI": "teradata://<USERNAME>:<PASSWORD>@<HOST_URL>:1025/<USERNAME>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Terminal MCP",
+    "detail_url": "https://mcpservers.org/servers/elleryfamilia/terminal-mcp",
+    "config": {
+      "mcpServers": {
+        "terminal": {
+          "command": "terminal-mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Terraform MCP Server",
+    "detail_url": "https://mcpservers.org/servers/terraform-mcp-server",
+    "config": {
+      "mcpServers": {
+        "terraform": {
+          "command": "docker",
+          "args": [
+            "run",
+            "-i",
+            "--rm",
+            "-e",
+            "TFE_ADDRESS=<<PASTE_TFE_ADDRESS_HERE>>",
+            "-e",
+            "TFE_TOKEN=<redacted>",
+            "hashicorp/terraform-mcp-server:1.5.0"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (<redacted> redacted in source view)."
+  },
+  {
+    "name": "TestMu Embody",
+    "detail_url": "https://mcpservers.org/servers/testmu-embody-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "The Coin Daily Research",
+    "detail_url": "https://mcpservers.org/servers/the-coin-daily-research-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "The Influencer AI",
+    "detail_url": "https://mcpservers.org/servers/the-influencer-ai-mcp",
+    "config": {
+      "mcpServers": {
+        "The Influencer AI": {
+          "url": "https://www.theinfluencer.ai/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "The Next Race",
+    "detail_url": "https://mcpservers.org/servers/the-next-race-mcp",
+    "config": {
+      "mcpServers": {
+        "The Next Race": {
+          "url": "https://www.thenextrace.app/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Things MCP",
+    "detail_url": "https://mcpservers.org/servers/things-mcp",
+    "config": {
+      "mcpServers": {
+        "Things MCP": {
+          "url": "https://api.culturedcode.com/mcp-beta"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Third Bridge",
+    "detail_url": "https://mcpservers.org/servers/third-bridge-mcp",
+    "config": {
+      "mcpServers": {
+        "Third Bridge": {
+          "url": "https://ai.thirdbridge.com/mcp/sse"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Thirdweb",
+    "detail_url": "https://mcpservers.org/servers/thirdweb-dev/thirdweb-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "THIRI Chord Intelligence",
+    "detail_url": "https://mcpservers.org/servers/bluesprince/thiri-mcp",
+    "config": {
+      "mcpServers": {
+        "thiri": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@bluesprincemedia/thiri-mcp"
+          ],
+          "env": {
+            "THIRI_API_KEY": "sk_live_your_key"
+          }
+        },
+        "thiri-conductor": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@bluesprincemedia/thiri-mcp",
+            "thiri-conductor-mcp"
+          ],
+          "env": {
+            "THIRI_API_KEY": "sk_live_your_key"
+          }
+        },
+        "thiri-composition": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@bluesprincemedia/thiri-mcp",
+            "thiri-composition-mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Thor by Zenhub",
+    "detail_url": "https://mcpservers.org/servers/thor-by-zenhub-mcp",
+    "config": {
+      "mcpServers": {
+        "thor": {
+          "url": "https://app.thor.ai/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Three.js 3D Viewer",
+    "detail_url": "https://mcpservers.org/servers/three-js-3d-viewer-mcp",
+    "config": {
+      "mcpServers": {
+        "Three.js 3D Viewer": {
+          "url": "https://example-server.modelcontextprotocol.io/threejs/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "ThriftyOwl",
+    "detail_url": "https://mcpservers.org/servers/thriftyowl-money",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Thumbtack",
+    "detail_url": "https://mcpservers.org/servers/thumbtack-mcp",
+    "config": {
+      "mcpServers": {
+        "Thumbtack": {
+          "url": "https://mcp.thumbtack.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Ticketdesk AI MCP",
+    "detail_url": "https://mcpservers.org/servers/ticketdesk-ai-mcp",
+    "config": {
+      "mcpServers": {
+        "ticketdesk": {
+          "url": "https://api.ticketdesk.ai/mcp?apikey=<redacted>"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (<redacted> redacted in source view)."
+  },
+  {
+    "name": "TicketsData",
+    "detail_url": "https://mcpservers.org/servers/ticketsdata-mcp",
+    "config": {
+      "mcpServers": {
+        "TicketsData": {
+          "url": "https://mcp.ticketsdata.com/mcp/k/YOUR_MCP_API_KEY"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Ticket Tailor",
+    "detail_url": "https://mcpservers.org/servers/ticket-tailor-mcp",
+    "config": {
+      "mcpServers": {
+        "Ticket Tailor": {
+          "url": "https://mcp.tickettailor.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Tidal",
+    "detail_url": "https://mcpservers.org/servers/lucaperret/tidal-cli",
+    "config": {
+      "mcpServers": {
+        "Tidal": {
+          "url": "https://tidal-cli.lucaperret.ch/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  }
+]

@@ -1,0 +1,385 @@
+[
+  {
+    "name": "GitLab",
+    "detail_url": "https://mcpservers.org/servers/gitlab-mcp",
+    "config": {
+      "mcpServers": {
+        "GitLab": {
+          "url": "https://gitlab.com/api/v4/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "GiveReady",
+    "detail_url": "https://mcpservers.org/servers/gswardman/giveready",
+    "config": {
+      "mcpServers": {
+        "giveready": {
+          "command": "npx",
+          "args": [
+            "giveready-mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Glen",
+    "detail_url": "https://mcpservers.org/servers/glen-mcp",
+    "config": {
+      "mcpServers": {
+        "glen": {
+          "url": "https://mcp.tryglen.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Globalping",
+    "detail_url": "https://mcpservers.org/servers/jsdelivr/globalping-mcp-server",
+    "config": {
+      "mcpServers": {
+        "globalping": {
+          "url": "https://mcp.globalping.dev/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Globus",
+    "detail_url": "https://mcpservers.org/servers/globus/globus-mcp",
+    "config": {
+      "mcpServers": {
+        "globus-mcp": {
+          "command": "uvx",
+          "args": [
+            "globus-mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "glp1.health MCP: GLP-1 Prices, Reviews & FDA Safety",
+    "detail_url": "https://mcpservers.org/servers/glp1health-mcp-glp-1-prices-reviews-fda-safety",
+    "config": {
+      "mcpServers": {
+        "glp1-health": {
+          "url": "https://www.glp1.health/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "gluestack-ui MCP Server",
+    "detail_url": "https://mcpservers.org/servers/gluestack-ui-mcp-server",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Glypse",
+    "detail_url": "https://mcpservers.org/servers/glypse-mcp",
+    "config": {
+      "mcpServers": {
+        "glypse": {
+          "url": "https://mcp.glypse.ai/"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "gnucash-mcp",
+    "detail_url": "https://mcpservers.org/servers/ninetails-io/gnucash-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "GoCardless",
+    "detail_url": "https://mcpservers.org/servers/gocardless-mcp",
+    "config": {
+      "mcpServers": {
+        "GoCardless": {
+          "url": "https://mcp.gocardless.com"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "GoDaddy",
+    "detail_url": "https://mcpservers.org/servers/godaddy-mcp",
+    "config": {
+      "mcpServers": {
+        "GoDaddy": {
+          "url": "https://api.godaddy.com/v1/domains/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "GoExtrovert",
+    "detail_url": "https://mcpservers.org/servers/goextrovert-mcp",
+    "config": null,
+    "method": "none",
+    "note": "Address only shown in app; no concrete URL."
+  },
+  {
+    "name": "GOJI MCP",
+    "detail_url": "https://mcpservers.org/servers/goji-mcp",
+    "config": {
+      "mcpServers": {
+        "goji": {
+          "type": "http",
+          "url": "https://mcp.goji.agency/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Gologin MCP Server",
+    "detail_url": "https://mcpservers.org/servers/gologinapp/gologin-mcp",
+    "config": {
+      "mcpServers": {
+        "gologin-mcp": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "gologin-mcp"
+          ],
+          "env": {
+            "API_TOKEN": "your-gologin-api-token-here"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Goodnotes",
+    "detail_url": "https://mcpservers.org/servers/goodnotes-mcp",
+    "config": {
+      "mcpServers": {
+        "Goodnotes": {
+          "url": "https://claude-mcp-api.ml.goodnotes.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Google Ads MCP Server by AdKit",
+    "detail_url": "https://mcpservers.org/servers/google-ads-mcp-server-by-adkit",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Google Cloud BigQuery",
+    "detail_url": "https://mcpservers.org/servers/bigquery-mcp",
+    "config": {
+      "mcpServers": {
+        "Google Cloud BigQuery": {
+          "url": "https://bigquery.googleapis.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Google Cloud MCP",
+    "detail_url": "https://mcpservers.org/servers/gcloud-mcp",
+    "config": null,
+    "method": "none",
+    "note": "Snippet without mcpServers wrapper; no remote URL."
+  },
+  {
+    "name": "Google Cloud Run",
+    "detail_url": "https://mcpservers.org/servers/GoogleCloudPlatform/cloud-run-mcp",
+    "config": {
+      "mcpServers": {
+        "cloud-run": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@google-cloud/cloud-run-mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers fragment wrapped in outer object."
+  },
+  {
+    "name": "Google Compute Engine",
+    "detail_url": "https://mcpservers.org/servers/google-compute-engine-mcp",
+    "config": {
+      "mcpServers": {
+        "Google Compute Engine": {
+          "url": "https://compute.googleapis.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Google MCP Servers",
+    "detail_url": "https://mcpservers.org/servers/google/mcp",
+    "config": null,
+    "method": "none",
+    "note": "Collection page; no single config or endpoint."
+  },
+  {
+    "name": "Google Search Console by Loopthink",
+    "detail_url": "https://mcpservers.org/servers/google-search-console-by-loopthink-mcp",
+    "config": null,
+    "method": "none",
+    "note": "Workspace connector URL only; no concrete URL."
+  },
+  {
+    "name": "Google Search Console & GA4 MCP by Ryze AI",
+    "detail_url": "https://mcpservers.org/servers/reddit-ads-tiktok-ads-linkedin-ads-mcp-by-ryze-ai",
+    "config": {
+      "mcpServers": {
+        "ryze": {
+          "url": "https://connector.get-ryze.ai/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "GoPluto AI MCP",
+    "detail_url": "https://mcpservers.org/servers/gopluto-ai-mcp",
+    "config": {
+      "mcpServers": {
+        "gopluto": {
+          "url": "https://api.gopluto.ai/mcp",
+          "headers": {
+            "gopluto-api-key": "YOUR_API_KEY"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "gotoHuman",
+    "detail_url": "https://mcpservers.org/servers/gotohuman/gotohuman-mcp-server",
+    "config": {
+      "mcpServers": {
+        "gotoHuman": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@gotohuman/mcp-server"
+          ],
+          "env": {
+            "GOTOHUMAN_API_KEY": "your-api-key"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Grafana",
+    "detail_url": "https://mcpservers.org/servers/grafana/mcp-grafana",
+    "config": {
+      "mcpServers": {
+        "grafana": {
+          "command": "uvx",
+          "args": [
+            "mcp-grafana"
+          ],
+          "env": {
+            "GRAFANA_URL": "http://localhost:3000",
+            "GRAFANA_SERVICE_ACCOUNT_TOKEN": "<your service account token>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Grain",
+    "detail_url": "https://mcpservers.org/servers/grain-mcp",
+    "config": {
+      "mcpServers": {
+        "Grain": {
+          "url": "https://api.grain.com/_/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "graine qui pousse",
+    "detail_url": "https://mcpservers.org/servers/graine-qui-pousse-mcp",
+    "config": {
+      "mcpServers": {
+        "graine qui pousse": {
+          "url": "https://mcp.grainequipousse.fr/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Granola MCP",
+    "detail_url": "https://mcpservers.org/servers/granola-mcp",
+    "config": {
+      "mcpServers": {
+        "Granola MCP": {
+          "url": "https://mcp.granola.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Granted",
+    "detail_url": "https://mcpservers.org/servers/granted-mcp",
+    "config": {
+      "mcpServers": {
+        "Granted": {
+          "url": "https://grantedai.com/api/mcp/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  }
+]

@@ -1,0 +1,412 @@
+[
+  {
+    "name": "Minter.io Social Media Analytics",
+    "detail_url": "https://mcpservers.org/servers/minter-io-mcp",
+    "config": {
+      "mcpServers": {
+        "Minter.io Social Media Analytics": {
+          "url": "https://minter.io/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Mintlify",
+    "detail_url": "https://mcpservers.org/servers/mintlify-mcp",
+    "config": {
+      "mcpServers": {
+        "Mintlify": {
+          "url": "https://mcp.mintlify.com"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "minware mcp",
+    "detail_url": "https://mcpservers.org/servers/minware-mcp",
+    "config": {
+      "mcpServers": {
+        "minware": {
+          "url": "https://app.minware.com/api/mcp",
+          "auth": {
+            "CLIENT_ID": "https://cursor.com/oauth/mcp-client.json",
+            "scopes": [
+              "read:reports",
+              "write:reports",
+              "offline_access"
+            ]
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Mirabase",
+    "detail_url": "https://mcpservers.org/servers/mirabase/mirabase",
+    "config": {
+      "mcpServers": {
+        "Mirabase": {
+          "url": "https://api.mirabase.io/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Miro",
+    "detail_url": "https://mcpservers.org/servers/miro-mcp",
+    "config": {
+      "mcpServers": {
+        "Miro": {
+          "url": "https://mcp.miro.com/"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Mixpanel",
+    "detail_url": "https://mcpservers.org/servers/mixpanel-mcp",
+    "config": {
+      "mcpServers": {
+        "Mixpanel": {
+          "url": "https://mcp.mixpanel.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Mobbin",
+    "detail_url": "https://mcpservers.org/servers/mobbin-mcp",
+    "config": {
+      "mcpServers": {
+        "Mobbin": {
+          "url": "https://api.mobbin.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Mobile Text Alerts SMS",
+    "detail_url": "https://mcpservers.org/servers/mobile-text-alerts-sms-mcp",
+    "config": {
+      "mcpServers": {
+        "Mobile Text Alerts SMS": {
+          "url": "https://mcp.mobile-text-alerts.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Mobiscroll MCP",
+    "detail_url": "https://mcpservers.org/servers/mobiscroll-mcp",
+    "config": {
+      "mcpServers": {
+        "mobiscroll": {
+          "type": "http",
+          "url": "https://mcp.mobiscroll.com/"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Mojobase MCP",
+    "detail_url": "https://mcpservers.org/servers/mojobase-mcp",
+    "config": {
+      "mcpServers": {
+        "Mojobase MCP": {
+          "url": "https://app.mojobase.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Molyin",
+    "detail_url": "https://mcpservers.org/servers/molyin-mcp",
+    "config": {
+      "mcpServers": {
+        "Molyin": {
+          "url": "https://molyin.com/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Monoscope",
+    "detail_url": "https://mcpservers.org/servers/monoscope-mcp",
+    "config": {
+      "mcpServers": {
+        "monoscope": {
+          "url": "https://api.monoscope.tech/api/v1/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Monte Carlo",
+    "detail_url": "https://mcpservers.org/servers/monte-carlo-mcp",
+    "config": {
+      "mcpServers": {
+        "Monte Carlo": {
+          "url": "https://mcp.getmontecarlo.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Moody's",
+    "detail_url": "https://mcpservers.org/servers/moodys-mcp",
+    "config": {
+      "mcpServers": {
+        "Moody's": {
+          "url": "https://api.moodys.com/genai-ready-data/m1/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Morningstar",
+    "detail_url": "https://mcpservers.org/servers/morningstar-mcp",
+    "config": {
+      "mcpServers": {
+        "Morningstar": {
+          "url": "https://mcp.morningstar.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "MoSPI",
+    "detail_url": "https://mcpservers.org/servers/mospi-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "MotherDuck",
+    "detail_url": "https://mcpservers.org/servers/motherduckdb/mcp-server-motherduck",
+    "config": {
+      "mcpServers": {
+        "DuckDB (in-memory, r/w)": {
+          "command": "uvx",
+          "args": [
+            "mcp-server-motherduck",
+            "--db-path",
+            ":memory:",
+            "--read-write",
+            "--allow-switch-databases"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Motion Creative Analytics",
+    "detail_url": "https://mcpservers.org/servers/motion-mcp",
+    "config": {
+      "mcpServers": {
+        "Motion Creative Analytics": {
+          "url": "https://projects.motionapp.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "MrScraper",
+    "detail_url": "https://mcpservers.org/servers/mrscraper-com/mrscraper-mcp",
+    "config": {
+      "mcpServers": {
+        "mrscraper": {
+          "url": "https://mcp.mrscraper.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "MSCI",
+    "detail_url": "https://mcpservers.org/servers/msci-mcp",
+    "config": {
+      "mcpServers": {
+        "MSCI": {
+          "url": "https://mcp.msci.com/mcp/v1.0/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "MT Newswires",
+    "detail_url": "https://mcpservers.org/servers/mt-newswires-mcp",
+    "config": {
+      "mcpServers": {
+        "MT Newswires": {
+          "url": "https://mcp.mtnewswires.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Mureka",
+    "detail_url": "https://mcpservers.org/servers/SkyworkAI/Mureka-mcp",
+    "config": {
+      "mcpServers": {
+        "Mureka": {
+          "command": "uvx",
+          "args": [
+            "mureka-mcp"
+          ],
+          "env": {
+            "MUREKA_API_KEY": "<insert-your-api-key-here>",
+            "MUREKA_API_URL": "https://api.mureka.ai",
+            "TIME_OUT_SECONDS": "300"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Muumuu Domain",
+    "detail_url": "https://mcpservers.org/servers/muumuu-domain-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "MyBestSim eSIM Comparator",
+    "detail_url": "https://mcpservers.org/servers/mybestsim-esim-comparator-mcp",
+    "config": {
+      "mcpServers": {
+        "MyBestSim eSIM Comparator": {
+          "url": "https://mcp.mybestsim.com/claude/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Mycorr",
+    "detail_url": "https://mcpservers.org/servers/mycorr-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "MyMemoryBank",
+    "detail_url": "https://mcpservers.org/servers/mymemorybank-mcp",
+    "config": {
+      "mcpServers": {
+        "memorybank": {
+          "type": "http",
+          "url": "https://mymemorybank.app/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Nace (Drex): PDF parsing, document extraction and calibrated decisions",
+    "detail_url": "https://mcpservers.org/servers/nace-ai/nace-mcp-npm",
+    "config": {
+      "mcpServers": {
+        "nace": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@nace-ai/mcp"
+          ],
+          "env": {
+            "NACE_API_KEY": "nace_sk_..."
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Narsil MCP",
+    "detail_url": "https://mcpservers.org/servers/postrv/narsil-mcp",
+    "config": {
+      "mcpServers": {
+        "narsil-mcp": {
+          "command": "narsil-mcp",
+          "args": [
+            "--repos",
+            ".",
+            "--git",
+            "--call-graph"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Navan",
+    "detail_url": "https://mcpservers.org/servers/navan-mcp",
+    "config": {
+      "mcpServers": {
+        "Navan": {
+          "url": "https://mcp.navan.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "NAVI Protocol MCP",
+    "detail_url": "https://mcpservers.org/servers/naviprotocol/mcp",
+    "config": {
+      "mcpServers": {
+        "navi-protocol": {
+          "url": "https://open-api.naviprotocol.io/api/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  }
+]

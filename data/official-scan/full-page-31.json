@@ -1,0 +1,395 @@
+[
+  {
+    "name": "Playwright MCP",
+    "detail_url": "https://mcpservers.org/servers/playwright-mcp-server",
+    "config": {
+      "mcpServers": {
+        "playwright": {
+          "command": "npx",
+          "args": [
+            "@playwright/mcp@latest"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Ploi Cloud",
+    "detail_url": "https://mcpservers.org/servers/ploi-cloud-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "plori",
+    "detail_url": "https://mcpservers.org/servers/plori-ai/plori",
+    "config": {
+      "mcpServers": {
+        "plori": {
+          "url": "https://api.plori.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Plugged.in",
+    "detail_url": "https://mcpservers.org/servers/VeriTeknik/pluggedin-mcp-proxy",
+    "config": {
+      "mcpServers": {
+        "pluggedin": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@pluggedin/pluggedin-mcp-proxy@latest"
+          ],
+          "env": {
+            "PLUGGEDIN_API_KEY": "YOUR_API_KEY"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "PocketSmith Read-only",
+    "detail_url": "https://mcpservers.org/servers/pocketsmith-read-only-mcp",
+    "config": {
+      "mcpServers": {
+        "PocketSmith Read-only": {
+          "url": "https://mcp-readonly.pocketsmith.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Pokemon TCG Restock Alerts - bujusjujus",
+    "detail_url": "https://mcpservers.org/servers/pokemon-tcg-restock-alerts-bujusjujus-mcp",
+    "config": {
+      "mcpServers": {
+        "bujusjujus": {
+          "type": "http",
+          "url": "https://bujusjuj.us/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Polar Analytics",
+    "detail_url": "https://mcpservers.org/servers/polar-analytics-mcp",
+    "config": {
+      "mcpServers": {
+        "Polar Analytics": {
+          "url": "https://api.polaranalytics.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Polylane",
+    "detail_url": "https://mcpservers.org/servers/polylane-com-developers",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Polymarket Scan MCP",
+    "detail_url": "https://mcpservers.org/servers/polymarket-scan-mcp",
+    "config": {
+      "mcpServers": {
+        "polymarketscan": {
+          "url": "https://mcp.polymarketscan.org/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "PopNow",
+    "detail_url": "https://mcpservers.org/servers/popnow-ai/popnow-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "PostAgent",
+    "detail_url": "https://mcpservers.org/servers/postagent-mcp",
+    "config": {
+      "mcpServers": {
+        "PostAgent": {
+          "url": "https://api.postagent.sh/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "PostalDataPI MCP Server",
+    "detail_url": "https://mcpservers.org/servers/postaldatapi/postaldatapi-mcp",
+    "config": {
+      "mcpServers": {
+        "postaldatapi": {
+          "command": "postaldatapi-mcp",
+          "env": {
+            "POSTALDATAPI_KEY": "your_api_key_here"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Postdom",
+    "detail_url": "https://mcpservers.org/servers/postdom-mcp",
+    "config": {
+      "mcpServers": {
+        "Postdom": {
+          "url": "https://api.postdom.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "PostEverywhere",
+    "detail_url": "https://mcpservers.org/servers/posteverywhere-mcp",
+    "config": {
+      "mcpServers": {
+        "PostEverywhere": {
+          "url": "https://mcp.posteverywhere.ai"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "PostFast",
+    "detail_url": "https://mcpservers.org/servers/postfa-st-api-integrations-mcp",
+    "config": {
+      "mcpServers": {
+        "postfast": {
+          "type": "stdio",
+          "command": "npx",
+          "args": [
+            "-y",
+            "postfast-mcp"
+          ],
+          "env": {
+            "POSTFAST_API_KEY": "your-api-key-here"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "PostHog MCP",
+    "detail_url": "https://mcpservers.org/servers/PostHog/mcp",
+    "config": {
+      "mcpServers": {
+        "PostHog MCP": {
+          "url": "https://mcp.posthog.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Postiz MCP",
+    "detail_url": "https://mcpservers.org/servers/postiz-mcp",
+    "config": {
+      "mcpServers": {
+        "Postiz MCP": {
+          "url": "https://mcp.postiz.com/mcp-oauth-dynamic"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Postman",
+    "detail_url": "https://mcpservers.org/servers/postmanlabs/postman-api-mcp",
+    "config": {
+      "mcpServers": {
+        "Postman": {
+          "url": "https://mcp.postman.com/minimal"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "PostPlanify",
+    "detail_url": "https://mcpservers.org/servers/postplanify",
+    "config": {
+      "mcpServers": {
+        "PostPlanify": {
+          "url": "https://api.postplanify.com/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Powerdrill",
+    "detail_url": "https://mcpservers.org/servers/powerdrillai/powerdrill-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "PQC KHEPRA MCP Server",
+    "detail_url": "https://mcpservers.org/servers/nouchix/pqc-khepra-mcp",
+    "config": {
+      "mcpServers": {
+        "khepra": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "mcp-remote",
+            "https://mcp.souhimbou.ai/sse"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "PredictLeads MCP",
+    "detail_url": "https://mcpservers.org/servers/predictleads-mcp",
+    "config": {
+      "mcpServers": {
+        "PredictLeads MCP": {
+          "url": "https://mcp.predictleads.com/"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Predis.ai Ad and Video Generator MCP",
+    "detail_url": "https://mcpservers.org/servers/predisai-ad-and-video-generator-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Privacy.com",
+    "detail_url": "https://mcpservers.org/servers/privacy-mcp",
+    "config": {
+      "mcpServers": {
+        "Privacy.com": {
+          "url": "https://mcp.privacy.com"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Process Street MCP Server",
+    "detail_url": "https://mcpservers.org/servers/process-street-mcp-server",
+    "config": {
+      "mcpServers": {
+        "process-street": {
+          "url": "https://mcp.process.st/",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Prompeteer",
+    "detail_url": "https://mcpservers.org/servers/prompeteer-ai-mcp",
+    "config": {
+      "mcpServers": {
+        "prompeteer": {
+          "command": "npx",
+          "args": [
+            "mcp-remote",
+            "https://prompeteer.ai/mcp/sse",
+            "--header",
+            "Authorization: Bearer <redacted>"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "PromptBase",
+    "detail_url": "https://mcpservers.org/servers/promptbase-mcp",
+    "config": {
+      "mcpServers": {
+        "PromptBase": {
+          "url": "https://promptbase.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Prompt Buddy",
+    "detail_url": "https://mcpservers.org/servers/prompt-buddy-mcp",
+    "config": {
+      "mcpServers": {
+        "prompt-buddy": {
+          "url": "https://mcp.prompt-buddy.io/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "PromptDNA",
+    "detail_url": "https://mcpservers.org/servers/promptdna-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "ProofAge",
+    "detail_url": "https://mcpservers.org/servers/proofage-mcp",
+    "config": {
+      "mcpServers": {
+        "proofage": {
+          "url": "https://app.proofage.net/mcp/admin"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  }
+]

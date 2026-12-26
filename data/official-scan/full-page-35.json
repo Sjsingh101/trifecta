@@ -1,0 +1,361 @@
+[
+  {
+    "name": "Search1API",
+    "detail_url": "https://mcpservers.org/servers/fatwang2/search1api-mcp",
+    "config": {
+      "mcpServers": {
+        "search1api": {
+          "url": "https://mcp.search1api.com/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (bearer <redacted> redacted in source view)."
+  },
+  {
+    "name": "Searcherries: AI Visibility & SEO",
+    "detail_url": "https://mcpservers.org/servers/searcherries-ai-visibility-seo-mcp",
+    "config": {
+      "mcpServers": {
+        "Searcherries: AI Visibility & SEO": {
+          "url": "https://app.searcherries.com/mcp/searcherries"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "SeatLayer",
+    "detail_url": "https://mcpservers.org/servers/seatlayer-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Sekai",
+    "detail_url": "https://mcpservers.org/servers/sekai-mcp",
+    "config": {
+      "mcpServers": {
+        "sekai": {
+          "url": "https://mcp.sekai.ai/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Selfstorming",
+    "detail_url": "https://mcpservers.org/servers/selfstorming-mcp",
+    "config": {
+      "mcpServers": {
+        "Selfstorming": {
+          "url": "https://www.selfstorming.com/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Seline Analytics",
+    "detail_url": "https://mcpservers.org/servers/seline-analytics-mcp",
+    "config": {
+      "mcpServers": {
+        "seline": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@seline-analytics/mcp",
+            "sln_your_api_key"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "sellerfox MCP",
+    "detail_url": "https://mcpservers.org/servers/sellerfox-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Seller Labs Amazon MCP",
+    "detail_url": "https://mcpservers.org/servers/seller-labs-amazon-mcp",
+    "config": {
+      "mcpServers": {
+        "Seller Labs Amazon MCP": {
+          "url": "https://ignite-api.sellerlabs.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Semgrep",
+    "detail_url": "https://mcpservers.org/servers/semgrep/mcp",
+    "config": {
+      "mcpServers": {
+        "semgrep": {
+          "command": "uvx",
+          "args": [
+            "semgrep-mcp"
+          ],
+          "env": {
+            "SEMGREP_APP_TOKEN": "<token>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Semrush",
+    "detail_url": "https://mcpservers.org/servers/semrush-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Send",
+    "detail_url": "https://mcpservers.org/servers/send-mcp",
+    "config": {
+      "mcpServers": {
+        "Send": {
+          "url": "https://www.send.co/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Sendlet",
+    "detail_url": "https://mcpservers.org/servers/sendlet-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL; only private per-recipient endpoint example."
+  },
+  {
+    "name": "SendLettersOnline.co.uk",
+    "detail_url": "https://mcpservers.org/servers/sendlettersonlinecouk-mcp",
+    "config": {
+      "mcpServers": {
+        "send-letters-online": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "mcp-remote",
+            "https://sendlettersonline.co.uk/api/mcp",
+            "--header",
+            "Authorization: Bearer ${API_KEY}"
+          ],
+          "env": {
+            "API_KEY": "YOUR_API_KEY"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Sendmux Email MCP",
+    "detail_url": "https://mcpservers.org/servers/sendmux-email-mcp",
+    "config": {
+      "mcpServers": {
+        "qubrics-docs": {
+          "url": "https://qubrics.com/docs/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Senpi \u2014 AI Quant",
+    "detail_url": "https://mcpservers.org/servers/senpi-ai-quant-mcp",
+    "config": {
+      "mcpServers": {
+        "senpi-agent": {
+          "url": "https://mcp.senpi.ai/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Sensefold",
+    "detail_url": "https://mcpservers.org/servers/sensefold-mcp",
+    "config": {
+      "mcpServers": {
+        "Sensefold": {
+          "url": "https://api.sensefold.app/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Sentry MCP",
+    "detail_url": "https://mcpservers.org/servers/sentry-mcp-server",
+    "config": {
+      "mcpServers": {
+        "sentry": {
+          "command": "sentry",
+          "args": [
+            "mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Sequenzy MCP",
+    "detail_url": "https://mcpservers.org/servers/sequenzy/mcp",
+    "config": {
+      "mcpServers": {
+        "sequenzy": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@sequenzy/mcp"
+          ],
+          "env": {
+            "SEQUENZY_API_KEY": "seq_user_your_key_here"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "SerpApi MCP",
+    "detail_url": "https://mcpservers.org/servers/serpapi/serpapi-mcp",
+    "config": {
+      "mcpServers": {
+        "serpapi": {
+          "type": "http",
+          "url": "https://mcp.serpapi.com/YOUR_SERPAPI_API_KEY/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "SessionKeeper",
+    "detail_url": "https://mcpservers.org/servers/sessionkeeper-mcp",
+    "config": {
+      "mcpServers": {
+        "SessionKeeper": {
+          "url": "https://api.sessionkeeper.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Sextant Web - GEO for AI Answers, SEO Ranking, and Website Analytics",
+    "detail_url": "https://mcpservers.org/servers/sextantweb-com",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Shapes",
+    "detail_url": "https://mcpservers.org/servers/shapes-mcp",
+    "config": {
+      "mcpServers": {
+        "Shapes": {
+          "url": "https://mcp.shapes.co/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Sherpa",
+    "detail_url": "https://mcpservers.org/servers/sherpa-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Shiftlog MCP",
+    "detail_url": "https://mcpservers.org/servers/shiftlog-mcp",
+    "config": {
+      "mcpServers": {
+        "Shiftlog MCP": {
+          "url": "https://shiftlog.it/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "SHIP",
+    "detail_url": "https://mcpservers.org/servers/ship-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Shippy MCP",
+    "detail_url": "https://mcpservers.org/servers/shippy-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No documentation available; no mcpServers JSON or documented remote URL."
+  },
+  {
+    "name": "@shipsite/mcp",
+    "detail_url": "https://mcpservers.org/servers/shipsitemcp",
+    "config": null,
+    "method": "none",
+    "note": "No documentation available; no mcpServers JSON or documented remote URL."
+  },
+  {
+    "name": "Shipyard",
+    "detail_url": "https://mcpservers.org/servers/shipyard/shipyard-cli",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Shopify",
+    "detail_url": "https://mcpservers.org/servers/shopify-mcp",
+    "config": {
+      "mcpServers": {
+        "Shopify": {
+          "url": "https://setup.shopify.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Shopify Dev",
+    "detail_url": "https://mcpservers.org/servers/Shopify/dev-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No documentation available; no mcpServers JSON or documented remote URL."
+  }
+]

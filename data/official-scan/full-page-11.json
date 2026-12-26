@@ -1,0 +1,439 @@
+[
+  {
+    "name": "Currents",
+    "detail_url": "https://mcpservers.org/servers/currents-dev/currents-mcp",
+    "config": {
+      "mcpServers": {
+        "currents": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@currents/mcp"
+          ],
+          "env": {
+            "CURRENTS_API_KEY": "your-api-key"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Cursor)."
+  },
+  {
+    "name": "cve.now",
+    "detail_url": "https://mcpservers.org/servers/sazabi/cve.now",
+    "config": {
+      "mcpServers": {
+        "cve-now": {
+          "url": "https://mcp.cve.now/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Cursor)."
+  },
+  {
+    "name": "Cycode",
+    "detail_url": "https://mcpservers.org/servers/cycodehq/cycode-cli",
+    "config": {
+      "mcpServers": {
+        "cycode": {
+          "command": "cycode",
+          "args": [
+            "mcp"
+          ],
+          "env": {
+            "CYCODE_CLIENT_ID": "your-cycode-id",
+            "CYCODE_CLIENT_SECRET": "your-cycode-secret-key",
+            "CYCODE_API_URL": "https://api.cycode.com",
+            "CYCODE_APP_URL": "https://app.cycode.com"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (stdio)."
+  },
+  {
+    "name": "Dacast MCP Live Stream Server",
+    "detail_url": "https://mcpservers.org/servers/dacast-inc/mcp-server-public",
+    "config": {
+      "mcpServers": {
+        "dacast": {
+          "command": "go",
+          "args": [
+            "run",
+            "github.com/Dacast-Inc/mcp-server-public@latest"
+          ],
+          "env": {
+            "DACAST_API_KEY": "DACAST API KEY HERE"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Dadan MCP",
+    "detail_url": "https://mcpservers.org/servers/dadan-io/dadan-sdk-integration",
+    "config": null,
+    "method": "none",
+    "note": "No documentation available on detail page."
+  },
+  {
+    "name": "DAISYS",
+    "detail_url": "https://mcpservers.org/servers/daisys-ai/daisys-mcp",
+    "config": {
+      "mcpServers": {
+        "daisys-mcp": {
+          "command": "uvx",
+          "args": [
+            "daisys-mcp"
+          ],
+          "env": {
+            "DAISYS_EMAIL": "{Your Daisys Email}",
+            "DAISYS_PASSWORD": "{Your Daisys Password}",
+            "DAISYS_BASE_STORAGE_PATH": "{Path where you want to store your audio files}"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Daloopa",
+    "detail_url": "https://mcpservers.org/servers/daloopa-mcp",
+    "config": {
+      "mcpServers": {
+        "Daloopa": {
+          "url": "https://mcp.daloopa.com/server/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Danube",
+    "detail_url": "https://mcpservers.org/servers/danube-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Dart",
+    "detail_url": "https://mcpservers.org/servers/its-dart/dart-mcp-server",
+    "config": {
+      "mcpServers": {
+        "Dart": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "dart-mcp-server@latest"
+          ],
+          "env": {
+            "DART_TOKEN": "dsa_..."
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Dash0",
+    "detail_url": "https://mcpservers.org/servers/dash0hq/mcp-dash0",
+    "config": {
+      "mcpServers": {
+        "dash0": {
+          "type": "streamableHttp",
+          "url": "{{endpoint_mcp}}",
+          "headers": {
+            "Authorization": "Bearer {{token}}"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Daski",
+    "detail_url": "https://mcpservers.org/servers/daski-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "name": "Databox MCP",
+    "detail_url": "https://mcpservers.org/servers/databox/databox-mcp",
+    "config": {
+      "mcpServers": {
+        "databox": {
+          "type": "http",
+          "url": "https://mcp.databox.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Claude Desktop)."
+  },
+  {
+    "name": "DataDoe",
+    "detail_url": "https://mcpservers.org/servers/deltologic/datadoe-mcp",
+    "config": {
+      "mcpServers": {
+        "datadoe": {
+          "url": "https://mcp.datadoe.com/mcp/v1",
+          "headers": {
+            "datadoe-mcp-key": "<YOUR_DATADOE_MCP_KEY>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "DataFast MCP",
+    "detail_url": "https://mcpservers.org/servers/datafast-mcp",
+    "config": {
+      "mcpServers": {
+        "datafast": {
+          "url": "https://datafa.st/api/mcp",
+          "headers": {
+            "Authorization": "Bearer ${env:DATAFAST_TOKEN}"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Cursor)."
+  },
+  {
+    "name": "DataGrout",
+    "detail_url": "https://mcpservers.org/servers/datagrout-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "DataGrout ClickUp MCP Server",
+    "detail_url": "https://mcpservers.org/servers/datagrout-clickup-mcp-server",
+    "config": {
+      "mcpServers": {
+        "DataGrout": {
+          "url": "https://gateway.datagrout.ai/servers/YOUR_UUID/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (bearer placeholder redacted in source view)."
+  },
+  {
+    "name": "DataGrout HubSpot Marketing MCP Server",
+    "detail_url": "https://mcpservers.org/servers/datagrout-hubspot-marketing-mcp-server",
+    "config": {
+      "mcpServers": {
+        "DataGrout": {
+          "url": "https://gateway.datagrout.ai/servers/YOUR_UUID/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (bearer placeholder redacted in source view)."
+  },
+  {
+    "name": "DataGrout Jira MCP Server",
+    "detail_url": "https://mcpservers.org/servers/datagrout-jira-mcp-server",
+    "config": {
+      "mcpServers": {
+        "DataGrout": {
+          "url": "https://gateway.datagrout.ai/servers/YOUR_UUID/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (bearer placeholder redacted in source view)."
+  },
+  {
+    "name": "DataGrout Notion MCP Server",
+    "detail_url": "https://mcpservers.org/servers/datagrout-notion-mcp-server",
+    "config": {
+      "mcpServers": {
+        "DataGrout": {
+          "url": "https://gateway.datagrout.ai/servers/YOUR_UUID/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (bearer placeholder redacted in source view)."
+  },
+  {
+    "name": "DataGrout Slack MCP Server",
+    "detail_url": "https://mcpservers.org/servers/datagrout-slack-mcp-server",
+    "config": {
+      "mcpServers": {
+        "DataGrout": {
+          "url": "https://gateway.datagrout.ai/servers/YOUR_UUID/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (bearer placeholder redacted in source view)."
+  },
+  {
+    "name": "Datalastic Vessel Tracking",
+    "detail_url": "https://mcpservers.org/servers/datalastic/mcp-server-datalastic",
+    "config": {
+      "mcpServers": {
+        "datalastic": {
+          "type": "http",
+          "url": "https://mcp.datalastic.com/mcp",
+          "headers": {
+            "X-Api-Key": "YOUR_API_KEY"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Cursor)."
+  },
+  {
+    "name": "Datasite",
+    "detail_url": "https://mcpservers.org/servers/datasite-mcp",
+    "config": {
+      "mcpServers": {
+        "Datasite": {
+          "url": "https://mcp.global.datasite.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "DataWorks",
+    "detail_url": "https://mcpservers.org/servers/aliyun/alibabacloud-dataworks-mcp-server",
+    "config": {
+      "mcpServers": {
+        "alibabacloud-dataworks-mcp-server": {
+          "command": "npx",
+          "args": [
+            "alibabacloud-dataworks-mcp-server"
+          ],
+          "env": {
+            "REGION": "your_dataworks_open_api_region_id_here",
+            "ALIBABA_CLOUD_ACCESS_KEY_ID": "your_alibaba_cloud_access_key_id",
+            "ALIBABA_CLOUD_ACCESS_KEY_SECRET": "your_alibaba_cloud_access_key_secret",
+            "TOOL_CATEGORIES": "optional_your_tool_categories_here_ex_UTILS",
+            "TOOL_NAMES": "optional_your_tool_names_here_ex_ListProjects"
+          },
+          "disabled": false,
+          "autoApprove": []
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (npm)."
+  },
+  {
+    "name": "Dawnguard",
+    "detail_url": "https://mcpservers.org/servers/dawnguard-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Day AI",
+    "detail_url": "https://mcpservers.org/servers/day-ai-mcp",
+    "config": {
+      "mcpServers": {
+        "Day AI": {
+          "url": "https://day.ai/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Day Off",
+    "detail_url": "https://mcpservers.org/servers/day-off-app",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "name": "D&B Risk Analytics",
+    "detail_url": "https://mcpservers.org/servers/dnb-risk-analytics-mcp",
+    "config": {
+      "mcpServers": {
+        "D&B Risk Analytics": {
+          "url": "https://agents.riskanalytics.dnb.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "dbt",
+    "detail_url": "https://mcpservers.org/servers/dbt-labs/dbt-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or remote MCP URL on detail page."
+  },
+  {
+    "name": "Deal.ai",
+    "detail_url": "https://mcpservers.org/servers/dealai-mcp",
+    "config": {
+      "mcpServers": {
+        "deal-ai": {
+          "url": "https://deal.ai/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim (Cursor)."
+  },
+  {
+    "name": "DealX",
+    "detail_url": "https://mcpservers.org/servers/DealExpress/mcp-server",
+    "config": {
+      "mcpServers": {
+        "dealx": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@dealx/mcp-server"
+          ],
+          "env": {
+            "DEALX_API_URL": "https://dealx.com.ua"
+          },
+          "disabled": false,
+          "autoApprove": []
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  }
+]

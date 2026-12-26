@@ -1,0 +1,417 @@
+[
+  {
+    "name": "Kaiva Bridge",
+    "detail_url": "https://mcpservers.org/servers/kaiva-bridge-mcp",
+    "config": {
+      "mcpServers": {
+        "Kaiva Bridge": {
+          "url": "https://api.kaiv.ai/api/bridge/manage/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Kamai MCP",
+    "detail_url": "https://mcpservers.org/servers/kamai-mcp",
+    "config": {
+      "mcpServers": {
+        "kamai": {
+          "command": "bun",
+          "args": [
+            "/path/to/kamai-mcp/src/local.ts"
+          ],
+          "env": {
+            "KAMAI_API_KEY": "...",
+            "MCP_API_BASE_URL": "https://mcp-api.kamai.io"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Kaption WhatsApp MCP",
+    "detail_url": "https://mcpservers.org/servers/kaptionai-com-mcp",
+    "config": {
+      "mcpServers": {
+        "whatsapp": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@kaptionai/mcp-extension@latest"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Katto",
+    "detail_url": "https://mcpservers.org/servers/katto-mcp",
+    "config": {
+      "mcpServers": {
+        "katto": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "katto-mcp"
+          ],
+          "env": {
+            "KATTO_API_KEY": "sk_live_..."
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Keboola",
+    "detail_url": "https://mcpservers.org/servers/keboola/keboola-mcp-server",
+    "config": {
+      "mcpServers": {
+        "keboola": {
+          "command": "uvx",
+          "args": [
+            "keboola_mcp_server --transport <transport>"
+          ],
+          "env": {
+            "KBC_STORAGE_API_URL": "https://connection.YOUR_REGION.keboola.com",
+            "KBC_BRANCH_ID": "your_branch_id_optional"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Kenko MCP by 3agenteers",
+    "detail_url": "https://mcpservers.org/servers/kenko-mcp-com",
+    "config": {
+      "mcpServers": {
+        "Kenko MCP by 3agenteers": {
+          "url": "https://kenko-mcp.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Ketryx",
+    "detail_url": "https://mcpservers.org/servers/ketryx-mcp",
+    "config": {
+      "mcpServers": {
+        "Ketryx": {
+          "url": "https://app.ketryx.com/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Kindora Funder Discovery",
+    "detail_url": "https://mcpservers.org/servers/kindora-funder-discovery-mcp",
+    "config": {
+      "mcpServers": {
+        "Kindora Funder Discovery": {
+          "url": "https://mcp.kindora.co/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Kirah",
+    "detail_url": "https://mcpservers.org/servers/kirah-local-services-mcp",
+    "config": {
+      "mcpServers": {
+        "Kirah": {
+          "url": "https://kirah.ai/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Kirat - Multi Model AI Council",
+    "detail_url": "https://mcpservers.org/servers/kirat-ai",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Kirja MCP Server",
+    "detail_url": "https://mcpservers.org/servers/kirja-mcp-server",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Klavis Strata",
+    "detail_url": "https://mcpservers.org/servers/klavis-strata-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Klaviyo",
+    "detail_url": "https://mcpservers.org/servers/klaviyo-mcp",
+    "config": {
+      "mcpServers": {
+        "Klaviyo": {
+          "url": "https://mcp.klaviyo.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Klever VM",
+    "detail_url": "https://mcpservers.org/servers/klever-io/mcp-klever-vm",
+    "config": {
+      "mcpServers": {
+        "klever-vm": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@klever/mcp-server"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Knit MCP",
+    "detail_url": "https://mcpservers.org/servers/getknit/knit-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Knowstash",
+    "detail_url": "https://mcpservers.org/servers/knowstash-mcp",
+    "config": {
+      "mcpServers": {
+        "knowstash": {
+          "url": "https://mcp.knowstash.ai/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "KnowSync AI",
+    "detail_url": "https://mcpservers.org/servers/knowsync-ai-mcp",
+    "config": {
+      "mcpServers": {
+        "knowsync": {
+          "url": "https://www.knowsync.ai/api/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>",
+            "X-User-Id": "your_user_id_here"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (bearer <redacted> redacted in source view)."
+  },
+  {
+    "name": "Kochava for Advertisers — Official MCP Server",
+    "detail_url": "https://mcpservers.org/servers/kochava-for-advertisers-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "kogiQA MCP Web Browser",
+    "detail_url": "https://mcpservers.org/servers/atagon-gmbh/kogiqa-mcp",
+    "config": {
+      "mcpServers": {
+        "kogiqa-browser": {
+          "command": "npx",
+          "args": [
+            "kogiqa-mcp@latest"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Kontent.ai",
+    "detail_url": "https://mcpservers.org/servers/kontent-ai/mcp-server",
+    "config": {
+      "mcpServers": {
+        "kontent-ai-multi": {
+          "command": "npx",
+          "args": [
+            "mcp-remote",
+            "http://localhost:3001/<environment-id>/mcp",
+            "--header",
+            "Authorization: Bearer <management-api-key>"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Koru MCP",
+    "detail_url": "https://mcpservers.org/servers/koru-mcp",
+    "config": {
+      "mcpServers": {
+        "koru": {
+          "command": "C:\\path\\to\\Koru\\koru-mcp.exe",
+          "args": [
+            "serve",
+            "--stdio"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "kosa8",
+    "detail_url": "https://mcpservers.org/servers/kosa8ai/kosa8-claude-plugin",
+    "config": {
+      "mcpServers": {
+        "kosa8-workspace": {
+          "command": "kosa8",
+          "args": [
+            "mcp",
+            "serve",
+            "--allow-mount",
+            "/Users/you/code/api:rw"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Krisp",
+    "detail_url": "https://mcpservers.org/servers/krisp-mcp",
+    "config": {
+      "mcpServers": {
+        "Krisp": {
+          "url": "https://mcp.krisp.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Kubernetes MCP Server",
+    "detail_url": "https://mcpservers.org/servers/blankcut/kubernetes-mcp-server",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "kubernetools MCP",
+    "detail_url": "https://mcpservers.org/servers/kubernetools/mcp-server",
+    "config": {
+      "mcpServers": {
+        "kubernetools": {
+          "url": "http://localhost:3000/?version=v1.36",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (bearer <redacted> redacted in source view)."
+  },
+  {
+    "name": "Kubeshark",
+    "detail_url": "https://mcpservers.org/servers/kubeshark-mcp",
+    "config": {
+      "mcpServers": {
+        "kubeshark": {
+          "command": "kubeshark",
+          "args": [
+            "mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Kubit",
+    "detail_url": "https://mcpservers.org/servers/kubit-ai/mcp-server",
+    "config": {
+      "mcpServers": {
+        "Kubit": {
+          "url": "https://mcp.kubit.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Kudosity MCP",
+    "detail_url": "https://mcpservers.org/servers/kudosity-mcp",
+    "config": {
+      "mcpServers": {
+        "kudosity": {
+          "command": "npx",
+          "args": [
+            "mcp-remote",
+            "https://developers.kudosity.com/mcp",
+            "--header",
+            "Authorization: Basic ${KUDOSITY_AUTH_HEADER}"
+          ],
+          "env": {
+            "KUDOSITY_AUTH_HEADER": "YOUR_BASE64_ENCODED_CREDENTIALS"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Kumbukum",
+    "detail_url": "https://mcpservers.org/servers/kumbukum-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Kurodyne Catalog",
+    "detail_url": "https://mcpservers.org/servers/kurodyne-catalog-mcp",
+    "config": {
+      "mcpServers": {
+        "Kurodyne Catalog": {
+          "url": "https://mcp.kurodyne.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  }
+]

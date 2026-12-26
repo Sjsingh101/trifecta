@@ -2,7 +2,7 @@
 
 Numbers from `VERIFICATION.md`. Re-run before posting: `python3 -m unittest discover -s tests -v && python3 scripts/scan_public.py` Repo/Pages URLs below are planned; confirm both resolve after publish, before posting. Don't post until Instinct's double-check agrees with Muse's verification.
 
-Verified: 15 documented individual configs, average 90.9/100. 14 of 15 unpinned (`npx -y` / `uvx`). Filesystem at home: 67/C. Filesystem (project-scoped) + fetch + GitHub: 51/D, trifecta complete. UI samples: safe 100/A, typical (filesystem at home + fetch + GitHub) 26/F, lethal 0/F, risky SKILL.md 34/F. 38/38 tests pass. Do not conflate 26/F (filesystem at home) with 51/D (filesystem project-scoped).
+Verified: full official servers scan from mcpservers.org/official — 1,364 listed (1,359 at scan start; the directory grew during the scan), all 46 listing pages and all 1,364 detail pages extracted, 1,009 documented configs scanned (511 first `mcpServers` JSON, 493 remote URL, 5 documented), 355 with no extractable config. Average 80.4/100, median 77, grades 218 A / 56 B / 714 C / 19 D / 2 F. 689/1,009 (68.3%) no visible auth in config text (OAuth caveat; 697 findings, multi-server configs), 734 (72.7%) two trifecta legs, 38 (3.8%) complete, 180 (17.8%) unpinned, 37 scored 100 including 1Password. Worst: Cloudinary 2/F (multi-server config, repeated no-auth), TechFabric 47/F. Also: 15 documented individual configs, average 90.9/100, 14 of 15 unpinned, filesystem at home 67/C, filesystem (project-scoped) + fetch + GitHub 51/D. 38/38 tests pass. Do not conflate 26/F (filesystem at home) with 51/D (filesystem project-scoped). Say all 1,364 listings were checked and 1,009 documented configs scanned — not that 1,364 configs were scanned.
 
 ---
 
@@ -10,31 +10,19 @@ Verified: 15 documented individual configs, average 90.9/100. 14 of 15 unpinned 
 
 Attach the 51/D report-card image. Links in the first comment.
 
-> I scanned 15 documented public MCP example configs.
-> Individually they averaged 90.9/100.
+> I scanned all 1,364 official MCP servers listed on mcpservers.org. 1,009 documented an extractable config. The other 355 did not, so there was no config to scan.
 >
-> Then I combined three common ones in one session: filesystem
-> (project-scoped), fetch, GitHub. Score: 51/100, grade D.
+> Average score: 80.4/100. Median: 77.
 >
-> That combination is Simon Willison's lethal trifecta. Private
-> data access. Untrusted content. A way to send data out. MCP
-> makes it easy to assemble one server at a time, and no single
-> server's README warns you about the session you built.
+> 689 of 1,009 configs (68%) show no visible authentication in the config text. Many remote servers use OAuth on first connect, so this does not mean those endpoints are open. It means the config you are about to paste does not show the auth model.
 >
-> Two other findings. 14 of the 15 configs install with
-> unpinned `npx -y` or `uvx`, so the tool list can change after
-> you approve it. Filesystem pointed at the home directory
-> scored 67/C. Home is where `.env` and `.ssh` live.
+> 734 configs (73%) already have two legs of Simon Willison's lethal trifecta: private data, untrusted content, external communication. Add one more server and the session can complete it. 38 configs (3.8%) complete all three on their own. 180 (18%) use unpinned installs.
 >
-> I built Trifecta to check this before connecting anything.
-> Paste an MCP config or SKILL.md. You get a score, the
-> trifecta legs present, and each finding with the exact config
-> line behind it. Static analysis only. Nothing stored, no
-> server contacted. It runs in the browser, as a GitHub
-> Action in CI, and from a GitHub issue.
+> 37 configs scored 100, including 1Password. Good configs exist. They are not the default.
 >
-> Link in comments. If it flags something wrong, tell me and I
-> will fix it.
+> I built Trifecta to check this before connecting anything. Paste an MCP config or SKILL.md. Score, trifecta legs, findings with the exact config line. Static analysis only, nothing stored. Browser, GitHub Action, or GitHub issue.
+>
+> Link in comments. If it flags something wrong, tell me and I will fix it.
 >
 > #MCP #AIAgents #LLMSecurity
 
@@ -42,13 +30,11 @@ First comment, immediately:
 
 > Try it: https://sjsingh101.github.io/trifecta/
 > Code (MIT): https://github.com/sjsingh101/trifecta
-> The 15 configs, with sources: https://github.com/sjsingh101/trifecta/blob/main/LEADERBOARD.md
-> Threat model: Simon Willison,
-> https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/
+> Official servers scan and leaderboard, with sources: https://github.com/sjsingh101/trifecta/blob/main/LEADERBOARD.md
+> Directory scanned: https://mcpservers.org/official
+> Threat model: Simon Willison, https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/
 >
-> Caveat: static analysis of config text. A clean score means no
-> known bad pattern was found. It is not an audit. Limitations
-> are in the README.
+> Caveat: all 1,364 listings checked; 1,009 documented configs scanned, 355 had no extractable config. Static analysis of config text. No visible auth in a config does not mean an endpoint is unauthenticated — many use OAuth on first connect. A clean score means no known bad pattern was found. It is not an audit. Limitations are in the README.
 
 ---
 
@@ -76,7 +62,7 @@ Filesystem pointed at the home directory scored 67/C. The examples make this eas
 
 The combined session is the real problem. 51/D with filesystem project-scoped. The UI sample with filesystem at home plus fetch plus GitHub scores 26/F. A safe sample scores 100/A, a deliberately lethal one 0/F, a risky SKILL.md 34/F.
 
-I also sampled official servers listed on mcpservers.org: 34 documented configs scanned out of 1,359 listed, average 80.0/100. 26 of 34 show no visible authentication in the config text. Many use OAuth on first connect, so that does not mean the endpoints are open. It means the documented config does not show the auth model, and from the config alone you cannot tell.
+I also scanned the official servers listed on mcpservers.org: all 1,364 listings checked, 1,009 documented configs scanned (355 had no extractable config), average 80.4/100, median 77. 689 of 1,009 (68.3%) show no visible authentication in the config text. Many use OAuth on first connect, so that does not mean the endpoints are open. It means the documented config does not show the auth model, and from the config alone you cannot tell. 734 configs (72.7%) already carry two trifecta legs, 38 (3.8%) complete all three on their own, and 180 (17.8%) use unpinned installs. 37 scored 100, including 1Password.
 
 Verification caught bugs in my own scanner before release, including a case where a password in a config could appear in a finding's evidence. Fixed, with a regression test. 38/38 tests pass. The verification record is in the repo, and the leaderboard numbers reproduce with one command.
 

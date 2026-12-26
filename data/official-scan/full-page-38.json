@@ -1,0 +1,370 @@
+[
+  {
+    "name": "SqueezeOS Market Intelligence",
+    "detail_url": "https://mcpservers.org/servers/squeezeos-market-intelligence-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Squish MCP Server",
+    "detail_url": "https://mcpservers.org/servers/squish-mcp-server",
+    "config": {
+      "mcpServers": {
+        "Squish MCP Server": {
+          "url": "https://api.squish.co/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "SS33 Skill Store",
+    "detail_url": "https://mcpservers.org/servers/ss33-ai-skills",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "SSH MCP Server",
+    "detail_url": "https://mcpservers.org/servers/hypnosis/ssh-mcp-server",
+    "config": {
+      "mcpServers": {
+        "ssh": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@hypnosis/ssh-mcp-server"
+          ],
+          "env": {
+            "SSH_PROFILES_FILE": "~/.claude/ssh-profiles.json"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Stack Overflow",
+    "detail_url": "https://mcpservers.org/servers/stackoverflow-mcp-server",
+    "config": {
+      "mcpServers": {
+        "stack-mcp-server": {
+          "command": "npx",
+          "args": [
+            "mcp-remote",
+            "mcp.stackoverflow.com"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "StackQL MCP Server",
+    "detail_url": "https://mcpservers.org/servers/stackql-mcp-server",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "StackSwap MCP",
+    "detail_url": "https://mcpservers.org/servers/stackswap-mcp",
+    "config": {
+      "mcpServers": {
+        "stackswap": {
+          "url": "https://stackswap.ai/api/mcp",
+          "transport": "http"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "StalkChain",
+    "detail_url": "https://mcpservers.org/servers/stalkchain-com-docs",
+    "config": {
+      "mcpServers": {
+        "StalkChain": {
+          "url": "https://data.stalkchain.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "StarRocks",
+    "detail_url": "https://mcpservers.org/servers/StarRocks/mcp-server-starrocks",
+    "config": {
+      "mcpServers": {
+        "mcp-server-starrocks": {
+          "url": "http://localhost:8000/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Statable",
+    "detail_url": "https://mcpservers.org/servers/statable-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Statiko — Telegram analytics",
+    "detail_url": "https://mcpservers.org/servers/statiko-telegram-analytics-mcp",
+    "config": {
+      "mcpServers": {
+        "Statiko — Telegram analytics": {
+          "url": "https://mcp.statiko.io/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Stay Partners",
+    "detail_url": "https://mcpservers.org/servers/stay-partners-mcp",
+    "config": {
+      "mcpServers": {
+        "Stay Partners": {
+          "url": "https://staypartners.io/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Steady MCP",
+    "detail_url": "https://mcpservers.org/servers/steady-mcp",
+    "config": {
+      "mcpServers": {
+        "Steady MCP": {
+          "url": "https://app.steady.space/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Stimulsoft Documentation MCP Server",
+    "detail_url": "https://mcpservers.org/servers/stimulsoft-documentation-mcp-server",
+    "config": {
+      "mcpServers": {
+        "stimulsoft-docs": {
+          "type": "http",
+          "url": "https://devs.stimulsoft.com/mcp-docs"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "StockCake MCP",
+    "detail_url": "https://mcpservers.org/servers/stockcake-mcp",
+    "config": {
+      "mcpServers": {
+        "StockCake MCP": {
+          "url": "https://stockcake.com/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Storybook MCP",
+    "detail_url": "https://mcpservers.org/servers/storybook-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Straddle",
+    "detail_url": "https://mcpservers.org/servers/straddle-mcp",
+    "config": {
+      "mcpServers": {
+        "straddle-docs": {
+          "url": "https://mcp.straddle.com/docs"
+        },
+        "straddle-api": {
+          "url": "https://mcp.straddle.com/mcp",
+          "headers": {
+            "Authorization": "Bearer ${env:STRADDLE_API_KEY}"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Strataigize MCP",
+    "detail_url": "https://mcpservers.org/servers/www-strataigize-com-auth-md",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Strava",
+    "detail_url": "https://mcpservers.org/servers/strava-mcp",
+    "config": {
+      "mcpServers": {
+        "Strava": {
+          "url": "https://mcp.strava.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Stripe MCP",
+    "detail_url": "https://mcpservers.org/servers/stripe-mcp-server",
+    "config": {
+      "mcpServers": {
+        "Stripe MCP": {
+          "url": "https://mcp.stripe.com"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "StubHub",
+    "detail_url": "https://mcpservers.org/servers/stubhub-mcp",
+    "config": {
+      "mcpServers": {
+        "StubHub": {
+          "url": "https://open-ai-app.stubhub.net/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Studocu",
+    "detail_url": "https://mcpservers.org/servers/studocu-mcp",
+    "config": {
+      "mcpServers": {
+        "studocu": {
+          "url": "https://agent-os-mcp.alpha.studocu.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Stytch",
+    "detail_url": "https://mcpservers.org/servers/stytch-mcp",
+    "config": {
+      "mcpServers": {
+        "Stytch": {
+          "url": "https://mcp.stytch.dev/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Subscribr MCP",
+    "detail_url": "https://mcpservers.org/servers/subscribr-mcp",
+    "config": {
+      "mcpServers": {
+        "Subscribr MCP": {
+          "url": "https://subscribr.ai/mcp/subscribr"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "SummaBooking",
+    "detail_url": "https://mcpservers.org/servers/summabooking-mcp",
+    "config": {
+      "mcpServers": {
+        "SummaBooking": {
+          "url": "https://app.summabooking.com/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Summer",
+    "detail_url": "https://mcpservers.org/servers/summer-mcp",
+    "config": {
+      "mcpServers": {
+        "Summer": {
+          "url": "https://api.gosummer.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Supabase MCP",
+    "detail_url": "https://mcpservers.org/servers/supabase-mcp-server",
+    "config": {
+      "mcpServers": {
+        "supabase": {
+          "type": "http",
+          "url": "https://mcp.supabase.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "superbot.gg",
+    "detail_url": "https://mcpservers.org/servers/superbotgg-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Superhuman Mail",
+    "detail_url": "https://mcpservers.org/servers/superhuman-mail-mcp",
+    "config": {
+      "mcpServers": {
+        "Superhuman Mail": {
+          "url": "https://mcp.mail.superhuman.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Superlist MCP Server",
+    "detail_url": "https://mcpservers.org/servers/superlist-mcp",
+    "config": {
+      "mcpServers": {
+        "Superlist MCP Server": {
+          "url": "https://app.superlist.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  }
+]

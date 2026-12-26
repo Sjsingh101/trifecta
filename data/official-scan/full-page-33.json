@@ -1,0 +1,371 @@
+[
+  {
+    "name": "Ranki.io SEO/AEO consultant",
+    "detail_url": "https://mcpservers.org/servers/1fancy/seo-aeo-audit-mcp-ranki",
+    "config": {
+      "mcpServers": {
+        "ranki": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@ranki.io/mcp"
+          ],
+          "env": {
+            "RANKI_API_KEY": "rk_live_..."
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "RapidOddsAPI MCP",
+    "detail_url": "https://mcpservers.org/servers/rapidoddsapi-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Rapidproxy",
+    "detail_url": "https://mcpservers.org/servers/rapidproxy-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Raygun",
+    "detail_url": "https://mcpservers.org/servers/MindscapeHQ/mcp-server-raygun",
+    "config": {
+      "mcpServers": {
+        "raygun": {
+          "url": "https://api.raygun.com/v3/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Razorpay",
+    "detail_url": "https://mcpservers.org/servers/razorpay-mcp",
+    "config": {
+      "mcpServers": {
+        "Razorpay": {
+          "url": "https://mcp.razorpay.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "RChilli MCP Hub",
+    "detail_url": "https://mcpservers.org/servers/rchillidevteam/rchilli-mcp-hub",
+    "config": {
+      "mcpServers": {
+        "RChilli MCP Hub": {
+          "url": "https://mcp.rchilli.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Reach MCP",
+    "detail_url": "https://mcpservers.org/servers/reach-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Readwise",
+    "detail_url": "https://mcpservers.org/servers/readwise-mcp",
+    "config": {
+      "mcpServers": {
+        "Readwise": {
+          "url": "https://mcp2.readwise.io/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "ReadyPermit",
+    "detail_url": "https://mcpservers.org/servers/galax-ai/readypermit-mcp",
+    "config": {
+      "mcpServers": {
+        "readypermit": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "readypermit-mcp"
+          ],
+          "env": {
+            "READYPERMIT_API_KEY": "your-buildability-api-key",
+            "MAPBOX_TOKEN": "your-mapbox-token"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Recap Raven",
+    "detail_url": "https://mcpservers.org/servers/recap-raven-mcp",
+    "config": {
+      "mcpServers": {
+        "Recap Raven": {
+          "url": "https://mcp.recapraven.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Reddit Ads MCP Server by AdKit",
+    "detail_url": "https://mcpservers.org/servers/reddit-ads-mcp-server-by-adkit",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Reduck MCP",
+    "detail_url": "https://mcpservers.org/servers/reduck-mcp",
+    "config": {
+      "mcpServers": {
+        "Reduck MCP": {
+          "url": "https://mcp.reduck.ai"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Reelier",
+    "detail_url": "https://mcpservers.org/servers/seldonframe/reelier",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Reepl MCP",
+    "detail_url": "https://mcpservers.org/servers/reepl-io/reepl-mcp-client",
+    "config": {
+      "mcpServers": {
+        "reepl": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "reepl-mcp-client",
+            "YOUR_TOKEN_HERE"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Reexpress",
+    "detail_url": "https://mcpservers.org/servers/ReexpressAI/reexpress_mcp_server",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Ref",
+    "detail_url": "https://mcpservers.org/servers/ref-tools/ref-tools-mcp",
+    "config": {
+      "mcpServers": {
+        "Ref": {
+          "url": "https://api.ref.tools/mcp?apiKey=<redacted>"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "RegiaBI",
+    "detail_url": "https://mcpservers.org/servers/regiabi-mcp",
+    "config": {
+      "mcpServers": {
+        "RegiaBI": {
+          "url": "https://bizintelligencechampions.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Releasebot",
+    "detail_url": "https://mcpservers.org/servers/releasebot-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "ReleasePad",
+    "detail_url": "https://mcpservers.org/servers/releasepad-mcp",
+    "config": {
+      "mcpServers": {
+        "releasepad": {
+          "url": "https://pro.releasepad.io/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Rember",
+    "detail_url": "https://mcpservers.org/servers/rember/rember-mcp",
+    "config": {
+      "mcpServers": {
+        "rember": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@getrember/mcp",
+            "--api-key=<redacted>"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "removebackgrounds.ai",
+    "detail_url": "https://mcpservers.org/servers/removebackgroundsai-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "RentCast API",
+    "detail_url": "https://mcpservers.org/servers/rentcast-api-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Resend Email",
+    "detail_url": "https://mcpservers.org/servers/mcp-send-email",
+    "config": {
+      "mcpServers": {
+        "resend": {
+          "url": "https://mcp.resend.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "RestockAlerts — Hermès Bag Restock Tracker",
+    "detail_url": "https://mcpservers.org/servers/restockalerts-hermes-bag-restock-tracker-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Resy",
+    "detail_url": "https://mcpservers.org/servers/resy-mcp",
+    "config": {
+      "mcpServers": {
+        "Resy": {
+          "url": "https://apigw.americanexpress.com/dining/v1/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "return0",
+    "detail_url": "https://mcpservers.org/servers/getreturn0/mcp",
+    "config": {
+      "mcpServers": {
+        "return0": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@return-0/mcp-server"
+          ],
+          "env": {
+            "RETURN0_API_KEY": "your-api-key-here"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Revelata deepKPI",
+    "detail_url": "https://mcpservers.org/servers/revelata-deepkpi-mcp",
+    "config": {
+      "mcpServers": {
+        "Revelata deepKPI": {
+          "url": "https://deepkpi-mcp.revelata.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Revise",
+    "detail_url": "https://mcpservers.org/servers/revise-mcp",
+    "config": {
+      "mcpServers": {
+        "Revise": {
+          "url": "https://mcp.revise.io/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Rillet",
+    "detail_url": "https://mcpservers.org/servers/rillet-mcp",
+    "config": {
+      "mcpServers": {
+        "Rillet": {
+          "url": "https://api.rillet.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Rivalize",
+    "detail_url": "https://mcpservers.org/servers/downshift/rivalize-mcp",
+    "config": {
+      "mcpServers": {
+        "rivalize": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@rivalize/mcp"
+          ],
+          "env": {
+            "RIVALIZE_API_KEY": "rk_live_..."
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  }
+]

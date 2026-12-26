@@ -1,0 +1,381 @@
+[
+  {
+    "name": "ViralSystem",
+    "detail_url": "https://mcpservers.org/servers/viralsystem-mcp",
+    "config": {
+      "mcpServers": {
+        "viralsystem": {
+          "url": "https://mcp.viralsystem.ai/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "VISO TRUST",
+    "detail_url": "https://mcpservers.org/servers/visotrust/viso-mcp-server",
+    "config": {
+      "mcpServers": {
+        "viso-mcp": {
+          "type": "streamable-http",
+          "url": "https://mcp.visotrust.com/mcp",
+          "headers": {
+            "Authorization": "Bearer <your-api-token>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Visual Sandbox",
+    "detail_url": "https://mcpservers.org/servers/visual-sandbox-mcp",
+    "config": {
+      "mcpServers": {
+        "Visual Sandbox": {
+          "url": "https://visualsandbox.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Vital Care Finder",
+    "detail_url": "https://mcpservers.org/servers/vital-care-finder-mcp",
+    "config": {
+      "mcpServers": {
+        "vital-care-finder": {
+          "url": "https://mcp.vital.io"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Vizbl",
+    "detail_url": "https://mcpservers.org/servers/vizbl-mcp",
+    "config": {
+      "mcpServers": {
+        "Vizbl": {
+          "url": "https://mcp.vizbl.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "vLEI.wiki MCP",
+    "detail_url": "https://mcpservers.org/servers/vleiwiki-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "VocalRemover MCP",
+    "detail_url": "https://mcpservers.org/servers/vocalremover-mcp",
+    "config": {
+      "mcpServers": {
+        "vocalremover": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "mcp-remote",
+            "https://vocalremover.com/mcp/audio",
+            "--header",
+            "Authorization:${AUTH}"
+          ],
+          "env": {
+            "AUTH": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (bearer <redacted> redacted in source view)."
+  },
+  {
+    "name": "Voibe Transcription MCP Server",
+    "detail_url": "https://mcpservers.org/servers/voibe-transcription-mcp-server",
+    "config": {
+      "mcpServers": {
+        "Voibe Transcription MCP Server": {
+          "url": "https://api.getvoibe.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Voipstudio MCP",
+    "detail_url": "https://mcpservers.org/servers/voipstudio-mcp",
+    "config": {
+      "mcpServers": {
+        "Voipstudio MCP": {
+          "url": "https://mcp.voipstudio.workers.dev/sse"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Vulnebify",
+    "detail_url": "https://mcpservers.org/servers/vulnebify-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "WagerX Crypto Casino Audits",
+    "detail_url": "https://mcpservers.org/servers/cryptoplayer/wagerx-mcp",
+    "config": {
+      "mcpServers": {
+        "wagerx": {
+          "url": "https://wagerx.io/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "WarpSearch",
+    "detail_url": "https://mcpservers.org/servers/warpsearch-mcp",
+    "config": {
+      "mcpServers": {
+        "WarpSearch": {
+          "url": "https://api.warpsearch.io/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "WatchCron MCP",
+    "detail_url": "https://mcpservers.org/servers/watchcron-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "watchfaces.co",
+    "detail_url": "https://mcpservers.org/servers/watchfaces-co-mcp",
+    "config": {
+      "mcpServers": {
+        "watchfaces": {
+          "url": "https://watchfaces.co/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Wavix",
+    "detail_url": "https://mcpservers.org/servers/wavix/wavix-mcp-server",
+    "config": {
+      "mcpServers": {
+        "wavix": {
+          "url": "https://mcp.wavix.com/mcp",
+          "headers": {
+            "Authorization": "Bearer <api_key>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Waypost Data B2B Data Tools",
+    "detail_url": "https://mcpservers.org/servers/waypost-data/business-leads-mcp",
+    "config": {
+      "mcpServers": {
+        "waypost-data": {
+          "url": "https://mcp.apify.com/?tools=waypost-data/website-contact-finder,waypost-data/us-business-leads,waypost-data/businesses-without-websites,waypost-data/business-leads-by-technology,waypost-data/tech-stack-lookup,waypost-data/company-website-enricher,waypost-data/ai-visibility-tracker"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "WayStation",
+    "detail_url": "https://mcpservers.org/servers/waystation/server",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Webflow",
+    "detail_url": "https://mcpservers.org/servers/webflow/mcp-server",
+    "config": {
+      "mcpServers": {
+        "webflow": {
+          "url": "https://mcp.webflow.com/sse"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "WebScraping.AI",
+    "detail_url": "https://mcpservers.org/servers/webscraping-ai/webscraping-ai-mcp-server",
+    "config": {
+      "mcpServers": {
+        "webscraping-ai": {
+          "url": "https://mcp.webscraping.ai/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "WebsitePublisher.ai",
+    "detail_url": "https://mcpservers.org/servers/websitepublisherai-mcp",
+    "config": {
+      "mcpServers": {
+        "websitepublisher": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "mcp-remote",
+            "https://mcp.websitepublisher.ai/"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Webz.io News Search",
+    "detail_url": "https://mcpservers.org/servers/webz-mcp",
+    "config": {
+      "mcpServers": {
+        "webz-news-search": {
+          "url": "https://mcp.webz.io/news-search/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (bearer <redacted> redacted in source view)."
+  },
+  {
+    "name": "WeGravel",
+    "detail_url": "https://mcpservers.org/servers/wegravel/mcp",
+    "config": {
+      "mcpServers": {
+        "wegravel": {
+          "url": "https://www.wegravel.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "We-Link",
+    "detail_url": "https://mcpservers.org/servers/we-link-mcp",
+    "config": {
+      "mcpServers": {
+        "We-Link": {
+          "url": "https://mcp.we-link.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Werify",
+    "detail_url": "https://mcpservers.org/servers/werify-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "WhatsApp Agent: WhatsApp CRM & Team Inbox",
+    "detail_url": "https://mcpservers.org/servers/whatsapp-agent-whatsapp-crm-team-inbox-mcp",
+    "config": {
+      "mcpServers": {
+        "WhatsApp Agent: WhatsApp CRM & Team Inbox": {
+          "url": "https://whatsapp-mcp.calypso.so/whatsapp/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "WhatsApp Business Tools MCP",
+    "detail_url": "https://mcpservers.org/servers/whatsapp-business-tools-mcp",
+    "config": {
+      "mcpServers": {
+        "WhatsApp Business Tools MCP": {
+          "url": "https://mcp.facebook.com/whatsapp_business_tools"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "WhatsApp by GREEN-API",
+    "detail_url": "https://mcpservers.org/servers/whatsapp-by-green-api-mcp",
+    "config": {
+      "mcpServers": {
+        "WhatsApp by GREEN-API": {
+          "url": "https://mcp.green-api.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "WhatsApp MCP",
+    "detail_url": "https://mcpservers.org/servers/wa-mcp-com-blog-whatsapp-mcp-documentation",
+    "config": {
+      "mcpServers": {
+        "WhatsApp MCP": {
+          "url": "https://server.wa-mcp.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Whimsical",
+    "detail_url": "https://mcpservers.org/servers/whimsical-mcp",
+    "config": {
+      "mcpServers": {
+        "whimsical-remote": {
+          "url": "https://mcp.whimsical.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "WIMSTA Health Calculators",
+    "detail_url": "https://mcpservers.org/servers/wimsta-health-calculators-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  }
+]

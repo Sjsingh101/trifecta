@@ -1,0 +1,411 @@
+[
+  {
+    "name": "Windsor",
+    "detail_url": "https://mcpservers.org/servers/windsormcp",
+    "config": {
+      "mcpServers": {
+        "windsor": {
+          "url": "https://mcp.windsor.ai/"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "WiperBladesUSA",
+    "detail_url": "https://mcpservers.org/servers/wiperbladesusa-mcp",
+    "config": {
+      "mcpServers": {
+        "wiperbladesusa": {
+          "url": "https://mcp.wiperbladesusa.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Wireflow AI",
+    "detail_url": "https://mcpservers.org/servers/wireflow-ai-mcp",
+    "config": {
+      "mcpServers": {
+        "Wireflow AI": {
+          "url": "https://www.wireflow.ai/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "withOhm",
+    "detail_url": "https://mcpservers.org/servers/iwasinnam2/ohm",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Wix",
+    "detail_url": "https://mcpservers.org/servers/wix-mcp",
+    "config": {
+      "mcpServers": {
+        "Wix": {
+          "url": "https://mcp.wix.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "wodeapp",
+    "detail_url": "https://mcpservers.org/servers/wodeapp-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "WordPress.com",
+    "detail_url": "https://mcpservers.org/servers/wordpress-com-mcp",
+    "config": {
+      "mcpServers": {
+        "WordPress.com": {
+          "url": "https://public-api.wordpress.com/wpcom/v2/mcp/v1"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Workable",
+    "detail_url": "https://mcpservers.org/servers/workable-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "WunderTrading MCP Server",
+    "detail_url": "https://mcpservers.org/servers/wundertrading-mcp-server",
+    "config": {
+      "mcpServers": {
+        "wundertrading": {
+          "url": "https://mcp.wundertrading.com/mcp",
+          "headers": {
+            "X-API-Key": "Your API key here",
+            "X-Secret-Key": "Your Secret key here"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Wyndham Hotels and Resorts",
+    "detail_url": "https://mcpservers.org/servers/wyndham-hotels-mcp",
+    "config": {
+      "mcpServers": {
+        "Wyndham Hotels and Resorts": {
+          "url": "https://mcp.wyndhamhotels.com/claude/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "x402engine",
+    "detail_url": "https://mcpservers.org/servers/agentc22/x402engine-mcp",
+    "config": {
+      "mcpServers": {
+        "x402engine": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "x402engine-mcp@1.1.1"
+          ],
+          "env": {
+            "X402_EVM_PRIVATE_KEY": "0xYOUR_DEDICATED_PAYER_KEY",
+            "X402_PAYMENT_NETWORK": "base",
+            "X402_MAX_PAYMENT_USD": "1.00"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "X Ads MCP Server by AdKit",
+    "detail_url": "https://mcpservers.org/servers/x-ads-mcp-server-by-adkit",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Xata MCP server",
+    "detail_url": "https://mcpservers.org/servers/xata-mcp-server",
+    "config": {
+      "mcpServers": {
+        "xata": {
+          "url": "https://api.xata.tech/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Xeams MCP Server",
+    "detail_url": "https://mcpservers.org/servers/xeams-mcp-server",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Xero",
+    "detail_url": "https://mcpservers.org/servers/xero-mcp",
+    "config": {
+      "mcpServers": {
+        "Xero": {
+          "url": "https://mcp.xero.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Xero",
+    "detail_url": "https://mcpservers.org/servers/XeroAPI/xero-mcp-server",
+    "config": {
+      "mcpServers": {
+        "xero": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@xeroapi/xero-mcp-server@latest"
+          ],
+          "env": {
+            "XERO_CLIENT_ID": "your_client_id_here",
+            "XERO_CLIENT_SECRET": "your_client_secret_here",
+            "XERO_SCOPES": "accounting.invoices accounting.contacts accounting.settings"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Xpoz",
+    "detail_url": "https://mcpservers.org/servers/xpoz-mcp",
+    "config": {
+      "mcpServers": {
+        "Xpoz": {
+          "url": "https://mcp.xpoz.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "XuanSeal BaZi MCP",
+    "detail_url": "https://mcpservers.org/servers/xuanseal/xuanseal-bazi-mcp",
+    "config": {
+      "mcpServers": {
+        "xuanseal-bazi": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "xuanseal-bazi-mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "xytara MCP Executor",
+    "detail_url": "https://mcpservers.org/servers/xytara-mcp-executor",
+    "config": {
+      "mcpServers": {
+        "xytara MCP Executor": {
+          "url": "https://mcp.naxytra.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Yachtsy MCP Server",
+    "detail_url": "https://mcpservers.org/servers/yachtsyai/yachtsy-mcp-server",
+    "config": {
+      "mcpServers": {
+        "yachtsy": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "yachtsy-mcp"
+          ],
+          "env": {
+            "YACHTSY_API_KEY": "sk-…"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Yardi Virtuoso",
+    "detail_url": "https://mcpservers.org/servers/yardi-virtuoso-mcp",
+    "config": {
+      "mcpServers": {
+        "Yardi Virtuoso": {
+          "url": "https://mcp.virtuoso.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Ybug",
+    "detail_url": "https://mcpservers.org/servers/ybug-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "YepCode",
+    "detail_url": "https://mcpservers.org/servers/yepcode/mcp-server-js",
+    "config": {
+      "mcpServers": {
+        "yepcode-mcp-server": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@yepcode/mcp-server"
+          ],
+          "env": {
+            "YEPCODE_API_TOKEN": "your_api_token_here"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "YetiBrowser MCP",
+    "detail_url": "https://mcpservers.org/servers/yetibrowser-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "YouTubeTranscript MCP",
+    "detail_url": "https://mcpservers.org/servers/youtubetranscript-mcp",
+    "config": {
+      "mcpServers": {
+        "youtubetranscript": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@youtubetranscript/mcp"
+          ],
+          "env": {
+            "YTT_API_KEY": "ytt_..."
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "YouTube Transcript MCP By GetYouTubeText",
+    "detail_url": "https://mcpservers.org/servers/youtube-transcript-mcp-by-getyoutubetext",
+    "config": {
+      "mcpServers": {
+        "YouTube Transcript MCP By GetYouTubeText": {
+          "url": "https://getyoutubetext.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "YouTube Transcript MCP Server",
+    "detail_url": "https://mcpservers.org/servers/transcriptfetch-mcp",
+    "config": {
+      "mcpServers": {
+        "transcriptfetch": {
+          "url": "https://transcriptfetch.com/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (bearer <redacted> redacted in source view)."
+  },
+  {
+    "name": "Zabbix MCP Server",
+    "detail_url": "https://mcpservers.org/servers/initmax/zabbix-mcp-server",
+    "config": {
+      "mcpServers": {
+        "zabbix": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "mcp-remote",
+            "http://your-server:8080/mcp",
+            "--allow-http",
+            "--header",
+            "Authorization:${AUTH_HEADER}"
+          ],
+          "env": {
+            "AUTH_HEADER": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (bearer <redacted> redacted in source view)."
+  },
+  {
+    "name": "Zapier",
+    "detail_url": "https://mcpservers.org/servers/zapier/zapier",
+    "config": {
+      "mcpServers": {
+        "Zapier": {
+          "url": "https://mcp.zapier.com"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Zarla",
+    "detail_url": "https://mcpservers.org/servers/zarla-mcp",
+    "config": {
+      "mcpServers": {
+        "Zarla": {
+          "url": "https://www.zarla.com/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  }
+]

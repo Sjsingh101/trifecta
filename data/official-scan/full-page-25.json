@@ -1,0 +1,357 @@
+[
+  {
+    "name": "MedCP",
+    "detail_url": "https://mcpservers.org/servers/medcp-mcp",
+    "config": {
+      "mcpServers": {
+        "MedCP": {
+          "url": "https://api.medcp.app/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Medialister",
+    "detail_url": "https://mcpservers.org/servers/medialister-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Medidata",
+    "detail_url": "https://mcpservers.org/servers/medidata-mcp",
+    "config": {
+      "mcpServers": {
+        "Medidata": {
+          "url": "https://mcp.imedidata.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Meerbot",
+    "detail_url": "https://mcpservers.org/servers/meerbot-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Meilisearch",
+    "detail_url": "https://mcpservers.org/servers/meilisearch/meilisearch-mcp",
+    "config": {
+      "mcpServers": {
+        "meilisearch": {
+          "command": "uvx",
+          "args": [
+            "-n",
+            "meilisearch-mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "MeisterTask MCP",
+    "detail_url": "https://mcpservers.org/servers/meistertask-mcp",
+    "config": {
+      "mcpServers": {
+        "MeisterTask MCP": {
+          "url": "https://mcp.meistertask.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Melon",
+    "detail_url": "https://mcpservers.org/servers/melon-mcp",
+    "config": {
+      "mcpServers": {
+        "Melon": {
+          "url": "https://mcp.melon.com/mcp/"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Mem",
+    "detail_url": "https://mcpservers.org/servers/mem-mcp",
+    "config": {
+      "mcpServers": {
+        "Mem": {
+          "url": "https://mcp.mem.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Memento Protocol",
+    "detail_url": "https://mcpservers.org/servers/myrakrusemark/memento-protocol",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Memlord",
+    "detail_url": "https://mcpservers.org/servers/myrikld/memlord",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Memstate AI",
+    "detail_url": "https://mcpservers.org/servers/memstate-ai",
+    "config": {
+      "mcpServers": {
+        "memstate": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@memstate/mcp"
+          ],
+          "env": {
+            "MEMSTATE_API_KEY": "YOUR_API_KEY_HERE"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "MentionBird",
+    "detail_url": "https://mcpservers.org/servers/mentionbird-mcp",
+    "config": {
+      "mcpServers": {
+        "mentionbird": {
+          "url": "https://mcp.mentionbird.ai/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Mercado Pago",
+    "detail_url": "https://mcpservers.org/servers/mercadopago/mcp",
+    "config": {
+      "mcpServers": {
+        "mercadopago-mcp-server": {
+          "url": "https://mcp.mercadopago.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Mercury MCP",
+    "detail_url": "https://mcpservers.org/servers/mercury-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Merit \u2014 Ukrainian Law & Registers",
+    "detail_url": "https://mcpservers.org/servers/merit-legal-mcp",
+    "config": {
+      "mcpServers": {
+        "Merit \u2014 Ukrainian Law & Registers": {
+          "url": "https://law.merit.legal/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Mermaid Chart",
+    "detail_url": "https://mcpservers.org/servers/mermaid-chart-mcp",
+    "config": {
+      "mcpServers": {
+        "Mermaid Chart": {
+          "url": "https://chatgpt.mermaid.ai/anthropic/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Meta Ads MCP Server by AdKit",
+    "detail_url": "https://mcpservers.org/servers/meta-ads-mcp-server-by-adkit",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Metabase",
+    "detail_url": "https://mcpservers.org/servers/metabase-mcp-server",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Metaview",
+    "detail_url": "https://mcpservers.org/servers/metaview-mcp",
+    "config": {
+      "mcpServers": {
+        "Metaview": {
+          "url": "https://mcp.metaview.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Metoro",
+    "detail_url": "https://mcpservers.org/servers/metoro-io/metoro-mcp-server",
+    "config": {
+      "mcpServers": {
+        "metoro-mcp-server": {
+          "command": "<your path to Metoro MCP server go executable>/metoro-mcp-server",
+          "args": [],
+          "env": {
+            "METORO_AUTH_TOKEN": "<your auth token>",
+            "METORO_API_URL": "https://us-east.metoro.io"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "MetricFire MCP Server",
+    "detail_url": "https://mcpservers.org/servers/metricfire-mcp-server",
+    "config": {
+      "mcpServers": {
+        "MetricFire MCP Server": {
+          "url": "https://mcp.hostedgraphite.com/"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Mezmo MCP",
+    "detail_url": "https://mcpservers.org/servers/mezmo/mezmo-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Microsoft Ads MCP Server by AdKit",
+    "detail_url": "https://mcpservers.org/servers/microsoft-ads-mcp-server-by-adkit",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Midpage Legal Research",
+    "detail_url": "https://mcpservers.org/servers/midpage-mcp",
+    "config": {
+      "mcpServers": {
+        "Midpage Legal Research": {
+          "url": "https://app.midpage.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Midpoint Card Prices",
+    "detail_url": "https://mcpservers.org/servers/kolourr/midpoint-mcp",
+    "config": {
+      "mcpServers": {
+        "midpoint": {
+          "url": "https://mcp.cardcenteringtool.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "MiloPrep Exam Reference",
+    "detail_url": "https://mcpservers.org/servers/miloprep-exam-reference-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Milvus",
+    "detail_url": "https://mcpservers.org/servers/zilliztech/mcp-server-milvus",
+    "config": {
+      "mcpServers": {
+        "milvus-sse": {
+          "url": "http://your_sse_host:port/sse",
+          "disabled": false,
+          "autoApprove": []
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "MindMeister MCP",
+    "detail_url": "https://mcpservers.org/servers/mindmeister-mcp",
+    "config": {
+      "mcpServers": {
+        "MindMeister MCP": {
+          "url": "https://mcp.mindmeister.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Mind Reasoner MCP Server",
+    "detail_url": "https://mcpservers.org/servers/mind-reasoner-mcp-server",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "MiniMax MCP",
+    "detail_url": "https://mcpservers.org/servers/minimax-mcp",
+    "config": {
+      "mcpServers": {
+        "MiniMax": {
+          "command": "uvx",
+          "args": [
+            "minimax-mcp",
+            "-y"
+          ],
+          "env": {
+            "MINIMAX_API_KEY": "insert-your-api-key-here",
+            "MINIMAX_MCP_BASE_PATH": "local-output-dir-path, such as /User/xxx/Desktop",
+            "MINIMAX_API_HOST": "api host, https://api.minimax.io | https://api.minimaxi.com",
+            "MINIMAX_API_RESOURCE_MODE": "optional, [url|local], url is default, audio/image/video are downloaded locally or provided in URL format"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  }
+]

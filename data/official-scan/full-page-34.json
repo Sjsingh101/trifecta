@@ -1,0 +1,439 @@
+[
+  {
+    "name": "Rive MCP",
+    "detail_url": "https://mcpservers.org/servers/rive-mcp",
+    "config": {
+      "mcpServers": {
+        "rive": {
+          "url": "http://127.0.0.1:9791/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Riza",
+    "detail_url": "https://mcpservers.org/servers/riza-io/riza-mcp",
+    "config": {
+      "mcpServers": {
+        "riza-server": {
+          "command": "npx",
+          "args": [
+            "@riza-io/riza-mcp"
+          ],
+          "env": {
+            "RIZA_API_KEY": "your-api-key"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "RockFlow MCP",
+    "detail_url": "https://mcpservers.org/servers/rockflow",
+    "config": {
+      "mcpServers": {
+        "RockFlow MCP": {
+          "url": "https://mcp.rockflow.ai"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "ROIC.AI Financial Data API",
+    "detail_url": "https://mcpservers.org/servers/roicai-financial-data-api-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No documentation available; no mcpServers JSON or documented remote URL."
+  },
+  {
+    "name": "ROOPON",
+    "detail_url": "https://mcpservers.org/servers/roopon-mcp",
+    "config": {
+      "mcpServers": {
+        "ROOPON": {
+          "url": "https://www.roopon.com/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Root Signals",
+    "detail_url": "https://mcpservers.org/servers/root-signals/root-signals-mcp",
+    "config": {
+      "mcpServers": {
+        "scorable": {
+          "url": "http://localhost:9090/sse"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Rostro",
+    "detail_url": "https://mcpservers.org/servers/rostro-mcp-server",
+    "config": {
+      "mcpServers": {
+        "Rostro": {
+          "url": "https://proto.rostro.dev/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Routine",
+    "detail_url": "https://mcpservers.org/servers/routineco/mcp-server",
+    "config": {
+      "mcpServers": {
+        "routine": {
+          "command": "npx",
+          "args": [
+            "routine-mcp-server"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Royally",
+    "detail_url": "https://mcpservers.org/servers/royally-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "rubric-attested-mcp",
+    "detail_url": "https://mcpservers.org/servers/0xsims/rubric-attested-mcp",
+    "config": {
+      "mcpServers": {
+        "rubric-attested": {
+          "command": "rubric-attested-mcp",
+          "env": {
+            "RUBRIC_MCP_PAYER_KEY": "0x<your-base-mainnet-wallet-private-key>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Rumoro",
+    "detail_url": "https://mcpservers.org/servers/rumoro-mcp",
+    "config": {
+      "mcpServers": {
+        "rumoro": {
+          "url": "https://mcp.rumoro.dev/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (bearer <redacted> redacted in source view)."
+  },
+  {
+    "name": "saaskly.com",
+    "detail_url": "https://mcpservers.org/servers/saasklycom-mcp",
+    "config": {
+      "mcpServers": {
+        "saaskly": {
+          "type": "http",
+          "url": "https://saaskly.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Saber",
+    "detail_url": "https://mcpservers.org/servers/saber-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No documentation available; no mcpServers JSON or documented remote URL."
+  },
+  {
+    "name": "Safari MCP",
+    "detail_url": "https://mcpservers.org/servers/safari-mcp",
+    "config": {
+      "mcpServers": {
+        "safari-mcp": {
+          "command": "/usr/bin/safaridriver",
+          "args": [
+            "--mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Salesforce MCP Server",
+    "detail_url": "https://mcpservers.org/servers/salesforce-mcp-server",
+    "config": {
+      "mcpServers": {
+        "DataGrout": {
+          "url": "https://gateway.datagrout.ai/servers/YOUR_UUID/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (bearer <redacted> redacted in source view)."
+  },
+  {
+    "name": "Sazabi",
+    "detail_url": "https://mcpservers.org/servers/docs-sazabi-com-get-started-coding-agents",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Scento Perfume API (MCP Server)",
+    "detail_url": "https://mcpservers.org/servers/scento-perfume-compendium-mcp",
+    "config": {
+      "mcpServers": {
+        "Scento Perfume API (MCP Server)": {
+          "url": "https://www.scento.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Scholar Gateway",
+    "detail_url": "https://mcpservers.org/servers/scholar-gateway-mcp",
+    "config": {
+      "mcpServers": {
+        "Scholar Gateway": {
+          "url": "https://connector.scholargateway.ai/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "Scite",
+    "detail_url": "https://mcpservers.org/servers/scite-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Scout Monitoring MCP",
+    "detail_url": "https://mcpservers.org/servers/scoutapp/scout-mcp-local",
+    "config": {
+      "mcpServers": {
+        "scout-apm": {
+          "command": "docker",
+          "args": [
+            "run",
+            "--rm",
+            "-i",
+            "--env",
+            "SCOUT_API_KEY",
+            "scoutapp/scout-mcp-local"
+          ],
+          "env": {
+            "SCOUT_API_KEY": "your_scout_api_key_here"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Scrapeless",
+    "detail_url": "https://mcpservers.org/servers/scrapeless-ai/scrapeless-mcp-server",
+    "config": {
+      "mcpServers": {
+        "Scrapeless MCP Server": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "scrapeless-mcp-server"
+          ],
+          "env": {
+            "SCRAPELESS_API_KEY": "YOUR_SCRAPELESS_KEY"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "ScraperCity",
+    "detail_url": "https://mcpservers.org/servers/scrapercity/scrapercity-cli",
+    "config": {
+      "mcpServers": {
+        "scrapercity": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "--package",
+            "scrapercity",
+            "scrapercity-mcp"
+          ],
+          "env": {
+            "SCRAPERCITY_API_KEY": "your_api_key_here"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Scrapezy",
+    "detail_url": "https://mcpservers.org/servers/scrapezy/mcp",
+    "config": {
+      "mcpServers": {
+        "scrapezy": {
+          "command": "npx @scrapezy/mcp --api-key=<redacted>"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (api-key redacted in source view)."
+  },
+  {
+    "name": "Scrapfly",
+    "detail_url": "https://mcpservers.org/servers/scrapfly-mcp",
+    "config": {
+      "mcpServers": {
+        "scrapfly": {
+          "type": "http",
+          "url": "https://mcp.scrapfly.io/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Screenies",
+    "detail_url": "https://mcpservers.org/servers/screenies-mcp",
+    "config": {
+      "mcpServers": {
+        "Screenies": {
+          "url": "https://screenies.app/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "ScreenshotOne",
+    "detail_url": "https://mcpservers.org/servers/screenshotone/mcp",
+    "config": {
+      "mcpServers": {
+        "screenshotone": {
+          "command": "npx",
+          "args": [
+            "--yes",
+            "@screenshotone/mcp"
+          ],
+          "env": {
+            "SCREENSHOTONE_API_KEY": "<your api key>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "ScreenshotRun MCP",
+    "detail_url": "https://mcpservers.org/servers/screenshotrun-mcp",
+    "config": {
+      "mcpServers": {
+        "screenshotrun": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "screenshotrun-mcp"
+          ],
+          "env": {
+            "SCREENSHOTRUN_API_KEY": "YOUR_API_KEY"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Screenshot Scout",
+    "detail_url": "https://mcpservers.org/servers/screenshotscout/screenshotscout-mcp",
+    "config": {
+      "mcpServers": {
+        "screenshotscout": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@screenshotscout/mcp"
+          ],
+          "env": {
+            "SCREENSHOTSCOUT_ACCESS_KEY": "YOUR_ACCESS_KEY"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Screpy SEO MCP",
+    "detail_url": "https://mcpservers.org/servers/screpy-seo-mcp",
+    "config": {
+      "mcpServers": {
+        "Screpy SEO MCP": {
+          "url": "https://mcp.screpy.com"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Scrptly Video Generator",
+    "detail_url": "https://mcpservers.org/servers/scrptly-video-generator-mcp",
+    "config": {
+      "mcpServers": {
+        "scrptly-video-generator": {
+          "command": "npx",
+          "args": [
+            "mcp-remote",
+            "https://mcp.scrptly.com/",
+            "--header",
+            "Authorization: Bearer <redacted>"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (bearer <redacted> redacted in source view)."
+  }
+]

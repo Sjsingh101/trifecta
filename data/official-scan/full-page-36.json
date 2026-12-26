@@ -1,0 +1,361 @@
+[
+  {
+    "name": "Shopify Speed Check",
+    "detail_url": "https://mcpservers.org/servers/shopify-speed-check-mcp",
+    "config": {
+      "mcpServers": {
+        "shopify-speed-check": {
+          "url": "https://tools.skaidigital.com/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Shortimize",
+    "detail_url": "https://mcpservers.org/servers/top-init/shortimize-mcp-registry-listing",
+    "config": {
+      "mcpServers": {
+        "shortimize": {
+          "type": "http",
+          "url": "https://api.shortimize.com/mcp",
+          "headers": {
+            "Authorization": "Bearer ${SHORTIMIZE_API_KEY}"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Sickle",
+    "detail_url": "https://mcpservers.org/servers/sickle-app-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Signal8",
+    "detail_url": "https://mcpservers.org/servers/signal8ai/signal8-mcp",
+    "config": {
+      "mcpServers": {
+        "signal8": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@signal8ai/mcp"
+          ],
+          "env": {
+            "SIGNAL8_API_KEY": "sk_live_your_key_here"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Signal Lab",
+    "detail_url": "https://mcpservers.org/servers/signal-lab-mcp",
+    "config": {
+      "mcpServers": {
+        "signal-lab": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "mcp-remote",
+            "https://signal-lab.qdt.ai/api/mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "SignNow",
+    "detail_url": "https://mcpservers.org/servers/signnow-mcp",
+    "config": {
+      "mcpServers": {
+        "SignNow": {
+          "url": "https://mcp-server.signnow.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "SigParser",
+    "detail_url": "https://mcpservers.org/servers/sigparser-mcp",
+    "config": {
+      "mcpServers": {
+        "SigParser": {
+          "url": "https://ipaas.sigparser.com/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "SikkerKey",
+    "detail_url": "https://mcpservers.org/servers/sikkerkey-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No documentation available; no mcpServers JSON or documented remote URL."
+  },
+  {
+    "name": "Similarweb",
+    "detail_url": "https://mcpservers.org/servers/similarweb-mcp",
+    "config": {
+      "mcpServers": {
+        "Similarweb": {
+          "url": "https://mcp.similarweb.com"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "SimpleBackups",
+    "detail_url": "https://mcpservers.org/servers/simplebackups-mcp",
+    "config": {
+      "mcpServers": {
+        "simplebackups": {
+          "url": "https://mcp.simplebackups.ai/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "SimplyBoost MCP",
+    "detail_url": "https://mcpservers.org/servers/simplyboost-mcp",
+    "config": {
+      "mcpServers": {
+        "simplyboost": {
+          "url": "https://get-api.simplyboost.io/api/v1/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Simtheory",
+    "detail_url": "https://mcpservers.org/servers/simtheory-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Simudyne Pulse",
+    "detail_url": "https://mcpservers.org/servers/simudyne-pulse-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Simvito eSIM",
+    "detail_url": "https://mcpservers.org/servers/simvito-esim-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Sinch Engage / MessageMedia MCP server",
+    "detail_url": "https://mcpservers.org/servers/sinch-engage-mcp-server",
+    "config": {
+      "mcpServers": {
+        "Sinch Engage": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@sinch-engage/mcp-server"
+          ],
+          "env": {
+            "SINCH_ENGAGE_API_KEY": "<your-key>",
+            "SINCH_ENGAGE_API_SECRET": "<your-secret>",
+            "SINCH_ENGAGE_REGION": "<region>",
+            "MCP_TOOL_CATEGORIES": "reporting, contacts, messaging",
+            "MCP_TOOL_MODES": "read, write, delete"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "SingleStore",
+    "detail_url": "https://mcpservers.org/servers/singlestore-labs/mcp-server-singlestore",
+    "config": {
+      "mcpServers": {
+        "singlestore-mcp-server": {
+          "command": "uvx",
+          "args": [
+            "singlestore-mcp-server",
+            "start"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "SiteGuru",
+    "detail_url": "https://mcpservers.org/servers/siteguru-mcp",
+    "config": {
+      "mcpServers": {
+        "SiteGuru": {
+          "url": "https://mcp.siteguru.co/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Sitelas",
+    "detail_url": "https://mcpservers.org/servers/sitelas-com-docs-agents",
+    "config": {
+      "mcpServers": {
+        "Sitelas": {
+          "url": "https://sitelas.com/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "SkaldMaps MCP",
+    "detail_url": "https://mcpservers.org/servers/skaldmaps-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Skene",
+    "detail_url": "https://mcpservers.org/servers/skenetechnologies/skene",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Skipmatch",
+    "detail_url": "https://mcpservers.org/servers/skipmatch-mcp",
+    "config": {
+      "mcpServers": {
+        "Skipmatch": {
+          "url": "https://skipmatch.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Skycloak",
+    "detail_url": "https://mcpservers.org/servers/sky-cloak/skycloak-mcp",
+    "config": {
+      "mcpServers": {
+        "skycloak": {
+          "type": "http",
+          "url": "https://mcp.skycloak.io",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (bearer <redacted> redacted in source view)."
+  },
+  {
+    "name": "Skyvern",
+    "detail_url": "https://mcpservers.org/servers/skyvern-ai/skyvern",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Skyvia MCP",
+    "detail_url": "https://mcpservers.org/servers/skyvia-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Skywalk API for AppFolio",
+    "detail_url": "https://mcpservers.org/servers/skywalk-api-for-appfolio-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Slack",
+    "detail_url": "https://mcpservers.org/servers/slack-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "SlateVM",
+    "detail_url": "https://mcpservers.org/servers/slatevm-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL."
+  },
+  {
+    "name": "Sleuth Insights",
+    "detail_url": "https://mcpservers.org/servers/sleuth-insights-mcp",
+    "config": {
+      "mcpServers": {
+        "Sleuth Insights": {
+          "url": "https://mcp.sleuthapi.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Slingshot Aerospace",
+    "detail_url": "https://mcpservers.org/servers/slingshot-aerospace-mcp",
+    "config": {
+      "mcpServers": {
+        "slingshot": {
+          "url": "https://api.portal.slingshot.space/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (bearer <redacted> redacted in source view)."
+  },
+  {
+    "name": "Slop or Not",
+    "detail_url": "https://mcpservers.org/servers/slop-or-not-mcp",
+    "config": {
+      "mcpServers": {
+        "SlopOrNot": {
+          "command": "/Applications/Slop Or Not.app/Contents/MacOS/slop",
+          "args": [
+            "mcp"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  }
+]

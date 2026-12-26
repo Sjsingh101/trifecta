@@ -1,0 +1,415 @@
+[
+  {
+    "name": "TripWorks MCP",
+    "detail_url": "https://mcpservers.org/servers/tripworks-mcp",
+    "config": {
+      "mcpServers": {
+        "TripWorks MCP": {
+          "url": "https://mcp.tripworks.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Trivago",
+    "detail_url": "https://mcpservers.org/servers/trivago-mcp",
+    "config": {
+      "mcpServers": {
+        "Trivago": {
+          "url": "https://mcp.trivago.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "TrollWall AI MCP",
+    "detail_url": "https://mcpservers.org/servers/trollwall-ai-mcp",
+    "config": {
+      "mcpServers": {
+        "TrollWall AI MCP": {
+          "url": "https://mcp.trollwall.ai"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "tropia.pl: Polish company registry (KRS)",
+    "detail_url": "https://mcpservers.org/servers/tropia-pl",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Tropic",
+    "detail_url": "https://mcpservers.org/servers/tropic-mcp",
+    "config": {
+      "mcpServers": {
+        "Tropic": {
+          "url": "https://app.tropicapp.io/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "TrueDialog MCP",
+    "detail_url": "https://mcpservers.org/servers/truedialog-mcp",
+    "config": {
+      "mcpServers": {
+        "TrueDialog MCP": {
+          "url": "https://connect.tdmcp.com"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "TrustyData",
+    "detail_url": "https://mcpservers.org/servers/htristram/trustydata-mcp-server",
+    "config": {
+      "mcpServers": {
+        "trustydata": {
+          "url": "https://mcp.trustydata.app/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "tten MCP Server",
+    "detail_url": "https://mcpservers.org/servers/tten-mcp-server",
+    "config": {
+      "mcpServers": {
+        "tten MCP Server": {
+          "url": "https://mcp.tten.net/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Tunetank MCP",
+    "detail_url": "https://mcpservers.org/servers/tunetank/tunetank-mcp",
+    "config": {
+      "mcpServers": {
+        "tunetank": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "mcp-remote",
+            "https://mcp.tunetank.com"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "TurboDocx",
+    "detail_url": "https://mcpservers.org/servers/turbodocx-mcp",
+    "config": {
+      "mcpServers": {
+        "turbodocx": {
+          "type": "http",
+          "url": "https://mcp.turbodocx.com/mcp",
+          "headers": {
+            "Authorization": "Bearer ${TURBODOCX_API_KEY}"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "TurboTax",
+    "detail_url": "https://mcpservers.org/servers/turbotax-mcp",
+    "config": {
+      "mcpServers": {
+        "TurboTax": {
+          "url": "https://ai-inc.turbotax.intuit.com/358A1C1B-F73B-46A7-B130-4B14916E6843/v1/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Twelve Data",
+    "detail_url": "https://mcpservers.org/servers/twelvedata/mcp",
+    "config": {
+      "mcpServers": {
+        "twelvedata": {
+          "command": "/path/to/mcp/.venv/bin/python",
+          "args": [
+            "/path/to/mcp/src/server.py"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "TwelveLabs",
+    "detail_url": "https://mcpservers.org/servers/twelvelabs-mcp",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Twilio",
+    "detail_url": "https://mcpservers.org/servers/twilio-labs/mcp",
+    "config": {
+      "mcpServers": {
+        "twilio": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@twilio-alpha/mcp",
+            "YOUR_ACCOUNT_SID/YOUR_API_KEY:YOUR_API_SECRET"
+          ]
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Twilio Docs MCP",
+    "detail_url": "https://mcpservers.org/servers/twilio-mcp",
+    "config": {
+      "mcpServers": {
+        "Twilio Docs MCP": {
+          "url": "https://mcp.twilio.com/docs"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Two Minute Reports MCP",
+    "detail_url": "https://mcpservers.org/servers/twominutereports-com-mcp",
+    "config": {
+      "mcpServers": {
+        "Two Minute Reports MCP": {
+          "url": "https://mcp.twominutereports.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Uber",
+    "detail_url": "https://mcpservers.org/servers/uber-mcp",
+    "config": {
+      "mcpServers": {
+        "Uber": {
+          "url": "https://mcp.uber.com/claude/rides-3p/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Uber Eats",
+    "detail_url": "https://mcpservers.org/servers/uber-eats-mcp",
+    "config": {
+      "mcpServers": {
+        "Uber Eats": {
+          "url": "https://mcp.ubereats.com/eats-claude/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Udemy Business",
+    "detail_url": "https://mcpservers.org/servers/udemy-business-mcp",
+    "config": {
+      "mcpServers": {
+        "Udemy Business": {
+          "url": "https://api.udemy.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  },
+  {
+    "name": "UFOQ.AI",
+    "detail_url": "https://mcpservers.org/servers/ufoqai-mcp",
+    "config": {
+      "mcpServers": {
+        "ufoq": {
+          "url": "https://mcp.ufoq.ai/mcp",
+          "headers": {
+            "Authorization": "Bearer <redacted>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim as displayed (bearer <redacted> redacted in source view)."
+  },
+  {
+    "name": "Ultimaps MCP",
+    "detail_url": "https://mcpservers.org/servers/ultimaps-mcp",
+    "config": {
+      "mcpServers": {
+        "Ultimaps MCP": {
+          "url": "https://api.ultimaps.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Ultimate Web Scraper",
+    "detail_url": "https://mcpservers.org/servers/ultimate-web-scraper-mcp",
+    "config": {
+      "mcpServers": {
+        "Ultimate Web Scraper": {
+          "url": "https://bot.ultimatewebscraper.com/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "Umami MCP",
+    "detail_url": "https://mcpservers.org/servers/umami-mcp",
+    "config": {
+      "mcpServers": {
+        "umami": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@umami/mcp"
+          ],
+          "env": {
+            "UMAMI_URL": "https://analytics.example.com",
+            "UMAMI_API_TOKEN": "umami_…"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Uncanny Automator",
+    "detail_url": "https://mcpservers.org/servers/uncanny-automator-mcp",
+    "config": {
+      "mcpServers": {
+        "Uncanny Automator": {
+          "url": "https://mcp.automatorplugin.com"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "Remote MCP URL documented; no mcpServers JSON block."
+  },
+  {
+    "name": "UnifAI",
+    "detail_url": "https://mcpservers.org/servers/unifai-network/unifai-mcp-server",
+    "config": null,
+    "method": "none",
+    "note": "No mcpServers JSON or concrete remote MCP URL on detail page."
+  },
+  {
+    "name": "Unitlab AI",
+    "detail_url": "https://mcpservers.org/servers/unitlab-ai-mcp",
+    "config": {
+      "mcpServers": {
+        "unitlab": {
+          "url": "https://api.unitlab.ai/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Unleash",
+    "detail_url": "https://mcpservers.org/servers/unleash/unleash-mcp",
+    "config": {
+      "mcpServers": {
+        "unleash": {
+          "command": "node",
+          "args": [
+            "/absolute/path/to/unleash-mcp/src/index.ts"
+          ],
+          "env": {
+            "UNLEASH_BASE_URL": "https://your-instance.getunleash.io",
+            "UNLEASH_PAT": "user:your-personal-access-token"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Unspam MCP",
+    "detail_url": "https://mcpservers.org/servers/unspam-mcp",
+    "config": {
+      "mcpServers": {
+        "unspam": {
+          "url": "https://api.unspam.email/mcp"
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Unstructured",
+    "detail_url": "https://mcpservers.org/servers/Unstructured-IO/UNS-MCP",
+    "config": {
+      "mcpServers": {
+        "UNS_MCP": {
+          "command": "uvx",
+          "args": [
+            "uns_mcp"
+          ],
+          "env": {
+            "UNSTRUCTURED_API_KEY": "<your-key>"
+          }
+        }
+      }
+    },
+    "method": "json",
+    "note": "First mcpServers JSON verbatim."
+  },
+  {
+    "name": "Unthread",
+    "detail_url": "https://mcpservers.org/servers/unthread-mcp",
+    "config": {
+      "mcpServers": {
+        "Unthread": {
+          "url": "https://app.unthread.io/api/mcp"
+        }
+      }
+    },
+    "method": "remote-url",
+    "note": "No mcpServers JSON; hosted via npx add-mcp."
+  }
+]
