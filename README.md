@@ -12,11 +12,11 @@ Nothing is stored server-side. No server in your config is contacted. The UI kee
 
 I had filesystem, fetch, and GitHub in one session. Then I checked what that combination can do. I ran the scanner on 15 documented public MCP example configs, plus a home-directory variant and a combined-session composite, 17 rows total. Sources in the [leaderboard](LEADERBOARD.md). Numbers reproduce with one command.
 
-- 15 individual configs averaged **90.9/100**. Mostly A and B grades. (All 17 rows including variant and composite: 87.2.)
-- **14 of 15** install with unpinned `npx -y` or `uvx`. The tool list can change after you approve it.
+- 15 individual configs averaged **91.5/100**. (All 17 rows including variant and composite: 87.6.)
+- **15 of 15** install with unpinned `npx -y` or `uvx`. The tool list can change after you approve it.
 - Filesystem at the **home directory**: **67/C**. Home is where `.env` and `.ssh` live.
 - Filesystem (project-scoped) + fetch + GitHub: **51/D**, trifecta complete. Each server scored A/B alone.
-- All official servers on mcpservers.org: 1,364 listings checked, 1,009 documented configs scanned (355 had no extractable config), average **92.9/100**, median 92. 679 of 1,009 (67.3%) show no visible authentication in the config text. Verification found most use OAuth on first connect or are intentionally public read-only, so that number means the config does not show the auth model, not that the endpoint is open. 180 (17.8%) use unpinned installs; 1 completes all three trifecta legs on config text alone. See the [leaderboard](LEADERBOARD.md).
+- All official servers on mcpservers.org: 1,364 listings checked, 1,009 documented configs scanned (355 had no extractable config), average **93.0/100**, median 92. 686 of 1,009 (68.0%) show no visible authentication in the config text. Sampled verification (n=66, 93.9%, 95% CI 85.4-97.6%) found most use OAuth on first connect or are intentionally public read-only, so that number means the config does not show the auth model, not that the endpoint is open. 190 (18.8%) use unpinned installs; 0 complete all three trifecta legs on config text alone. See the [leaderboard](LEADERBOARD.md).
 
 The risk is in the session, not the individual server. No single README warns you about the combination you built.
 

@@ -128,9 +128,9 @@ Source: https://mcpservers.org/official. The directory listed 1,359 official ser
 
 Configs scanned: 1,009 of 1,364 listings — 511 from the first documented `mcpServers` JSON block, 493 from a documented remote URL where no such JSON block was present, 5 from another documented config. 355 listings had no extractable config on their detail page and were not config-scanned. Claim wording: all 1,364 listings checked, 1,009 documented configs scanned. Not "1,364 configs scanned".
 
-Superseded results from the v1.0.0 and v3 scanners, retained here as history, not current findings: average 80.4/100, median 77, grades 218 A / 56 B / 714 C / 19 D / 2 F, worst Cloudinary 2/F, TechFabric 47/F. Those numbers measured the scanner's bugs, not the servers. Cloudinary is the clearest example: its documented config has six remote endpoints, and the v3 scanner stacked a no-auth penalty on every one of them, scoring the config 2/F; it scores 92/A now with a single aggregated no-visible-auth finding. The same class of error drove most of the ~20 worst rows, each checked against vendor docs/GitHub (OUTREACH.md) before the fix: OAuth discovery invisible in config text, intentionally public read-only servers, stacked no-auth across multi-server configs, loopback plain HTTP, placeholder secrets, retrieval matching eval, example matching exa, remote endpoint auto-counted as untrusted content. Scanner fixed in Python and JS with regression tests (43/43). Current results (`python3 scripts/scan_official.py`): average 92.9/100, median 92, grades 987 A / 15 B / 7 C / 0 D / 0 F, no visible auth 679/1,009 (67.3%, one aggregated medium finding per config), unpinned 180/1,009 (17.8%), trifecta complete 1/1,009, two legs 12/1,009. Do not post the superseded numbers.
+Original results: average 80.4/100, median 77, grades 218 A / 56 B / 714 C / 19 D / 2 F, worst Cloudinary 2/F, TechFabric 47/F. Worst ~20 then verified against vendor docs/GitHub (OUTREACH.md): mostly false positives. OAuth discovery invisible in config text, intentionally public read-only servers, stacked no-auth across multi-server configs, loopback plain HTTP, placeholder secrets, retrieval matching eval, example matching exa, remote endpoint auto-counted as untrusted content. Scanner fixed in Python and JS with regression tests (62/62). Intermediate re-scored results (superseded by full verification below): average 92.9/100, median 92, grades 987 A / 15 B / 7 C, no visible auth 679/1,009 (67.3%), unpinned 180/1,009 (17.8%), trifecta complete 1/1,009, two legs 12/1,009. Do not post original or intermediate numbers.
 
-Caveats: config text only — remote OAuth auth is invisible in config text, so no-auth means not visible, not absent; this caveat must travel with the 67.3% number everywhere it is posted. Keyword-based leg detection can misfire on names. Multi-server documented configs are scored as one session.
+Caveats: config text only — remote OAuth auth is invisible in config text, so no-auth means not visible, not absent; this caveat must travel with the no-visible-auth number everywhere it is posted. Keyword-based leg detection can misfire on names. Multi-server documented configs are scored as one session.
 
 Bug found and fixed during this scan: the scanner did not recognise `serverUrl`/`httpUrl` config keys, so a remote config using `serverUrl` scored 100/A with no findings. Fixed in `app/scanner.py` and `docs/scanner.js`, regression test added. Manual check: extracted configs inspected against detail-page notes; placeholders only, no real secrets in `data/official-scan/`.
 
@@ -148,3 +148,52 @@ Fix in `app/scanner.py` and `docs/scanner.js` (parity): tokenised runner parsing
 | Pinned `npx -y pkg@1.2.3` and other pinned runners | Not flagged |
 | `python3 -m unittest discover -s tests` | 38 tests, all pass (35 prior + 3 runner regressions; JS parity cases added for npm typo, npm exec, pinned npx, dlx/bunx/pipx) |
 | Leaderboard reproduction | Unchanged: 17 rows (15 individual), avg individual 90.9, combined 51/D, unpinned individual 14/15 |
+
+
+## Full remaining-results verification (2026-12-27 IST)
+
+Scope, exact coverage: all 22 non-A configs and all 12 two-leg
+configs and the 1 trifecta-complete config from the intermediate
+scan were manually checked (23 unique servers, 42 findings);
+all 180 unpinned configs were categorised programmatically and
+36 vendors web-checked; no-visible-auth was checked on a
+reproducible stratified random sample of 66 (seed 20261227,
+method x name-initial strata) plus a census of all 11 sub-92
+no-auth rows. This is not manual verification of all 1,009.
+
+Findings: 6 of 7 intermediate C grades were scanner artifacts.
+Iris shell-exec was `iris-eval` matching `eval`; secret-path
+2/2 false positives (`.aws` in a package name, `.env` in a
+hostname); env-secret-inline 3/3 placeholder instructions;
+wildcard 1/2 false positive (`WP_USER: admin`); broad-path
+`--repos .` was cwd, not root; WhatsApp Agent trifecta-complete
+was manufactured by remote-endpoint-as-exfiltration plus the
+word "Inbox" (vendor is read-only, human-gated drafts, OAuth).
+Unpinned: 180 configs / 183 findings, 0 parser false positives
+in the 36-vendor sample; ~72% real current unpinned, ~24%
+superseded by hosted/native alternatives, ~3% installer pins
+(Iris); 28 findings are the shared `mcp-remote` bridge.
+Scanner also missed docker/go/deno/second-package unpinned
+installs. No-auth sample: OAuth 49/66 (74.2%), public/read-only
+13/66 (19.7%), API key omitted 4/66 (6.1%), unclear 0, real
+concern 0. OAuth+public 93.9% (Wilson 95% CI 85.4-97.6%);
+unclear 0/66 (CI 0-5.5%), so sampling bounds but cannot prove
+zero. Config-text auth false positives were 3/679 (0.44%):
+auth objects and second-server headers the scanner missed.
+
+Fixes, Python + JS parity, 62/62 tests including parity over
+all 1,009 official configs: substring boundaries, placeholder
+lexicon, structured auth detection, mcp-remote args parsing,
+secret-in-URL parameter names, docker/go/deno/uv unpinned,
+unpinned aggregation, remote endpoint no longer an exfiltration
+leg, distinct-evidence legs, redaction of leg evidence.
+
+Final results (`python3 scripts/scan_official.py`): average
+93.0/100, median 92, grades 994 A / 12 B / 3 C / 0 D / 0 F,
+no visible auth 686/1,009 (68.0%), unpinned 190/1,009 (18.8%),
+trifecta complete 0, two legs 0 under distinct-evidence keyword
+rules. Leg counts are config-text keyword observations, not
+capability audits. Lowest: Terminal MCP 75/C (intentional
+shell), AppleScript BB 77/C, IBM Instana 77/C. Public 15-config
+set re-scored: average 91.5, 15/15 unpinned (GitHub official
+config uses an unpinned Docker image), combined 51/D unchanged.

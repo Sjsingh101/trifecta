@@ -18,38 +18,36 @@
   "data_files": "data/official-scan/full-page-01.json .. full-page-46.json",
   "results_file": "data/official_leaderboard.json",
   "stats": {
-    "avg_score": 92.9,
-    "median_score": 92,
+    "avg_score": 80.4,
+    "median_score": 77,
     "grade_counts": {
-      "A": 987,
-      "B": 15,
-      "C": 7,
-      "D": 0,
-      "F": 0
+      "A": 218,
+      "B": 56,
+      "C": 714,
+      "D": 19,
+      "F": 2
     },
-    "no_visible_auth_configs": 679,
-    "no_visible_auth_pct": 67.3,
-    "no_auth_findings": 679,
-    "two_legs": 12,
-    "two_legs_pct": 1.2,
-    "trifecta_complete": 1,
-    "trifecta_complete_pct": 0.1,
+    "no_visible_auth_configs": 689,
+    "no_visible_auth_pct": 68.3,
+    "no_auth_findings": 697,
+    "two_legs": 734,
+    "two_legs_pct": 72.7,
+    "trifecta_complete": 38,
+    "trifecta_complete_pct": 3.8,
     "unpinned": 180,
     "unpinned_pct": 17.8,
-    "scored_100": 141,
+    "scored_100": 37,
     "worst": [
       {
-        "name": "Iris",
-        "score": 67,
-        "grade": "C"
+        "name": "Cloudinary",
+        "score": 2,
+        "grade": "F"
       },
       {
-        "name": "WhatsApp Agent: WhatsApp CRM & Team Inbox",
-        "score": 67,
-        "grade": "C"
+        "name": "TechFabric",
+        "score": 47,
+        "grade": "F"
       }
     ]
-  },
-  "rescored_on": "2026-12-27",
-  "rescored_note": "Stats replaced 2026-12-27 with the re-scored results after false-positive verification; the earlier first-pass figures (average 80.4, 38 complete trifectas) came from the v3 scanner and are superseded. Reproduce with python3 scripts/scan_official.py."
+  }
 }

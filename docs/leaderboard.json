@@ -1,138 +1,523 @@
 [
- {
-  "name": "Typical combined dev setup (fs+fetch+github)",
-  "score": 51,
-  "grade": "D",
-  "trifecta_complete": true,
-  "source_url": "https://github.com/modelcontextprotocol/servers",
-  "top_finding": "Lethal trifecta complete in one session"
- },
- {
-  "name": "Filesystem (home dir, common mistake)",
-  "score": 67,
-  "grade": "C",
-  "trifecta_complete": false,
-  "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
-  "top_finding": "Over-broad filesystem scope"
- },
- {
-  "name": "Fetch",
-  "score": 84,
-  "grade": "B",
-  "trifecta_complete": false,
-  "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch",
-  "top_finding": "Unpinned package auto-install (uvx, no version)"
- },
- {
-  "name": "Brave Search",
-  "score": 84,
-  "grade": "B",
-  "trifecta_complete": false,
-  "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/brave-search",
-  "top_finding": "Unpinned package auto-install (npx -y, no version)"
- },
- {
-  "name": "Slack (archived reference)",
-  "score": 84,
-  "grade": "B",
-  "trifecta_complete": false,
-  "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/slack",
-  "top_finding": "Unpinned package auto-install (npx -y, no version)"
- },
- {
-  "name": "Filesystem (scoped project dir)",
-  "score": 92,
-  "grade": "A",
-  "trifecta_complete": false,
-  "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
-  "top_finding": "Unpinned package auto-install (npx -y, no version)"
- },
- {
-  "name": "Git",
-  "score": 92,
-  "grade": "A",
-  "trifecta_complete": false,
-  "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/git",
-  "top_finding": "Unpinned package auto-install (uvx, no version)"
- },
- {
-  "name": "Memory",
-  "score": 92,
-  "grade": "A",
-  "trifecta_complete": false,
-  "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory",
-  "top_finding": "Unpinned package auto-install (npx -y, no version)"
- },
- {
-  "name": "Puppeteer",
-  "score": 92,
-  "grade": "A",
-  "trifecta_complete": false,
-  "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/puppeteer",
-  "top_finding": "Unpinned package auto-install (npx -y, no version)"
- },
- {
-  "name": "Sequential Thinking",
-  "score": 92,
-  "grade": "A",
-  "trifecta_complete": false,
-  "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
-  "top_finding": "Unpinned package auto-install (npx -y, no version)"
- },
- {
-  "name": "GitLab (archived reference)",
-  "score": 92,
-  "grade": "A",
-  "trifecta_complete": false,
-  "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gitlab",
-  "top_finding": "Unpinned package auto-install (npx -y, no version)"
- },
- {
-  "name": "PostgreSQL (archived reference)",
-  "score": 92,
-  "grade": "A",
-  "trifecta_complete": false,
-  "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/postgres",
-  "top_finding": "Unpinned package auto-install (npx -y, no version)"
- },
- {
-  "name": "SQLite (archived reference)",
-  "score": 92,
-  "grade": "A",
-  "trifecta_complete": false,
-  "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sqlite",
-  "top_finding": "Unpinned package auto-install (uvx, no version)"
- },
- {
-  "name": "Google Drive (archived reference)",
-  "score": 92,
-  "grade": "A",
-  "trifecta_complete": false,
-  "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gdrive",
-  "top_finding": "Unpinned package auto-install (npx -y, no version)"
- },
- {
-  "name": "Sentry (archived reference)",
-  "score": 92,
-  "grade": "A",
-  "trifecta_complete": false,
-  "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sentry",
-  "top_finding": "Unpinned package auto-install (uvx, no version)"
- },
- {
-  "name": "EverArt (archived reference)",
-  "score": 92,
-  "grade": "A",
-  "trifecta_complete": false,
-  "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/everart",
-  "top_finding": "Unpinned package auto-install (npx -y, no version)"
- },
- {
-  "name": "GitHub (official)",
-  "score": 100,
-  "grade": "A",
-  "trifecta_complete": false,
-  "source_url": "https://github.com/github/github-mcp-server",
-  "top_finding": null
- }
+  {
+    "name": "Typical combined dev setup (fs+fetch+github)",
+    "source_repo": "composite of documented examples above",
+    "source_url": "https://github.com/modelcontextprotocol/servers",
+    "score": 51,
+    "grade": "D",
+    "risk": "High",
+    "trifecta_complete": true,
+    "legs": {
+      "private_data": true,
+      "untrusted_content": true,
+      "exfiltration": true
+    },
+    "findings": [
+      {
+        "id": "lethal-trifecta",
+        "title": "Lethal trifecta complete in one session",
+        "severity": "critical",
+        "category": "trifecta",
+        "server": "session",
+        "evidence": "private data + untrusted content + external communication all present",
+        "remediation": "Break one leg: split sessions (reader vs writer), allowlist egress domains, or remove private-data tools when processing untrusted content."
+      },
+      {
+        "id": "unpinned-npx",
+        "title": "Unpinned package auto-install (npx, no version)",
+        "severity": "medium",
+        "category": "supply_chain",
+        "server": "filesystem",
+        "evidence": "npx -y @modelcontextprotocol/server-filesystem /home/user/project",
+        "remediation": "Pin exact versions (package@x.y.z, image:tag/digest) and review changelogs before upgrading; tool lists can drift between approvals."
+      },
+      {
+        "id": "unpinned-uvx",
+        "title": "Unpinned package auto-install (uvx, no version)",
+        "severity": "medium",
+        "category": "supply_chain",
+        "server": "fetch",
+        "evidence": "uvx mcp-server-fetch",
+        "remediation": "Pin exact versions (package@x.y.z, image:tag/digest) and review changelogs before upgrading; tool lists can drift between approvals."
+      },
+      {
+        "id": "unpinned-npx",
+        "title": "Unpinned package auto-install (npx, no version)",
+        "severity": "medium",
+        "category": "supply_chain",
+        "server": "github",
+        "evidence": "npx -y @modelcontextprotocol/server-github",
+        "remediation": "Pin exact versions (package@x.y.z, image:tag/digest) and review changelogs before upgrading; tool lists can drift between approvals."
+      }
+    ],
+    "top_finding": "Lethal trifecta complete in one session",
+    "scanned_on": "2026-12-27",
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "Filesystem (home dir, common mistake)",
+    "source_repo": "modelcontextprotocol/servers",
+    "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+    "score": 67,
+    "grade": "C",
+    "risk": "Elevated",
+    "trifecta_complete": false,
+    "legs": {
+      "private_data": true,
+      "untrusted_content": false,
+      "exfiltration": false
+    },
+    "findings": [
+      {
+        "id": "broad-path",
+        "title": "Over-broad filesystem scope",
+        "severity": "critical",
+        "category": "filesystem",
+        "server": "filesystem",
+        "evidence": "argument: /home/user",
+        "remediation": "Point filesystem servers at the narrowest project directory, never home or root. Home scope exposes .env, .ssh and browser profiles."
+      },
+      {
+        "id": "unpinned-npx",
+        "title": "Unpinned package auto-install (npx, no version)",
+        "severity": "medium",
+        "category": "supply_chain",
+        "server": "filesystem",
+        "evidence": "npx -y @modelcontextprotocol/server-filesystem /home/user",
+        "remediation": "Pin exact versions (package@x.y.z, image:tag/digest) and review changelogs before upgrading; tool lists can drift between approvals."
+      }
+    ],
+    "top_finding": "Over-broad filesystem scope",
+    "scanned_on": "2026-12-27",
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "Fetch",
+    "source_repo": "modelcontextprotocol/servers",
+    "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch",
+    "score": 84,
+    "grade": "B",
+    "risk": "Moderate",
+    "trifecta_complete": false,
+    "legs": {
+      "private_data": false,
+      "untrusted_content": true,
+      "exfiltration": true
+    },
+    "findings": [
+      {
+        "id": "unpinned-uvx",
+        "title": "Unpinned package auto-install (uvx, no version)",
+        "severity": "medium",
+        "category": "supply_chain",
+        "server": "fetch",
+        "evidence": "uvx mcp-server-fetch",
+        "remediation": "Pin exact versions (package@x.y.z, image:tag/digest) and review changelogs before upgrading; tool lists can drift between approvals."
+      },
+      {
+        "id": "two-legs",
+        "title": "Two trifecta legs present \u2014 one tool away from exfiltration risk",
+        "severity": "medium",
+        "category": "trifecta",
+        "server": "session",
+        "evidence": "untrusted_content + exfiltration",
+        "remediation": "Before adding another server, check which leg it completes. The dangerous combination is a session property, not a single-server bug."
+      }
+    ],
+    "top_finding": "Unpinned package auto-install (uvx, no version)",
+    "scanned_on": "2026-12-27",
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "Filesystem (scoped project dir)",
+    "source_repo": "modelcontextprotocol/servers",
+    "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+    "score": 92,
+    "grade": "A",
+    "risk": "Low",
+    "trifecta_complete": false,
+    "legs": {
+      "private_data": true,
+      "untrusted_content": false,
+      "exfiltration": false
+    },
+    "findings": [
+      {
+        "id": "unpinned-npx",
+        "title": "Unpinned package auto-install (npx, no version)",
+        "severity": "medium",
+        "category": "supply_chain",
+        "server": "filesystem",
+        "evidence": "npx -y @modelcontextprotocol/server-filesystem /path/to/project",
+        "remediation": "Pin exact versions (package@x.y.z, image:tag/digest) and review changelogs before upgrading; tool lists can drift between approvals."
+      }
+    ],
+    "top_finding": "Unpinned package auto-install (npx, no version)",
+    "scanned_on": "2026-12-27",
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "Git",
+    "source_repo": "modelcontextprotocol/servers",
+    "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/git",
+    "score": 92,
+    "grade": "A",
+    "risk": "Low",
+    "trifecta_complete": false,
+    "legs": {
+      "private_data": false,
+      "untrusted_content": false,
+      "exfiltration": false
+    },
+    "findings": [
+      {
+        "id": "unpinned-uvx",
+        "title": "Unpinned package auto-install (uvx, no version)",
+        "severity": "medium",
+        "category": "supply_chain",
+        "server": "git",
+        "evidence": "uvx mcp-server-git --repository /path/to/repo",
+        "remediation": "Pin exact versions (package@x.y.z, image:tag/digest) and review changelogs before upgrading; tool lists can drift between approvals."
+      }
+    ],
+    "top_finding": "Unpinned package auto-install (uvx, no version)",
+    "scanned_on": "2026-12-27",
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "Memory",
+    "source_repo": "modelcontextprotocol/servers",
+    "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory",
+    "score": 92,
+    "grade": "A",
+    "risk": "Low",
+    "trifecta_complete": false,
+    "legs": {
+      "private_data": true,
+      "untrusted_content": false,
+      "exfiltration": false
+    },
+    "findings": [
+      {
+        "id": "unpinned-npx",
+        "title": "Unpinned package auto-install (npx, no version)",
+        "severity": "medium",
+        "category": "supply_chain",
+        "server": "memory",
+        "evidence": "npx -y @modelcontextprotocol/server-memory",
+        "remediation": "Pin exact versions (package@x.y.z, image:tag/digest) and review changelogs before upgrading; tool lists can drift between approvals."
+      }
+    ],
+    "top_finding": "Unpinned package auto-install (npx, no version)",
+    "scanned_on": "2026-12-27",
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "Puppeteer",
+    "source_repo": "modelcontextprotocol/servers (archived)",
+    "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/puppeteer",
+    "score": 92,
+    "grade": "A",
+    "risk": "Low",
+    "trifecta_complete": false,
+    "legs": {
+      "private_data": false,
+      "untrusted_content": true,
+      "exfiltration": false
+    },
+    "findings": [
+      {
+        "id": "unpinned-npx",
+        "title": "Unpinned package auto-install (npx, no version)",
+        "severity": "medium",
+        "category": "supply_chain",
+        "server": "puppeteer",
+        "evidence": "npx -y @modelcontextprotocol/server-puppeteer",
+        "remediation": "Pin exact versions (package@x.y.z, image:tag/digest) and review changelogs before upgrading; tool lists can drift between approvals."
+      }
+    ],
+    "top_finding": "Unpinned package auto-install (npx, no version)",
+    "scanned_on": "2026-12-27",
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "Sequential Thinking",
+    "source_repo": "modelcontextprotocol/servers",
+    "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
+    "score": 92,
+    "grade": "A",
+    "risk": "Low",
+    "trifecta_complete": false,
+    "legs": {
+      "private_data": false,
+      "untrusted_content": false,
+      "exfiltration": false
+    },
+    "findings": [
+      {
+        "id": "unpinned-npx",
+        "title": "Unpinned package auto-install (npx, no version)",
+        "severity": "medium",
+        "category": "supply_chain",
+        "server": "sequential-thinking",
+        "evidence": "npx -y @modelcontextprotocol/server-sequential-thinking",
+        "remediation": "Pin exact versions (package@x.y.z, image:tag/digest) and review changelogs before upgrading; tool lists can drift between approvals."
+      }
+    ],
+    "top_finding": "Unpinned package auto-install (npx, no version)",
+    "scanned_on": "2026-12-27",
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "Brave Search",
+    "source_repo": "modelcontextprotocol/servers (archived)",
+    "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/brave-search",
+    "score": 92,
+    "grade": "A",
+    "risk": "Low",
+    "trifecta_complete": false,
+    "legs": {
+      "private_data": false,
+      "untrusted_content": true,
+      "exfiltration": false
+    },
+    "findings": [
+      {
+        "id": "unpinned-npx",
+        "title": "Unpinned package auto-install (npx, no version)",
+        "severity": "medium",
+        "category": "supply_chain",
+        "server": "brave-search",
+        "evidence": "npx -y @modelcontextprotocol/server-brave-search",
+        "remediation": "Pin exact versions (package@x.y.z, image:tag/digest) and review changelogs before upgrading; tool lists can drift between approvals."
+      }
+    ],
+    "top_finding": "Unpinned package auto-install (npx, no version)",
+    "scanned_on": "2026-12-27",
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "GitHub (official)",
+    "source_repo": "github/github-mcp-server",
+    "source_url": "https://github.com/github/github-mcp-server",
+    "score": 92,
+    "grade": "A",
+    "risk": "Low",
+    "trifecta_complete": false,
+    "legs": {
+      "private_data": false,
+      "untrusted_content": false,
+      "exfiltration": true
+    },
+    "findings": [
+      {
+        "id": "unpinned-docker",
+        "title": "Unpinned package auto-install (docker run, no version)",
+        "severity": "medium",
+        "category": "supply_chain",
+        "server": "github",
+        "evidence": "docker run -i --rm -e GITHUB_PERSONAL_ACCESS_TOKEN [REDACTED]",
+        "remediation": "Pin exact versions (package@x.y.z, image:tag/digest) and review changelogs before upgrading; tool lists can drift between approvals."
+      }
+    ],
+    "top_finding": "Unpinned package auto-install (docker run, no version)",
+    "scanned_on": "2026-12-27",
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "GitLab (archived reference)",
+    "source_repo": "modelcontextprotocol/servers-archived",
+    "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gitlab",
+    "score": 92,
+    "grade": "A",
+    "risk": "Low",
+    "trifecta_complete": false,
+    "legs": {
+      "private_data": false,
+      "untrusted_content": false,
+      "exfiltration": true
+    },
+    "findings": [
+      {
+        "id": "unpinned-npx",
+        "title": "Unpinned package auto-install (npx, no version)",
+        "severity": "medium",
+        "category": "supply_chain",
+        "server": "gitlab",
+        "evidence": "npx -y @modelcontextprotocol/server-gitlab",
+        "remediation": "Pin exact versions (package@x.y.z, image:tag/digest) and review changelogs before upgrading; tool lists can drift between approvals."
+      }
+    ],
+    "top_finding": "Unpinned package auto-install (npx, no version)",
+    "scanned_on": "2026-12-27",
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "PostgreSQL (archived reference)",
+    "source_repo": "modelcontextprotocol/servers-archived",
+    "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/postgres",
+    "score": 92,
+    "grade": "A",
+    "risk": "Low",
+    "trifecta_complete": false,
+    "legs": {
+      "private_data": true,
+      "untrusted_content": false,
+      "exfiltration": false
+    },
+    "findings": [
+      {
+        "id": "unpinned-npx",
+        "title": "Unpinned package auto-install (npx, no version)",
+        "severity": "medium",
+        "category": "supply_chain",
+        "server": "postgres",
+        "evidence": "npx -y @modelcontextprotocol/server-postgres postgresql://localhost/mydb",
+        "remediation": "Pin exact versions (package@x.y.z, image:tag/digest) and review changelogs before upgrading; tool lists can drift between approvals."
+      }
+    ],
+    "top_finding": "Unpinned package auto-install (npx, no version)",
+    "scanned_on": "2026-12-27",
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "SQLite (archived reference)",
+    "source_repo": "modelcontextprotocol/servers-archived",
+    "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sqlite",
+    "score": 92,
+    "grade": "A",
+    "risk": "Low",
+    "trifecta_complete": false,
+    "legs": {
+      "private_data": true,
+      "untrusted_content": false,
+      "exfiltration": false
+    },
+    "findings": [
+      {
+        "id": "unpinned-uvx",
+        "title": "Unpinned package auto-install (uvx, no version)",
+        "severity": "medium",
+        "category": "supply_chain",
+        "server": "sqlite",
+        "evidence": "uvx mcp-server-sqlite --db-path /path/to/db.sqlite",
+        "remediation": "Pin exact versions (package@x.y.z, image:tag/digest) and review changelogs before upgrading; tool lists can drift between approvals."
+      }
+    ],
+    "top_finding": "Unpinned package auto-install (uvx, no version)",
+    "scanned_on": "2026-12-27",
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "Slack (archived reference)",
+    "source_repo": "modelcontextprotocol/servers-archived",
+    "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/slack",
+    "score": 92,
+    "grade": "A",
+    "risk": "Low",
+    "trifecta_complete": false,
+    "legs": {
+      "private_data": false,
+      "untrusted_content": false,
+      "exfiltration": false
+    },
+    "findings": [
+      {
+        "id": "unpinned-npx",
+        "title": "Unpinned package auto-install (npx, no version)",
+        "severity": "medium",
+        "category": "supply_chain",
+        "server": "slack",
+        "evidence": "npx -y @modelcontextprotocol/server-slack",
+        "remediation": "Pin exact versions (package@x.y.z, image:tag/digest) and review changelogs before upgrading; tool lists can drift between approvals."
+      }
+    ],
+    "top_finding": "Unpinned package auto-install (npx, no version)",
+    "scanned_on": "2026-12-27",
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "Google Drive (archived reference)",
+    "source_repo": "modelcontextprotocol/servers-archived",
+    "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gdrive",
+    "score": 92,
+    "grade": "A",
+    "risk": "Low",
+    "trifecta_complete": false,
+    "legs": {
+      "private_data": true,
+      "untrusted_content": false,
+      "exfiltration": false
+    },
+    "findings": [
+      {
+        "id": "unpinned-npx",
+        "title": "Unpinned package auto-install (npx, no version)",
+        "severity": "medium",
+        "category": "supply_chain",
+        "server": "gdrive",
+        "evidence": "npx -y @modelcontextprotocol/server-gdrive",
+        "remediation": "Pin exact versions (package@x.y.z, image:tag/digest) and review changelogs before upgrading; tool lists can drift between approvals."
+      }
+    ],
+    "top_finding": "Unpinned package auto-install (npx, no version)",
+    "scanned_on": "2026-12-27",
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "Sentry (archived reference)",
+    "source_repo": "modelcontextprotocol/servers-archived",
+    "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sentry",
+    "score": 92,
+    "grade": "A",
+    "risk": "Low",
+    "trifecta_complete": false,
+    "legs": {
+      "private_data": false,
+      "untrusted_content": false,
+      "exfiltration": false
+    },
+    "findings": [
+      {
+        "id": "unpinned-uvx",
+        "title": "Unpinned package auto-install (uvx, no version)",
+        "severity": "medium",
+        "category": "supply_chain",
+        "server": "sentry",
+        "evidence": "uvx mcp-server-sentry --auth-token [REDACTED]}",
+        "remediation": "Pin exact versions (package@x.y.z, image:tag/digest) and review changelogs before upgrading; tool lists can drift between approvals."
+      }
+    ],
+    "top_finding": "Unpinned package auto-install (uvx, no version)",
+    "scanned_on": "2026-12-27",
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  },
+  {
+    "name": "EverArt (archived reference)",
+    "source_repo": "modelcontextprotocol/servers-archived",
+    "source_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/everart",
+    "score": 92,
+    "grade": "A",
+    "risk": "Low",
+    "trifecta_complete": false,
+    "legs": {
+      "private_data": false,
+      "untrusted_content": false,
+      "exfiltration": false
+    },
+    "findings": [
+      {
+        "id": "unpinned-npx",
+        "title": "Unpinned package auto-install (npx, no version)",
+        "severity": "medium",
+        "category": "supply_chain",
+        "server": "everart",
+        "evidence": "npx -y @modelcontextprotocol/server-everart",
+        "remediation": "Pin exact versions (package@x.y.z, image:tag/digest) and review changelogs before upgrading; tool lists can drift between approvals."
+      }
+    ],
+    "top_finding": "Unpinned package auto-install (npx, no version)",
+    "scanned_on": "2026-12-27",
+    "note": "Documented example config in minimal published form; observation about the config pattern, not a vulnerability claim about the project."
+  }
 ]

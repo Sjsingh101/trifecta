@@ -21,7 +21,7 @@ Fix false positives fast and in public. Do not scan or name private targets. Cri
 
 ## X thread
 
-**1/** I scanned 15 documented public MCP example configs. Individually they averaged 90.9/100.
+**1/** I scanned 15 documented public MCP example configs. Individually they averaged 91.5/100.
 
 Filesystem (project-scoped) + fetch + GitHub in one session: 51/100, grade D.
 
@@ -29,7 +29,7 @@ Filesystem (project-scoped) + fetch + GitHub in one session: 51/100, grade D.
 
 MCP makes it easy to assemble one server at a time. No single README warns you about the session you built.
 
-**3/** 14 of the 15 configs install with unpinned `npx -y` or `uvx`. The tool list can change after you approve it.
+**3/** 15 of the 15 configs install with unpinned `npx -y` or `uvx`. The tool list can change after you approve it.
 
 Filesystem pointed at the home directory: 67/C. Home is where `.env` and `.ssh` live.
 
@@ -45,7 +45,7 @@ If it flags something wrong, tell me. I will fix it.
 
 ## Single post version
 
-I scanned 15 documented MCP example configs. Individually they averaged 90.9/100.
+I scanned 15 documented MCP example configs. Individually they averaged 91.5/100.
 
 Filesystem + fetch + GitHub in one session scored 51/100. Simon Willison's lethal trifecta, assembled one reasonable server at a time.
 
@@ -53,13 +53,13 @@ I built a scanner for this. Paste your config, get the score and the findings. N
 
 ## Follow-ups
 
-**Day 1:** 14 of the 15 documented MCP configs I scanned install with unpinned `npx -y` / `uvx`. No version.
+**Day 1:** 15 of the 15 documented MCP configs I scanned install with unpinned `npx -y` / `uvx`. No version.
 
 I approved a tool list. I did not approve next week's version.
 
 Pin your installs. Data: https://github.com/sjsingh101/trifecta/blob/main/LEADERBOARD.md
 
-**Official scan:** I scanned all 1,364 official MCP servers listed on mcpservers.org. 1,009 documented an extractable config; 355 did not. Average 92.9/100, median 92 after false-positive verification. 679 of 1,009 (67.3%) show no visible authentication in the config text; most verified OAuth or intentionally public read-only. 180 (17.8%) unpinned installs.
+**Official scan:** I scanned all 1,364 official MCP servers listed on mcpservers.org. 1,009 documented an extractable config; 355 did not. Average 93.0/100, median 92 after false-positive verification. 686 of 1,009 (68.0%) show no visible authentication in the config text; sampled verification n=66: 93.9% OAuth or intentionally public read-only (95% CI 85.4-97.6%). 190 (18.8%) unpinned installs.
 
 Many use OAuth on first connect, so no visible auth does not mean an endpoint is open. The point is narrower: the documented config does not show the auth model. Data: https://github.com/sjsingh101/trifecta/blob/main/LEADERBOARD.md
 
@@ -81,7 +81,7 @@ Day 0 post in LINKEDIN.md. One canonical text, do not vary it.
 
 **First comment:**
 
-I scanned 15 documented public MCP example configs. Individually they averaged 90.9/100. Filesystem (project-scoped) + fetch + GitHub in one session scored 51/100, grade D.
+I scanned 15 documented public MCP example configs. Individually they averaged 91.5/100. Filesystem (project-scoped) + fetch + GitHub in one session scored 51/100, grade D.
 
 That combination is Simon Willison's lethal trifecta: private data access, untrusted content, and external communication in one session. MCP makes it easy to assemble one server at a time.
 
@@ -89,7 +89,7 @@ Trifecta is a static scanner. Paste an MCP config, SKILL.md, or tool list. It re
 
 It never contacts or probes the servers in your config. Pasted configs are analysed in memory, not stored or logged. Core is stdlib-only Python, MIT licensed. It also ships as a GitHub Action, so teams can fail CI when a config completes the trifecta or drops below a score threshold.
 
-14 of the 15 configs use unpinned installs. Filesystem at the home directory scores 67/C. Methodology, sources, and limitations are in the repo. Static analysis cannot prove a setup is safe.
+15 of the 15 configs use unpinned installs. Filesystem at the home directory scores 67/C. Methodology, sources, and limitations are in the repo. Static analysis cannot prove a setup is safe.
 
 False positives are the most useful feedback.
 
