@@ -94,7 +94,7 @@ Added `action.yml` (composite), `app/cli.py`, `.github/workflows/ci.yml`, `.gith
 | Auto-discovery | Finds `.cursor/mcp.json` in a temp workspace (test) |
 | Annotations | `::error file=...,line=...` emitted; line is best-effort evidence match |
 
-Limitations: the action has not run on GitHub itself yet; that happens after publish (dogfood workflow uses `uses: ./` on the safe sample and asserts typical/lethal samples fail). `sjsingh101/trifecta@v1` in the README is a placeholder until the repo and a `v1` tag exist. Annotation line numbers are best-effort (evidence token match), not parser-exact. Test-count claims in LINKEDIN.md updated 12/12 to 21/21.
+Limitations: the action has now run on GitHub itself, from the published tag: a workflow using `uses: sjsingh101/trifecta@v1.1.0` scanned `samples/safe.json` (100/100, grade A, pass) and `samples/risky.json` (26/100, grade F, lethal trifecta complete, fail-on-trifecta off) on 2026-12-29 IST; the dogfood workflow here still uses `uses: ./`. The CI snippet in the README and on the site pins `sjsingh101/trifecta@v1.1.0`, which is the current code; the older `v1` and `v1.0.0` tags are still in place for anyone who pinned them earlier. Annotation line numbers are best-effort (evidence token match), not parser-exact. Test-count claims in LINKEDIN.md updated 12/12 to 21/21.
 
 ## Pages site + issue scan verification (2026-12-26 IST)
 
