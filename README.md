@@ -63,7 +63,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: sjsingh101/trifecta@v1
+      - uses: sjsingh101/trifecta@v1.0.0
         with:
           config-path: .mcp.json
           min-score: "80"
